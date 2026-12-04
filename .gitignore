@@ -1,0 +1,10 @@
+# Only the published page goes to GitHub Pages; notes, tools and raw data stay local.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/data.js
+!/icons/
+!/bg/
+/bg/*
+!/bg/game.jpg
