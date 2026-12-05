@@ -325,13 +325,13 @@ function earlyUnits(){
  const all=Object.values(eu).sort((a,b)=>b.cs.length-a.cs.length||a.u.cost-b.u.cost);
  const uchip=({u,cs})=>`<button class="chip uchip" data-k="eu:${esc(u.id)}" data-c="${cs.join(',')}" aria-pressed="false" data-x="入る構成: ${esc(cs.map(id=>byId[id].title).join('、'))}">${unit(u)}${cs.length>1?`<i class="x">×${cs.length}</i>`:''}</button>`;
  const flex=all.filter(x=>x.cs.length>1);
- // core: only in one comp's early board AND still on its final board; carry first, then cost, then how many early steps use it; max 2
+ // core: only in one comp's early board AND still on its final board; carry first, then cost, then how many early steps use it; max 3 (user, 2026-12-05)
  const steps=(c,id)=>c.earlySteps.filter(e=>e.units.some(v=>v.id===id)).length;
  const core=C.flatMap(c=>all.filter(x=>x.cs.length===1&&x.cs[0]===c.id&&c.board.some(b=>b.id===x.u.id))
-  .sort((a,b)=>(b.u.id===carry(c).id)-(a.u.id===carry(c).id)||b.u.cost-a.u.cost||steps(c,b.u.id)-steps(c,a.u.id)).slice(0,2));
+  .sort((a,b)=>(b.u.id===carry(c).id)-(a.u.id===carry(c).id)||b.u.cost-a.u.cost||steps(c,b.u.id)-steps(c,a.u.id)).slice(0,3));
  const byComp=C.filter(c=>core.some(x=>x.cs[0]===c.id));
  return `<div class="grp"><div class="lab">進行しやすい駒</div><div class="to">2つ以上の構成の序盤に入る(×は構成の数)</div><div class="ulist">${flex.map(uchip).join('')}</div></div>
- <div class="grp"><div class="lab">構成の軸になる駒</div><div class="to">その構成の序盤にだけ入り、最後まで残る駒(1構成2体まで)</div><div class="cores">${byComp.map(c=>`<div><div class="small" style="margin-top:3px">${esc(c.title)}</div><div class="ulist">${core.filter(x=>x.cs[0]===c.id).map(uchip).join('')}</div></div>`).join('')}</div>
+ <div class="grp"><div class="lab">構成の軸になる駒</div><div class="to">その構成の序盤にだけ入り、最後まで残る駒(1構成3体まで)</div><div class="cores">${byComp.map(c=>`<div><div class="small" style="margin-top:3px">${esc(c.title)}</div><div class="ulist">${core.filter(x=>x.cs[0]===c.id).map(uchip).join('')}</div></div>`).join('')}</div>
  <div class="hint">各構成のLv4〜5で一番多い盤面から。${C.filter(c=>c.earlyNote).map(c=>esc(carry(c).name)).join('と')}は序盤の形が決まっていないので入れていない。</div></div>`;
 }
 document.getElementById('fl1u').innerHTML=earlyUnits();
@@ -426,6 +426,8 @@ function compPage(base){
    <div class="row2 small"><b style="color:var(--ink);font-weight:500">集める素材</b> ${c.components.slice(0,4).map(x=>itemIc(x,'ic sm')).join('')}</div>
    <div class="sub" style="margin-top:6px">派生例<small> 基本の盤面からの入れ替え(緑=足す、赤=抜く)</small></div>
    ${vars}
+   <div class="sub" style="margin-top:8px">オーグメント(MetaTFT のおすすめ)<small title="MetaTFT のガイドから、この構成に近い物を当てはめた表。印はこの構成での評価"> 統計ではない</small></div>
+   <div class="small" style="display:flex;flex-wrap:wrap;gap:5px 12px">${c.mtAugs.length?c.mtAugs.map(a=>aug(a)).join(''):'<span style="color:var(--dim)">この構成には無い</span>'}</div>
   </div>
   <div class="panel">
    <div class="sub">進行中の盤面<small> 数字 = その盤面だった試合の平均順位・ラウンド勝率・そのLvでの割合</small></div>

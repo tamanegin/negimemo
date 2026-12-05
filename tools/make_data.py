@@ -184,6 +184,12 @@ def auto_meta(cid):
     carry = names[0] if names else max(d['unit_items'], key=lambda u: len(d['unit_items'][u]))
     return dict(carry=carry, title=off_title(d['key']), style=LEVELLING.get(d['levelling'], 'fast8'), key=[], plan='', quit='', auto=True)
 
+# MetaTFT's suggested augments per comp (fetch.py: comp_augment_tiers). Matched from its guides, not statistics; some comps have none
+_ac = base + '/mt/aug_comp.json'
+AUG_COMP = json.load(open(_ac, encoding='utf-8')).get('results', {}) if os.path.exists(_ac) else {}
+def mt_augs(cid):
+    return [A_(a['id']) | {'tier': a['tier']} for a in (AUG_COMP.get(cid) or {}).get('augments', []) if a['id'] in A]
+
 comps, auto_comps = [], []
 for cid, m in list(META.items()) + [(k, auto_meta(k)) for k in draft if k not in META]:
     d = draft[cid]
@@ -207,7 +213,7 @@ for cid, m in list(META.items()) + [(k, auto_meta(k)) for k in draft if k not in
         'finalLv': d['final_lv'], 'finalAvgBoard': d['final_avg_board'], 'overallAvg': d['overall_avg'],
         'emblemUse': [item_use(x) for x in d['emblem_use']],
         'artifactUse': [item_use(x) for x in d['artifact_use']],
-        'augs': [A_(a) for a in m['key']],
+        'augs': [A_(a) for a in m['key']], 'mtAugs': mt_augs(cid),
         'plan': forms[0]['plan'] if forms else m['plan'], 'quit': forms[0]['quit'] if forms else m['quit'], 'cond': m.get('cond', ''),
         'forms': forms, 'fork': m.get('fork'),
     })

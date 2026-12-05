@@ -52,6 +52,11 @@ def main():
     if cluster != conf['cluster'] or missing:
         print(f'STOP: MetaTFT cluster {cluster} (sheet: {conf["cluster"]}), comps missing: {missing}. Pick the comps again.')
         sys.exit(2)
+    # MetaTFT's suggested augments per comp (matched from its guides, not statistics); optional, so a failure only drops them
+    try:
+        save('aug_comp.json', f'{API}/tft-comps-api/comp_augment_tiers?cluster_id={cluster}')
+    except Exception as e:
+        print('comp augment table not fetched:', e)
     auto = rules.load_pick(new, conf['ids'])[0]  # comps added automatically (tools/rules.py)
     for i in conf['ids'] + auto:
         save(f'det/{i}.json', f'{API}/tft-comps-api/comp_details?comp={i}&cluster_id={cluster}')
