@@ -166,7 +166,8 @@ img.xs{width:16px;height:16px;border-radius:3px}
 #tip .th b{font-size:15px}#tip .tc{font:700 13px "Barlow Condensed";color:var(--gold)}
 #tip .tt{display:flex;flex-wrap:wrap;gap:2px 8px;margin:2px 0}#tip .tt span{display:inline-flex;align-items:center;gap:2px}
 #tip .ts{color:var(--dim);font-size:11.5px}#tip .ta{margin-top:4px;border-top:1px solid var(--ln);padding-top:4px;white-space:pre-line}
-#tip .ta b{color:var(--gold)}#tip .tu{margin-top:4px;color:#ffb3a1}#tip .tx{margin-top:4px;color:var(--dim)}
+/* 21 artifacts in 2 rows of the narrow ① column */.chips.arts{gap:1px}.chips.arts .chip{padding:1px!important;min-height:0}.chips.arts img{width:18px;height:18px}
+#tip .pc{margin-top:5px;font-weight:700;color:var(--gold)}#tip .pc .ts{font-weight:400}#tip .ta b{color:var(--gold)}#tip .tu{margin-top:4px;color:#ffb3a1}#tip .tx{margin-top:4px;color:var(--dim)}
 .etag{font-size:11px;color:var(--dim);width:42px;flex:none}
 .etag.st{color:var(--good);font-weight:700}
 .strong .u.new img{box-shadow:0 0 0 2px var(--good)}
@@ -317,6 +318,8 @@ const g1=[
 ];
 document.getElementById('fl1').innerHTML=g1.map(([lab,ids,to])=>`<div class="grp"><div class="lab">${esc(lab)}</div><div class="chips">${ids.map(id=>chip('c:'+id,id,CP[id].name,compsUsing(id),'ic',true)).join('')}</div><div class="to">→ ${esc(to)}</div></div>`).join('')
  +`<div class="grp"><div class="lab">へら・フライパン</div><div class="to">紋章になる。③の「紋章」へ。迷ったら へら2つの${ic('DA_TacticiansCrown','ic sm')}(王冠)も強い。</div></div>`;
+// hover cards of the flow tab's 1-cost and artifact chips (read by the #tip script)
+const PROG=window.PROG={};
 function earlyUnits(){
  // units seen in each comp's most common Lv4-5 board (1-3 cost), from the data
  const eu={};
@@ -324,15 +327,21 @@ function earlyUnits(){
   ids.forEach(id=>{const u=c.earlySteps.flatMap(e=>e.units).find(x=>x.id===id);(eu[id]??={u,cs:[]}).cs.push(c.id)})});
  const all=Object.values(eu).sort((a,b)=>b.cs.length-a.cs.length||a.u.cost-b.u.cost);
  const uchip=({u,cs})=>`<button class="chip uchip" data-k="eu:${esc(u.id)}" data-c="${cs.join(',')}" aria-pressed="false" data-x="入る構成: ${esc(cs.map(id=>byId[id].title).join('、'))}">${unit(u)}${cs.length>1?`<i class="x">×${cs.length}</i>`:''}</button>`;
- const flex=all.filter(x=>x.cs.length>1);
+ const flex=all.filter(x=>x.cs.length>1&&x.u.cost>1); // 1-cost units have their own group below
  // core: only in one comp's early board AND still on its final board; carry first, then cost, then how many early steps use it; max 3 (user, 2026-12-05)
  const steps=(c,id)=>c.earlySteps.filter(e=>e.units.some(v=>v.id===id)).length;
  const core=C.flatMap(c=>all.filter(x=>x.cs.length===1&&x.cs[0]===c.id&&c.board.some(b=>b.id===x.u.id))
   .sort((a,b)=>(b.u.id===carry(c).id)-(a.u.id===carry(c).id)||b.u.cost-a.u.cost||steps(c,b.u.id)-steps(c,a.u.id)).slice(0,3));
  const byComp=C.filter(c=>core.some(x=>x.cs[0]===c.id));
- return `<div class="grp"><div class="lab">進行しやすい駒</div><div class="to">2つ以上の構成の序盤に入る(×は構成の数)</div><div class="ulist">${flex.map(uchip).join('')}</div></div>
- <div class="grp"><div class="lab">構成の軸になる駒</div><div class="to">その構成の序盤にだけ入り、最後まで残る駒(1構成3体まで)</div><div class="cores">${byComp.map(c=>`<div><div class="small" style="margin-top:3px">${esc(c.title)}</div><div class="ulist">${core.filter(x=>x.cs[0]===c.id).map(uchip).join('')}</div></div>`).join('')}</div>
- <div class="hint">各構成のLv4〜5で一番多い盤面から。${C.filter(c=>c.earlyNote).map(c=>esc(carry(c).name)).join('と')}は序盤の形が決まっていないので入れていない。</div></div>`;
+ // 1-cost units that hit ★2 early: comps whose Lv4-5 board uses them, best average first (MetaTFT's early boards carry no star data)
+ const ones=all.filter(x=>x.u.cost===1).map(x=>({...x,cs:[...x.cs].sort((a,b)=>byId[a].stats.avg-byId[b].stats.avg)}))
+  .sort((a,b)=>byId[a.cs[0]].stats.avg-byId[b.cs[0]].stats.avg);
+ ones.forEach(({u,cs})=>{PROG['p:'+u.id]=`<b>${esc(u.name)}が早く★2になったら</b>`+cs.slice(0,3).map(id=>{const c=byId[id];
+  return `<div class="pc">→ ${esc(c.title)} <span class="ts">平均 ${c.stats.avg.toFixed(2)}</span></div>${c.earlySteps.filter(e=>Number(e.lv)<=6).map(e=>`<div class="ts">Lv${e.lv}: ${e.units.map(v=>v.id===u.id?`<b>${esc(v.name)}</b>`:esc(v.name)).join('・')}(${e.avg.toFixed(2)})</div>`).join('')}`}).join('')
+  +`<div class="tx">各構成の序盤で一番多い盤面と、その盤面の平均順位。★の数で分けたデータは無い${cs.length>3?`。ほかに ${esc(cs.slice(3).map(id=>byId[id].title).join('、'))}`:''}</div>`});
+ return `<div class="grp"><div class="lab" title="2つ以上の構成の序盤に入るコスト2〜3の駒。×は構成の数">進行しやすい駒<small> 2つ以上の構成の序盤に入る</small></div><div class="ulist">${flex.map(uchip).join('')}</div></div>
+ <div class="grp"><div class="lab" title="押すと、序盤にその駒を使う構成が光る。カーソルを合わせると、行き先の構成とLv4〜6の盤面が出る">コスト1が早く★2になったら<small> カーソルで進行</small></div><div class="ulist">${ones.map(({u,cs})=>`<button class="chip uchip" data-k="one:${esc(u.id)}" data-c="${cs.join(',')}" data-p="p:${esc(u.id)}" aria-pressed="false">${unit(u)}</button>`).join('')}</div></div>
+ <div class="grp"><div class="lab" title="その構成の序盤にだけ入り、最後まで残る駒(1構成3体まで)。各構成のLv4〜5で一番多い盤面から。${C.filter(c=>c.earlyNote).map(c=>esc(carry(c).name)).join('と')}は序盤の形が決まっていないので入れていない">構成の軸になる駒<small> 序盤にだけ入り最後まで残る(3体まで)</small></div><div class="cores">${byComp.map(c=>`<div><div class="small" style="margin-top:3px">${esc(c.title)}</div><div class="ulist">${core.filter(x=>x.cs[0]===c.id).map(uchip).join('')}</div></div>`).join('')}</div></div>`;
 }
 document.getElementById('fl1u').innerHTML=earlyUnits();
 const styleOf=s=>C.filter(c=>s.includes(c.style)).map(c=>c.id);
@@ -344,6 +353,12 @@ const heroChip=h=>`<button class="chip ra-${esc(h.rarity)}" data-k="a:${esc(h.id
 document.getElementById('lg2').innerHTML=legend;
 // item augments sit under ① materials: they decide the same thing (physical or magic)
 document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab">②で物理 / 魔法のアイテムが来る</div><div class="chips">${augChips(fa.ad,['430000','430002','430004','430053','430022','430039','430026','430037'])}${augChips(fa.ap,['430024','430027','430012','430044','430008'])}</div><div class="to">→ 剣系は物理の構成、杖・涙系は魔法の構成へ</div></div>`);
+// artifacts drawn early: the comps that use each one (each comp page's "アーティファクトの使用例"), best average with it first
+{const art={};C.forEach(c=>c.artifactUse.forEach(x=>(art[x.id]??={x,us:[]}).us.push({c,x})));
+ const arts=Object.values(art).map(o=>({...o,us:o.us.sort((a,b)=>a.x.avg-b.x.avg)})).sort((a,b)=>a.us[0].x.avg-b.us[0].x.avg);
+ arts.forEach(({x,us})=>{PROG['a:'+x.id]=`<b>${esc(x.name)}を早めに引いたら</b>`+us.slice(0,4).map(({c,x})=>`<div class="pc">→ ${esc(c.title)} <span class="ts">持たせて平均 ${x.avg.toFixed(2)}・${x.n.toLocaleString()}回</span></div><div class="ts">持たせる駒: ${x.holders.map(h=>`${esc(h.name)}(${h.avg.toFixed(2)})`).join('・')}</div>`).join('')
+  +`<div class="tx">各構成の最終盤面での使用例(全ランク)。最後まで残った盤面ほど良く見える${us.length>4?`。ほかに ${esc(us.slice(4).map(u=>u.c.title).join('、'))}`:''}</div>`});
+ document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab" title="押すと、そのアーティファクトを使う構成が光る。カーソルを合わせると、構成と持たせる駒が出る">アーティファクトを早めに引いたら<small> カーソルで構成</small></div><div class="chips arts">${arts.map(({x,us})=>`<button class="chip" data-k="art:${esc(x.id)}" data-c="${us.map(u=>u.c.id).join(',')}" data-p="a:${esc(x.id)}" aria-pressed="false" aria-label="${esc(x.name)}" style="padding:1px">${ic(x.id,'ic sm')}</button>`).join('')}</div></div>`);}
 document.getElementById('fl2').innerHTML=`
  <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ニーコ / ジグス(Lv5)、キヤナ(Lv6)、ヴィエゴ / ドレイヴン(Lv7)</div></div>
  <div class="grp"><div class="lab">レベル系(経験値・後半のロール)</div><div class="chips">${augChips(fa.fast,styleOf(['fast8','fast9']))}</div><div class="to">→ <b>Lv8・9を急ぐ</b>: ジン、オーロラ、ヴェイン、ケイル、アーリ(Lv8)、ゼリ、ザヤ、ヴェイン(レル)(Lv9)</div></div>
@@ -555,8 +570,8 @@ ${esc(d.desc)}</div>
   ${nm[1]?`<div class="tu">解放: ${esc(nm[1])}</div>`:''}${host?`<div class="tx">${esc(host.dataset.x)}</div>`:''}<div class="tx">数値は ★1/★2/★3</div>`};
  const place=(e)=>{const r=tip.getBoundingClientRect();let x=e.clientX+14,y=e.clientY+14;
   if(x+r.width>innerWidth-6)x=e.clientX-r.width-14;if(y+r.height>innerHeight-6)y=Math.max(6,innerHeight-r.height-6);tip.style.left=x+'px';tip.style.top=y+'px'};
- document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-u]');if(el===cur)return;cur=el;
-  if(!el){tip.style.display='none';return}const h=card(el);if(!h){tip.style.display='none';return}tip.innerHTML=h;tip.style.display='block';place(e)});
+ document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-p]')||e.target.closest('[data-u]');if(el===cur)return;cur=el;
+  if(!el){tip.style.display='none';return}const h=el.dataset.p?(window.PROG||{})[el.dataset.p]||'':card(el);if(!h){tip.style.display='none';return}tip.innerHTML=h;tip.style.display='block';place(e)});
  document.addEventListener('mousemove',e=>{if(cur)place(e)});
  document.addEventListener('scroll',()=>{tip.style.display='none';cur=null},true);
 })();
