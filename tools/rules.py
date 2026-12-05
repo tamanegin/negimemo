@@ -1,0 +1,37 @@
+"""Which MetaTFT comps the sheet adds automatically, on top of the hand-written ones (META in make_data.py).
+Rule (user, 2026-12-05): Emerald+ games >= MIN_N and (average place <= MAX_AVG or 1st-place % >= MIN_WIN).
+Picked by >= OFF_MAX_PICK % of boards -> comp list (own page, no hand-written text); below -> off-meta box.
+Used by fetch.py (which comp details to download), build_data.py and make_data.py, so the three always agree.
+"""
+MIN_N, MAX_AVG, MIN_WIN, OFF_MAX_PICK = 100, 4.7, 12.0, 1.0
+
+
+def fstat(r):
+    p = r['places'][:8]; n = r['count']
+    return {'n': n, 'avg': round(sum((i + 1) * v for i, v in enumerate(p)) / n, 2), 'win': round(p[0] / n * 100, 1),
+            'top4': round(sum(p[:4]) / n * 100, 1)}
+
+
+def pick(em, cdet, gold, hand_ids):
+    """em/gold: cluster -> comps_stats row (Emerald+/Gold+), cdet: comps_data cluster_details.
+    Returns (auto comp ids, off-meta ids), each sorted by average place."""
+    total = em['']['places'][0]
+    auto, off = [], []
+    for k, r in em.items():
+        c = cdet.get(k)
+        # hero-augment comps are shown with the hero augments; gold stats are needed for the "G" number
+        if not k or not c or k in hand_ids or 'HeroAugment' in c['name_string'] or k not in gold:
+            continue
+        st = fstat(r)
+        if st['n'] < MIN_N or (st['avg'] > MAX_AVG and st['win'] < MIN_WIN):
+            continue
+        (auto if r['count'] / total * 100 >= OFF_MAX_PICK else off).append((st['avg'], k))
+    return [k for _, k in sorted(auto)], [k for _, k in sorted(off)]
+
+
+def load_pick(mt_dir, hand_ids):
+    import json, os
+    L = lambda p: json.load(open(os.path.join(mt_dir, p), encoding='utf-8'))
+    em = {r['cluster']: r for r in L('comps_stats_emerald.json')['results']}
+    gold = {r['cluster']: r for r in L('comps_stats_gold.json')['results']}
+    return pick(em, L('comps_data.json')['results']['data']['cluster_details'], gold, hand_ids)

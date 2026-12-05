@@ -99,13 +99,13 @@ img.tr{background:#2b2550;padding:3px}
 .clist button small{font-size:11.5px;color:var(--dim)}
 .clist button[aria-current=true]{border-color:var(--gold);background:#2b2412;box-shadow:0 0 0 1px var(--gold) inset}
 .clist .hint{margin:4px 2px 0}
-.clist{max-height:calc(100vh - 115px)} /* keep the page at one screen; the off-meta list scrolls inside */.clist>*{flex:none}.clist>.off{flex:1 1 auto;min-height:60px;display:flex;flex-direction:column}.off .olist{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
+.clist{height:calc(100vh - 115px)} /* keep the page at one screen; the comp list and the off-meta list each scroll inside */.clist>*{flex:none}.clist>.cbtns{flex:3 1 0;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:5px;padding-right:3px;scrollbar-width:thin}.cbtns>*{flex:none}.clist>.off{flex:2 1 0;min-height:60px;display:flex;flex-direction:column}.atag{border:1px solid var(--ln);border-radius:4px;padding:0 3px;font-size:10.5px}.off .olist{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
 .off{margin-top:8px;border-top:1px dashed var(--ln);padding-top:5px}.off .lab{font-size:12.5px;font-weight:700;color:var(--gold)}.off .lab small{font-weight:400;color:var(--dim);font-size:11px}
 .off .orow{margin-top:5px;font-size:12px;line-height:1.2}.off .os{color:var(--dim);font-size:11px;white-space:nowrap;letter-spacing:-.02em}
 .off .ob{display:flex;flex-wrap:wrap;gap:1px}.off .u{width:24px}.off .u img{width:22px;height:22px;border-width:1.5px;border-radius:4px}.off .u .s3,.off .u .lk{display:none}
 .page{display:flex;flex-direction:column;gap:10px}
-.phead{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.phead h2{margin:0;font-size:24px}
+.phead{display:flex;align-items:center;gap:14px} /* one line: a long automatic comp name is cut, full name on hover */.phead>*{flex:none}
+.phead h2{margin:0;font-size:24px;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .phead .stats{grid-template-columns:repeat(4,auto);gap:0 18px}
 .pcols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.3fr) minmax(0,.85fr);gap:12px;align-items:start}
 .pcols .panel{display:flex;flex-direction:column;gap:6px}
@@ -296,7 +296,8 @@ const RA={Silver:'シルバー',Gold:'ゴールド',Prismatic:'プリズム'};
 const augIc=a=>`<span class="ab"><img src="icons/${esc(a.id.toLowerCase())}.png" alt="" loading="lazy" onerror="this.style.visibility='hidden'"></span>`;
 const aug=(a,withName=true)=>`<span class="ra-${esc(a.rarity)}" title="${esc(a.name)}・${RA[a.rarity]||''}・評価 ${esc(a.tier)}" style="white-space:nowrap">${augIc(a)}${withName?' '+esc(a.name):''}<i class="gr g-${esc(a.tier)}">${esc(a.tier)}</i></span>`;
 const legend=`<span class="legend">枠:<span><i style="background:#6d7889;border-radius:2px"></i>シルバー(四角・灰)</span><span><i style="background:linear-gradient(135deg,#fff0b3,#e0a520)"></i>ゴールド</span><span><i style="background:var(--rainbow);border-radius:50%;box-shadow:0 0 5px #d07dff"></i>プリズム(丸・虹)</span>・文字: 評価<span><i class="gr g-S" style="width:auto;height:auto;margin:0">S</i><i class="gr g-A" style="width:auto;height:auto;margin:0">A</i><i class="gr g-B" style="width:auto;height:auto;margin:0">B</i><i class="gr g-C" style="width:auto;height:auto;margin:0">C</i></span></span>`;
-const C=D.comps, byId=Object.fromEntries(C.map(c=>[c.id,c]));
+// C = hand-written comps (used by every tab); D.autoComps = comps added from the data only (comp tab only, tools/rules.py)
+const C=D.comps, byId=Object.fromEntries([...C,...D.autoComps].map(c=>[c.id,c]));
 const carry=c=>c.carry; // hand-picked main damage unit (make_data.py META)
 const m=D.meta;
 document.getElementById('patch').textContent=m.patch;
@@ -379,7 +380,7 @@ drawRank();
 
 /* ---------- ② comps: one page per comp ---------- */
 const st=(v,l,cls='')=>`<div><div class="num ${cls}">${v}</div>${l}</div>`;
-const CS=[...C].sort((a,b)=>a.stats.avg-b.stats.avg);
+const CS=[...C,...D.autoComps].sort((a,b)=>a.stats.avg-b.stats.avg);
 const itemIc=(it,cls='ic')=>`<span title="${esc(it.name)}">${ic(it.id,cls)}</span>`;
 const uName=id=>C.flatMap(c=>[...c.board,...c.variants.flatMap(v=>v.units)]).find(u=>u.id===id)?.name||id;
 const useRows=list=>list.length?list.map(x=>`<div class="use">${itemIc(x)}<div class="hs">${x.holders.map(h=>`<span>${ic(h.id,'ic sm')}${esc(h.name)} <b class="num">${h.avg.toFixed(2)}</b></span>`).join('')}</div><span class="small num">${x.n.toLocaleString()}</span></div>`).join(''):'<div class="small">データが少ない</div>';
@@ -409,7 +410,7 @@ function compPage(base){
  const prog=c.progressItems.length?c.progressItems.map(p=>`<div class="prow">${unit(p.holder)}<span class="arr">に</span>${p.items.map(i=>itemIc(i)).join('')}<span class="arr">→ 後で</span>${unit(p.final)}</div>`).join(''):'<div class="small">序盤の形が決まっていないので出していない</div>';
  const vars=c.variants.length?c.variants.map(v=>`<div class="varr"><div class="diff"><b class="lvl" style="display:inline-block">Lv${v.lv}</b> ${v.add.map(id=>`<span class="add">+${esc(uName(id))}</span>`).join(' ')} ${v.drop.map(id=>`<span class="drop">−${esc(uName(id))}</span>`).join(' ')} <span class="small">・平均 <b class="num">${v.avg.toFixed(2)}</b>・${v.n.toLocaleString()}盤面</span></div>
    <div class="board">${v.units.map(u=>unit(u,false).replace('class="u ',v.add.includes(u.id)?'class="u new ':'class="u ')).join('')}</div></div>`).join(''):'<div class="small">目立つ派生は無い</div>';
- return `<div class="phead"><h2>${esc(c.title)}</h2><span class="tag t-${c.style}">${esc(c.styleLabel)}</span>${formBtns}
+ return `<div class="phead"><h2 title="${esc(c.title)}">${esc(c.title)}</h2><span class="tag t-${c.style}">${esc(c.styleLabel)}</span>${formBtns}
   <div class="stats">${st(c.stats.avg.toFixed(2),'平均順位','avg')}${st(c.stats.top4+'%','トップ4')}${st(c.stats.win+'%','1位')}${st(c.stats.n.toLocaleString(),'試合')}</div>
   <span class="small">選ばれる率 ${c.pick}%・ゴールド以上の平均 ${c.statsGold.avg.toFixed(2)}</span>
   <span class="copy"><code title="ゲーム内のチームプランナーに貼り付けるコード">${esc(c.plannerCode)}</code><button class="btn" id="cpy" data-code="${esc(c.plannerCode)}">チームプランナーのコードをコピー</button><span class="ok" id="cpyok" aria-live="polite"></span></span></div>
@@ -432,10 +433,10 @@ function compPage(base){
    ${eUnl.length?`<div class="unlbar sm" title="最終盤面にもいる解放駒の条件は、上の赤い帯"><span class="unlh">進行中の解放駒</span>${eUnl.map(u=>`<div class="unlc">${ic(u.id,'ic sm')}<b>${esc(u.name)}</b>${u.unlockLv?`<em>Lv${u.unlockLv}〜</em>`:''}<span>${esc(u.unlock)}</span></div>`).join('')}</div>`:''}
    <div class="sub" style="margin-top:6px">進行中に持たせるアイテム<small> 目安: 主力の完成品を、序盤の同じ役割の駒に仮置き(統計ではない)</small></div>
    ${prog}
-   <div class="sub" style="margin-top:8px">動き方</div><div class="small">${esc(c.plan)}</div>
+   ${c.auto?`<div class="sub" style="margin-top:8px">動き方・やめる合図・決め手のオーグメント</div><div class="small" style="color:var(--dim)">データから自動で加えた構成なので、手書きの説明は無い(平均か1位率が良く、選ばれる率1%以上)。数字・盤面・アイテムは毎日更新。</div>`:`<div class="sub" style="margin-top:8px">動き方</div><div class="small">${esc(c.plan)}</div>
    <div class="sub">やめる合図</div><div class="small">${esc(c.quit)}</div>
    <div class="sub" style="margin-top:6px">決め手のオーグメント<small> 手選び</small></div>
-   <div class="small" style="display:flex;flex-wrap:wrap;gap:5px 12px">${c.augs.map(a=>aug(a)).join('')}</div>
+   <div class="small" style="display:flex;flex-wrap:wrap;gap:5px 12px">${c.augs.map(a=>aug(a)).join('')}</div>`}
   </div>
   <div class="panel">
    <div class="sub">配置<small> 最終盤面</small></div>
@@ -450,10 +451,10 @@ function compPage(base){
  </div>`;
 }
 const clist=document.getElementById('clist'), cpage=document.getElementById('cpage');
-clist.innerHTML=CS.map((c,i)=>`<button data-id="${c.id}">${unit(carry(c),false)}<b>${esc(c.title)}</b><small><span class="tag t-${c.style}" style="font-size:11px">${esc(c.styleLabel)}</span> 平均 <span class="num">${c.stats.avg.toFixed(2)}</span></small></button>`).join('')+'<div class="hint" title="行き先フローの「合う構成」を押しても開く">↑↓ キーでも切り替え</div>'
+clist.innerHTML='<div class="cbtns">'+CS.map((c,i)=>`<button data-id="${c.id}"${c.auto?' class="auto"':''}>${unit(carry(c),false)}<b>${esc(c.title)}</b><small><span class="tag t-${c.style}" style="font-size:11px">${esc(c.styleLabel)}</span> 平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${Math.round(c.stats.win)}%</span>${c.auto?' <span class="atag" title="データから自動で加えた構成(手書きの説明なし)">自動</span>':''}</small></button>`).join('')+'</div><div class="hint" title="行き先フローの「合う構成」を押しても開く">↑↓ キーでも切り替え</div>'
  +(TFT.offmeta.length?`<div class="off"><div class="lab" title="選ばれる率1%未満・エメラルド以上100試合以上で、平均4.6以下か1位率12%以上の構成(平均の良い順)。試合数が少なく、数字はぶれやすい。Gはゴールド以上の平均">オフメタ候補 <small>数が少なくぶれやすい</small></div><div class="olist">${TFT.offmeta.map(o=>`<div class="orow"><b>${esc(o.title)}</b><div class="os" title="エメラルド以上の平均・1位率・試合数 / G=ゴールド以上の平均">平均${o.stats.avg.toFixed(2)}・1位${Math.round(o.stats.win)}%・${o.stats.n}試合・G${o.statsGold.avg.toFixed(2)}</div><div class="ob">${o.board.map(u=>unit(u,false)).join('')}</div></div>`).join('')}</div></div>`:'');
 let cur=CS[0].id;try{const v=localStorage.getItem('tft-comp');if(byId[v])cur=v}catch(e){}
-function openComp(id){cur=id;cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.id===id));try{localStorage.setItem('tft-comp',id)}catch(e){}}
+function openComp(id){cur=id;cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-current',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest'})});try{localStorage.setItem('tft-comp',id)}catch(e){}}
 async function copyText(t){
  try{await navigator.clipboard.writeText(t);return true}catch(e){}
  const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();

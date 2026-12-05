@@ -1,9 +1,9 @@
 """Daily numbers-only update: fetch MetaTFT -> build data.js -> fetch missing icons -> check every page fits 1080.
 usage: py -3 -I daily.py <work dir>
-The comps themselves (tools/comps.json, META in make_data.py) are not changed: picking comps stays a manual job.
+The hand-written comps (tools/comps.json, META in make_data.py) stay; the automatic ones (tools/rules.py) may change daily.
 On any failure data.js and icons/ are left as they were. Exit 2 = MetaTFT re-clustered (pick the comps again by hand).
 """
-import json, os, subprocess, sys, time, urllib.request
+import os, subprocess, sys, time, urllib.request
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(TOOLS)
@@ -18,7 +18,6 @@ def py(script, *args):
 def main():
     work = os.path.abspath(sys.argv[1])
     os.makedirs(work, exist_ok=True)
-    ids = json.load(open(os.path.join(TOOLS, 'comps.json'), encoding='utf-8'))['ids']
     data_js = os.path.join(SITE, 'data.js')
     old = open(data_js, 'rb').read()
     new_icons = []
@@ -32,7 +31,7 @@ def main():
     rc = py('fetch.py', work)
     if rc:
         sys.exit(rc)  # 2 = re-clustered; nothing has been touched yet
-    if py('build_data.py', work, os.path.join(work, 'data_draft.json'), ','.join(ids)):
+    if py('build_data.py', work, os.path.join(work, 'data_draft.json')):
         fail('build_data.py failed')
     icons_txt = os.path.join(work, 'icons.txt')
     if py('make_data.py', work, data_js, icons_txt):

@@ -4,6 +4,8 @@ usage: py -3 -I fetch.py <base dir> [--keep-old]
 Exit code 2 = MetaTFT re-clustered or dropped a comp of the sheet (tools/comps.json): the comps must be picked again by hand.
 """
 import json, os, shutil, sys, time, urllib.request, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script folder from the path
+import rules
 
 API = 'https://api-hc.metatft.com'
 RANKS = {  # file name -> rank filter of comps_stats
@@ -50,7 +52,8 @@ def main():
     if cluster != conf['cluster'] or missing:
         print(f'STOP: MetaTFT cluster {cluster} (sheet: {conf["cluster"]}), comps missing: {missing}. Pick the comps again.')
         sys.exit(2)
-    for i in conf['ids']:
+    auto = rules.load_pick(new, conf['ids'])[0]  # comps added automatically (tools/rules.py)
+    for i in conf['ids'] + auto:
         save(f'det/{i}.json', f'{API}/tft-comps-api/comp_details?comp={i}&cluster_id={cluster}')
 
     old = os.path.join(base, 'mt')
@@ -61,7 +64,7 @@ def main():
         else:
             shutil.rmtree(old)
     os.rename(new, old)
-    print('fetched', len(conf['ids']), 'comps into', old)
+    print('fetched', len(conf['ids']), '+', len(auto), 'auto comps into', old)
 
 
 if __name__ == '__main__':

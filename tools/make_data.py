@@ -2,6 +2,8 @@
 usage: py -3 -I make_data.py <scratchpad> <out data.js> <out icons.txt>
 """
 import json, os, sys, re, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script folder from the path
+import rules
 sys.stdout.reconfigure(encoding='utf-8')
 base, out_js, out_icons = sys.argv[1:4]
 ja = json.load(open(base + '/mt/set19_ja.json', encoding='utf-8'))
@@ -170,8 +172,20 @@ def board_view(d, p, early_note):
 _ids = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'comps.json'), encoding='utf-8'))['ids']
 if list(META) != _ids: sys.exit(f'META and tools/comps.json differ: {list(META)} vs {_ids}')
 
-comps = []
-for cid, m in META.items():
+def off_title(name_string):
+    # MetaTFT's name = trait and unit ids ("DA_Swiftstriker19, DA_Bard19") -> Japanese names
+    return ' '.join(T[x]['name'] if x in T else U[x]['name'] for x in name_string.split(', ') if x in T or x in U)
+
+# comps added by tools/rules.py: everything comes from the data, no hand-written text
+LEVELLING = {'lvl 5': 'reroll5', 'lvl 6': 'reroll6', 'lvl 7': 'reroll7', 'Fast 8': 'fast8', 'Fast 9': 'fast9', 'Standard': 'fast8'}
+def auto_meta(cid):
+    d = draft[cid]
+    names = [x for x in d['key'].split(', ') if x in d['board']]
+    carry = names[0] if names else max(d['unit_items'], key=lambda u: len(d['unit_items'][u]))
+    return dict(carry=carry, title=off_title(d['key']), style=LEVELLING.get(d['levelling'], 'fast8'), key=[], plan='', quit='', auto=True)
+
+comps, auto_comps = [], []
+for cid, m in list(META.items()) + [(k, auto_meta(k)) for k in draft if k not in META]:
     d = draft[cid]
     if any(m['carry'] not in b for b in [d['board']] + [f['board'] for f in d['forms']]):
         sys.exit(f'{cid}: carry {m["carry"]} is not on every final board')
@@ -182,8 +196,8 @@ for cid, m in META.items():
     forms = [board_view(d, p, m.get('early_note')) | {'label': f['label'], 'plan': f.get('plan') or m['plan'], 'quit': f.get('quit') or m['quit'],
                                                        'boardStat': p['board_stat']}
              for f, p in zip(m.get('forms', []), d['forms'])]
-    comps.append({
-        'id': cid, 'title': m['title'], 'carry': U_(m['carry']), 'style': m['style'], 'styleLabel': STYLE[m['style']],
+    (auto_comps if m.get('auto') else comps).append({
+        'id': cid, 'auto': bool(m.get('auto')), 'title': m['title'], 'carry': U_(m['carry']), 'style': m['style'], 'styleLabel': STYLE[m['style']],
         'stats': d['stats'], 'pick': d['pick'], 'statsGold': d['stats_gold'],
         **main,
         'early': [U_(u) for u in early], 'earlyNote': m.get('early_note', ''),
@@ -221,26 +235,15 @@ for a, near in HERO.items():
 
 # off-meta candidates: rarely picked comps with a good Emerald+ average or a high 1st-place rate (no hand-written notes; few games, so shown as hints only).
 # hero-augment comps (shown under heroes) and the comps of this sheet are left out.
-OFF_MAX_PICK, OFF_MIN_N, OFF_MAX_AVG, OFF_MIN_WIN = 1.0, 100, 4.6, 12.0  # pick %, games, average place, 1st-place %
+# off-meta box: comps picked by under 1% that pass tools/rules.py (sorted by average place)
 em = {r['cluster']: r for r in json.load(open(base + '/mt/comps_stats_emerald.json', encoding='utf-8'))['results']}
-def fstat(r):
-    p = r['places'][:8]; n = r['count']
-    return {'n': n, 'avg': round(sum((i + 1) * v for i, v in enumerate(p)) / n, 2), 'win': round(p[0] / n * 100, 1), 'top4': round(sum(p[:4]) / n * 100, 1)}
-def off_title(name_string):
-    # MetaTFT's name = trait and unit ids ("DA_Swiftstriker19, DA_Bard19") -> Japanese names
-    return ' '.join(T[x]['name'] if x in T else U[x]['name'] for x in name_string.split(', ') if x in T or x in U)
 offmeta = []
-for k, r in em.items():
-    c = cdet.get(k)
-    if not k or not c or k in META or 'HeroAugment' in c['name_string'] or k not in gold: continue
-    st_ = fstat(r)
-    if st_['n'] < OFF_MIN_N or r['count'] / em['']['places'][0] * 100 >= OFF_MAX_PICK: continue
-    if st_['avg'] > OFF_MAX_AVG and st_['win'] < OFF_MIN_WIN: continue
+for k in rules.pick(em, cdet, gold, list(META))[1]:
+    c = cdet[k]
     units = [x for x in c['units_string'].split(', ') if x in U and U[x]['cost']]
     carry = next((x for x in c['name_string'].split(', ') if x in units), units[0])
-    offmeta.append({'id': k, 'title': off_title(c['name_string']), 'carry': U_(carry), 'stats': st_, 'statsGold': gstat(gold[k]),
+    offmeta.append({'id': k, 'title': off_title(c['name_string']), 'carry': U_(carry), 'stats': rules.fstat(em[k]), 'statsGold': gstat(gold[k]),
                     'board': [U_(x) | {'star3': x in c['stars']} for x in units]})
-offmeta.sort(key=lambda o: o['stats']['avg'])
 
 # item recipe grid
 COMP = ['DA_Component_BFSword', 'DA_Component_RecurveBow', 'DA_Component_NeedlesslyLargeRod', 'DA_Component_TearOfTheGoddess',
@@ -325,11 +328,11 @@ from_ = fetched - datetime.timedelta(days=STAT_DAYS)
 days_label = f'{from_.month}/{from_.day}〜{fetched.month}/{fetched.day}(約{STAT_DAYS}日)'
 data = {'meta': {'patch': '19.1b', 'set': 'Set 19「Prismatic Tour」', 'fetched': fetched.strftime('%Y-%m-%d'),
                  'rank': 'エメラルド以上', 'boards': main_total, 'boardsGold': gold['']['places'][0], 'days': days_label},
-        'comps': comps, 'components': components, 'recipes': recipes, 'use': use,
+        'comps': comps, 'autoComps': auto_comps, 'components': components, 'recipes': recipes, 'use': use,
         'flowAug': flowAug, 'heroes': heroes, 'offmeta': offmeta, 'expertS': expert.get('S', []), 'units': units_info, 'traits': traits_info}
 open(out_js, 'w', encoding='utf-8').write('window.TFT=' + json.dumps(data, ensure_ascii=False) + ';\n')
 open(out_icons, 'w', encoding='utf-8').write('\n'.join(f'{k} {v}' for k, v in sorted(icons)))
-print('comps', len(comps), 'icons', len(icons), 'recipes', len(recipes))
+print('comps', len(comps), '+ auto', len(auto_comps), 'icons', len(icons), 'recipes', len(recipes))
 for o in offmeta: print('offmeta', o['title'], o['stats'], 'gold', o['statsGold']['avg'])
 for c in comps:
     print(c['title'], c['stats'], [u['name'] + ('*' if u['unlock'] else '') for u in c['board']])

@@ -1,11 +1,16 @@
 """Build cheat-sheet data (data.json) from MetaTFT API dumps.
-usage: py -3 -I build_data.py <scratchpad> <out.json> <cluster ids comma separated> [--verbose]
+usage: py -3 -I build_data.py <scratchpad> <out.json> [--verbose]
+Comps = the hand-written ones (tools/comps.json) + the automatic ones (tools/rules.py).
 """
-import json, sys, ast
+import json, os, sys, ast
 from collections import Counter
 sys.stdout.reconfigure(encoding='utf-8')
-base, out, ids = sys.argv[1], sys.argv[2], sys.argv[3].split(',')
-VERBOSE = '--verbose' in sys.argv[4:]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script folder from the path
+import rules
+base, out = sys.argv[1], sys.argv[2]
+VERBOSE = '--verbose' in sys.argv[3:]
+hand = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'comps.json'), encoding='utf-8'))['ids']
+ids = hand + rules.load_pick(base + '/mt', hand)[0]
 L = lambda p: json.load(open(base + '/mt/' + p, encoding='utf-8'))
 cd = L('comps_data.json')['results']['data']['cluster_details']
 # main stats band (Emerald+ since 2026-12-05); gold+ is kept for small comps
