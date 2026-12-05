@@ -1,0 +1,335 @@
+"""Assemble TFT cheat-sheet data.js from draft data + hand-written notes.
+usage: py -3 -I make_data.py <scratchpad> <out data.js> <out icons.txt>
+"""
+import json, os, sys, re, datetime
+sys.stdout.reconfigure(encoding='utf-8')
+base, out_js, out_icons = sys.argv[1:4]
+ja = json.load(open(base + '/mt/set19_ja.json', encoding='utf-8'))
+draft = {c['id']: c for c in json.load(open(base + '/data_draft.json', encoding='utf-8'))['comps']}
+tiers = json.load(open(base + '/mt/aug_tiers.json', encoding='utf-8'))['content']['content']['tierList']
+TIER = {x['id']: t['label'] for t in tiers for x in t['content']}
+U = {u['apiName']: u for u in ja['units']}
+T = {t['apiName']: t for t in ja['traits']}
+I = {i['apiName']: i for i in ja['items']}
+A = {a['apiName']: a for a in ja['augments']}
+icons = set()
+
+def strip(s): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s or '')).strip()
+
+# hand-written notes per comp (carry, style, plan, when to quit). Stats come from data.
+# carry = the comp's main damage unit (its icon in lists); the top item holder is often a tank, so it is picked by hand.
+META = {
+ '430027': dict(carry='DA_Neeko19', title='K/DA ニーコ', style='reroll5', key=['DA_KDA19_StarPower', 'DA_KDA19_RunningWild'],
+   plan='序盤はイブリン・グラガス・リリア・ニーコ。イブリンは「K/DA」か「反逆者」を3種類で解放。セラフィーンはステージ2のドラフトまでに4回リロールで解放。Lv5で止めて3-1からロールし、ニーコ・グラガス・リリア・セラフィーンを★3。その後Lv8に上げてアカリ・レオナ・エコーを足す。',
+   quit='4-1でニーコ★3が見えず、HP50以下ならロールを止めてLv8に上げ、アーリ・カイ＝サを足してアーリにも魔法アイテムを持たせる。'),
+ '430053': dict(carry='DA_Zeri19', title='早業 ゼリ', style='fast9', key=['DA_19_SwiftstrikerCrown', 'DA_Swiftstriker19_DeathByAThousandCuts'],
+   early_note='序盤は決まった形が無い。エズリアル・ガリオ・ケイン・ルシアン・セトなどでHPを残す。', plan='5コスト中心のLv9構成。序盤はガリオと前衛でHPを残し、4-2でLv8、5-1でLv9。ゼリ・ムンド・ヴァイ・ヌヌを★2に。前衛はムンド・レオナ・ガリオ・グラガス。',
+   quit='HP30以下でLv9が遠ければ、Lv8でジャックス・バード・ガリオを固めて4位を取りにいく。'),
+ '430000': dict(carry='DA_Jhin19', title='クラシック ジン', style='fast8', key=['DA_Classical19_CombatAugment', 'DA_19_VirtuososCrown'],
+   plan='序盤はナサス・カタリナ・レナータ・サミーラで耐え、ガリオ・ルシアンを足す。4-2でLv8にしてロールし、ジン★2。前衛はスレッシュ・カ・サンテ・ナサス・ガリオ。メルに魔法アイテム。スレッシュとブラッドミア(Lv8以上)の解放条件は上の赤い帯。',
+   quit='いちばん選ばれる構成の1つ。ジンを集める人が2人以上いたら、メル・ガリオを残してメルを主力にする。'),
+ '430044': dict(carry='DA_Aurora19', title='ロック オーロラ', style='fast8', key=['DA_DemonVision19_RockAllNite', 'DA_19_DemonVisionCrown'],
+   plan='序盤はアニー・ナー・カーサス・オラフで耐え、バード・ガリオ・スウェインを足す。4-2でLv8にしてロールし、オーロラ★2。オーロラに魔法アイテム(涙が多い)、アリスターにプロテクターの誓い。アリスター(Lv7)はキャスターかマークスマンにチェイン ベストを持たせると解放。パイクはLv7以上で戦闘の終わりに85ゴールド以上。',
+   quit='オーロラを集める人が多い時は、メルに魔法アイテムを移してメルを主力にする。'),
+ '430004': dict(carry='DA_Viego19', title='スレイヤー ヴィエゴ', style='reroll7', key=['DA_19_MosherCrown'],
+   plan='序盤はカミール・カタリナ・ケイン・ヴィエゴ。Lv7で止めてロールし、ヴィエゴ・ブライアー・アムムを★3。スレイヤーとTrue Damageの★合計6でヤスオ解放。19.1b(12/3)でヨネが強くなった。',
+   quit='4-2で主力2体が★3にならなければ、Lv8に上げてヨネ・ガレンで盤面を固める。'),
+ '430002': dict(carry='DA_Vayne19', title='ジャガーノート ヴェイン', style='fast8', key=['DA_DemonVision19_RockAllNite', 'DA_Pentakill19_GatheringStorm'],
+   plan='序盤はナー・オラフ・タリック。Lv7でヴェイン・ザック解放、4-3でLv8。',
+   quit='ヴェインが解放できない時は、グレイブスに物理アイテムを集めて主力にする。'),
+ '430012': dict(carry='DA_Ziggs19', title='ハイパーポップ ジグス', style='reroll5', key=['DA_Glitterbomb19_RerollExe'],
+   plan='ステージ2のドラフトまでに4回リロールしてセラフィーンを解放。ジグス★2+アイテム1個でコブコ解放。Lv5〜6でロールしてジグス・コブコ・ルル・トリスターナ・セラフィーンを★3。ハイプ900でティーモ解放。',
+   quit='同じ1〜2コストを狙う人が2人以上いたらやめる(ショップの枚数を取り合うため)。'),
+ '430022': dict(carry='DA_Xayah19', title='グォ・フォン ザヤ', style='fast9', key=['DA_Augment19_Manager_StakeholderMeeting'],
+   early_note='序盤は決まった形が無い。K/DA(イブリン・グラガス・リリア・ニーコ)やエズリアル・ガリオ・カ・サンテ・セトでHPを残し、ザヤ(4コスト)を早めに置く。',
+   plan='4-2でLv8、5-2でLv9。ザヤを盤面に置いた状態で条件を満たすと、ウーコン(味方が25000ダメージ)、リー・シン(プレイヤーに40ダメージ)、ジャンナ(利子を25ゴールド)が解放される。主力はザヤ。マネージャーの紋章があると強い。',
+   quit='ザヤが4-2までに置けないと解放が進まない。その時はレオナ・カ・サンテ・アルーンの前衛のまま、アーリ・メルに魔法アイテムを持たせる。'),
+ # --- conditional comps: high 1st-place rate, few games or a middling average; 'cond' = what must line up (shown in the flowchart) ---
+ '430008': dict(carry='DA_Kayle19', title='Pentakill ケイル', style='fast8', key=['DA_Pentakill19_GatheringStorm', 'DA_Swiftstriker19_DeathByAThousandCuts'],
+   plan='序盤はナー・カーサス・オラフ・カミール・スウェインで耐え、4-2でLv8。Pentakillか早業の駒を4種類(オラフ・ヨリック・バード・ロックなど)でLv7からケイル解放。ケイルに攻撃速度とクリティカルのアイテム(グインソー レイジブレード・ジュエル ガントレット・ストライカー フレイル)、メルに魔法アイテム、ヨリックにタンク用。19.1b(12/3)でケイルは強くなった。',
+   quit='試合数が少ない。ケイルが解放できない時は、オラフ・ヨリックを残してジャガーノート ヴェインへ。',
+   cond='Pentakillの駒が重なり、手袋・ロッドがある'),
+ '430039': dict(carry='DA_Vayne19', title='ロック ヴェイン(レル)', style='fast9', key=['DA_DemonVision19_RockAllNite', 'DA_DemonVision19_Deathbringer'],
+   early_note='序盤は決まった形が無い。カミール・ナー・オラフ・ヴァルス・ヴィエゴなどでHPを残す。',
+   plan='4-2でLv8、5-1でLv9。Lv7でヴェインを解放(条件は上の赤い帯)し、攻撃速度とクリティカルのアイテム(グインソー レイジブレード・インフィニティ エッジ・ラスト ウィスパー)。前衛はレル・スウェイン。',
+   quit='1位は取れるがトップ4は低め。Lv9が遠い時は、ヴェインをジャガーノート ヴェインの形(グレイブス・ザック・タリック)に寄せる。',
+   cond='HPに余裕があり、Lv9に届く・弓がある'),
+ '430026': dict(carry='DA_Draven19', title='K/DA ドレイヴン', style='reroll7', key=['DA_19_IllBeatsCrown'],
+   plan='序盤はドレイヴン・ナー・グラガス・カイ＝サ・オラフ。Lv7で止めてロールし、ドレイヴン・カイ＝サ・ブラウムを★3。前衛はブラウム・グラガス・オラフ・ヨリック。その後Lv8でツイステッド・フェイトを足す。',
+   quit='カイ＝サかドレイヴンを狙う人(反逆者 キヤナなど)が多い時は、ロールを止めてLv8に上げ、ジャガーノート ヴェインへ。',
+   cond='序盤にドレイヴンとカイ＝サが重なる'),
+ '430024': dict(carry='DA_19_Ahri', title='K/DA アーリ(メル)', style='fast8', key=['DA_BodyguardTraining'],
+   early_note='序盤はK/DA(イブリン・グラガス・リリア・ニーコ)で耐える。',
+   plan='4-2でLv8にしてロールし、アーリ★2。アーリとメルに魔法アイテム(ロッド・涙が多い)。前衛はガレン・レオナ・カ・サンテ・ガリオ。19.1b(12/3)でアーリは弱くなった。',
+   quit='1位は取れるがトップ4は低め。アーリを集める人が2人以上いたら、メルに魔法アイテムを寄せる。',
+   cond='ロッド・涙が多く、アーリが早く★2になる'),
+ '430037': dict(carry='DA_Qiyana19', title='反逆者 キヤナ', style='reroll6', key=['DA_19_RenegadeCrown', 'DA_Renegade19_HighRolling'],
+   plan='序盤からケネン・ナサス・キヤナ・サミーラ。サミーラは、アイテム2個を「クラシック」「反逆者」「トリックショット」の駒に持たせると解放。Lv6で止めてロールし、キヤナ・サミーラ・ナサスを★3。その後Lv7〜8でエコー・ドレイヴン・ブラウム・グレイブスを足す。',
+   quit='キヤナが★3にならない時は、ロールを止めてLv8に上げ、グレイブスに物理アイテムを移す。',
+   cond='序盤にキヤナとサミーラが重なる',
+   forms=[dict(label='反逆者型'),
+          dict(label='K/DA型', plan='序盤はケネン・ナサス・キヤナ・サミーラ。Lv6でキヤナを★3にしたあと、イブリン・グラガス(K/DA)を★3にしてオーロラ・カ・サンテを足す。イブリンは「K/DA」か「反逆者」を3種類で解放。',
+               quit='イブリン・グラガスが★3にならない時は、反逆者型(ドレイヴン・サミーラ・ナサス)に戻す。')],
+   fork=dict(at='Lv6〜7', rows=[['重なっている駒', 'サミーラ・ナサス・ドレイヴン', 'イブリン・グラガス'],
+                               ['同じ駒を狙う人', 'ドレイヴンが少ない', 'K/DA ニーコが少ない']])),
+}
+STYLE = {'reroll5': 'リロール(Lv5)', 'reroll6': 'リロール(Lv6)', 'reroll7': 'リロール(Lv7)', 'fast8': 'Lv8を急ぐ', 'fast9': 'Lv9を急ぐ'}
+
+def U_(a):
+    icons.add(('champions', a)); u = U[a]
+    return {'id': a, 'name': u['name'], 'cost': u['cost'], 'unlock': strip((u.get('unlock') or {}).get('manual_conditions', '')),
+            'unlockLv': (u.get('unlock') or {}).get('levelRequired')}
+def I_(a):
+    icons.add(('items', a)); return {'id': a, 'name': I[a]['name']}
+def A_(a):
+    icons.add(('augments', a)); x = A[a]
+    return {'id': a, 'name': x['name'], 'rarity': x['rarity'], 'tier': TIER.get(x['apiName'], '-'), 'desc': strip(x['desc'])[:90]}
+def T_(t):
+    icons.add(('traits', t['id'])); return t
+
+def emblems_for(cid, board):
+    det = json.load(open(f'{base}/mt/det/{cid}.json', encoding='utf-8'))['results']
+    # emblem and trait ids differ in case for some traits (DA_IllBeats19_Emblem vs DA_Illbeats19), so compare in lower case
+    tr = {t.lower() for u in board for t in (U[u].get('traitApiNames') or [])}
+    out = []
+    for x in sorted(det['itemNames'], key=lambda x: -x['count']):
+        e = x['itemNames']
+        if not e.endswith('_Emblem') or x['count'] < 300 or e not in I: continue
+        if e.replace('_Emblem', '').lower() in tr: out.append(I_(e) | {'avg': round(x['avg'], 2), 'n': x['count']})
+    return out[:3]
+
+def roll_level(cid, style):
+    # level with the most rerolls per game; an "Lv8を急ぐ" comp's rolldown is counted up to Lv8 (later Lv9 rolls are the endgame, not its plan)
+    det = json.load(open(f'{base}/mt/det/{cid}.json', encoding='utf-8'))['results']
+    cap = 8 if style == 'fast8' else 99
+    rr = {int(k): v['rerolls'] / max(v['matches'], 1) for k, v in det['rerolls'].items() if k.isdigit() and int(k) <= cap}
+    return str(max(rr, key=rr.get))
+
+def board_units(us): return [U_(u) for u in us if u in U and U[u]['cost']]
+
+def early_step(lv, e):
+    out = {'lv': lv, 'share': e['share'], 'avg': e['avg'], 'win': e['win'], 'n': e['n'], 'units': board_units(e['units'])}
+    if e.get('strong'):
+        s_ = e['strong']; out['strong'] = {'share': s_['share'], 'avg': s_['avg'], 'win': s_['win'], 'n': s_['n'], 'units': board_units(s_['units'])}
+    return out
+
+def role(a): return (U[a].get('role') or '')
+
+def dmg_type(items):
+    # Magic / Attack by the carry's items (items tagged with only one of them decide)
+    c = {'Magic': 0, 'Attack': 0}
+    for it in items:
+        tags = I.get(it, {}).get('tags') or []
+        m, a = 'Item.Equippable.Category.Magic' in tags, 'Item.Equippable.Category.Attack' in tags
+        if m and not a: c['Magic'] += 1
+        if a and not m: c['Attack'] += 1
+    return 'Magic' if c['Magic'] >= c['Attack'] else 'Attack'
+
+def progress_items(d, builds):
+    # heuristic, not stats: put the final holders' items on an early (Lv4-5) unit of the same role
+    early = [u for u in ((d['early'].get('5') or d['early'].get('4') or {}).get('units') or []) if u in U and U[u]['cost']]
+    out = []
+    for b in builds[:3]:
+        final, items = b['unit'], b['items']
+        tank = 'Tank' in role(final)
+        if final in early: holder = final
+        else:
+            if tank: cand = [u for u in early if 'Tank' in role(u)]
+            else:
+                t = dmg_type(items)
+                cand = [u for u in early if t in role(u) and 'Tank' not in role(u)] or [u for u in early if 'Tank' not in role(u)]
+            used = {o['holder']['id'] for o in out}
+            cand = [u for u in cand if u not in used] or cand
+            holder = max(cand, key=lambda u: U[u]['cost']) if cand else None
+        if holder: out.append({'holder': U_(holder), 'final': U_(final), 'items': [I_(i) for i in items]})
+    return out
+
+def planner_code(board):
+    # in-game Team Planner code: "02" + 10 slots of 3-hex unit codes ("000" = empty) + set name (same format MetaTFT copies)
+    codes = [U[u]['code'] for u in board if U[u].get('code')][:10]
+    if len(codes) != len(board): print('WARN planner code missing for', [u for u in board if not U[u].get('code')])
+    return '02' + ''.join(c.rjust(3, '0') for c in codes) + '000' * (10 - len(codes)) + 'TFTSet19'
+
+def item_use(x):
+    return I_(x['item']) | {'n': x['n'], 'avg': x['avg'], 'holders': [U_(h['unit']) | {'n': h['n'], 'avg': h['avg']} for h in x['holders']]}
+
+def board_view(d, p, early_note):
+    # the parts of a comp page that change with the final board (one per type when a comp has several)
+    return {
+        'board': [dict(U_(u), star3=u in p['stars3'], items=[I_(i) for i in p['unit_items'].get(u, [])]) for u in p['board']],
+        'traits': [T_(t) for t in p['traits'] if (t['bp'] or 0) >= 2 or (t['id'] == 'DA_KDA19' and t['n'] >= 3)],
+        'builds': [{'unit': U_(b['unit']), 'items': [I_(i) for i in b['items']], 'avg': b['avg'],
+                    'rec': [I_(r['item']) | {k: r[k] for k in ('n', 'avg', 'delta', 'pick')} for r in p['rec_items'].get(b['unit'], [])]} for b in p['builds']],
+        'components': [I_(c) | {'n': n} for c, n in p['components']],
+        'placement': p['placement'],
+        'plannerCode': planner_code(p['board']),
+        'progressItems': [] if early_note else progress_items(d, p['builds']),
+        'variants': [{'lv': v['lv'], 'units': [U_(u) for u in v['units']], 'add': v['add'], 'drop': v['drop'], 'avg': v['avg'], 'n': v['n']} for v in p['variants']],
+    }
+# tools/comps.json is what fetch.py downloads and daily.py builds: it must list the same comps in the same order
+_ids = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'comps.json'), encoding='utf-8'))['ids']
+if list(META) != _ids: sys.exit(f'META and tools/comps.json differ: {list(META)} vs {_ids}')
+
+comps = []
+for cid, m in META.items():
+    d = draft[cid]
+    if any(m['carry'] not in b for b in [d['board']] + [f['board'] for f in d['forms']]):
+        sys.exit(f'{cid}: carry {m["carry"]} is not on every final board')
+    if bool(m.get('forms')) != bool(d['forms']) or len(m.get('forms', [])) != len(d['forms']):
+        sys.exit(f'{cid}: META forms and build_data FORMS do not match')
+    early = [u for u in ((d['early'].get('6') or d['early'].get('5') or {}).get('units') or []) if u in U and U[u]['cost']]
+    main = board_view(d, d, m.get('early_note'))
+    forms = [board_view(d, p, m.get('early_note')) | {'label': f['label'], 'plan': f.get('plan') or m['plan'], 'quit': f.get('quit') or m['quit'],
+                                                       'boardStat': p['board_stat']}
+             for f, p in zip(m.get('forms', []), d['forms'])]
+    comps.append({
+        'id': cid, 'title': m['title'], 'carry': U_(m['carry']), 'style': m['style'], 'styleLabel': STYLE[m['style']],
+        'stats': d['stats'], 'pick': d['pick'], 'statsGold': d['stats_gold'],
+        **main,
+        'early': [U_(u) for u in early], 'earlyNote': m.get('early_note', ''),
+        'levels': d['levels'], 'rollLevel': roll_level(cid, m['style']),
+        'emblems': emblems_for(cid, d['board']),
+        'earlySteps': [early_step(lv, d['early'][lv]) for lv in ('4', '5', '6', '7') if lv in d['early']],
+        'finalLv': d['final_lv'], 'finalAvgBoard': d['final_avg_board'], 'overallAvg': d['overall_avg'],
+        'emblemUse': [item_use(x) for x in d['emblem_use']],
+        'artifactUse': [item_use(x) for x in d['artifact_use']],
+        'augs': [A_(a) for a in m['key']],
+        'plan': forms[0]['plan'] if forms else m['plan'], 'quit': forms[0]['quit'] if forms else m['quit'], 'cond': m.get('cond', ''),
+        'forms': forms, 'fork': m.get('fork'),
+    })
+
+# hero augments: taking one makes that unit a carry and sets the comp. Stats = MetaTFT's own comp for the augment
+# (the largest one, gold+; Emerald+ mostly has under 30 games). 'near' = hand-picked comps of this sheet that share its units.
+HERO = {'DA_Renekton19_HeroAugment': ['430053'], 'DA_Kennen19_HeroAugment': ['430037'], 'DA_Olaf19_HeroAugment': ['430002', '430026'],
+        'DA_Annie19_HeroAugment': [], 'DA_Elise19_HeroAugment': [], 'DA_Sett19_HeroAugment': [],
+        'DA_Lillia19_HeroAugment': ['430027']}
+cdet = json.load(open(base + '/mt/comps_data.json', encoding='utf-8'))['results']['data']['cluster_details']
+gold = {r['cluster']: r for r in json.load(open(base + '/mt/comps_stats_gold.json', encoding='utf-8'))['results']}
+def gstat(r):
+    p = r['places'][:8]; n = r['count']
+    return {'n': n, 'avg': round(sum((i + 1) * v for i, v in enumerate(p)) / n, 2)}
+heroes = []
+for a, near in HERO.items():
+    if any(k not in META for k in near): sys.exit(f'HERO {a}: near comp not in META {[k for k in near if k not in META]}')
+    cs = [k for k, c in cdet.items() if a in c['name_string'] and k in gold]
+    if not cs: sys.exit(f'no MetaTFT comp for {a}')
+    k = max(cs, key=lambda k: gold[k]['count'])
+    lvl = re.search(r'\d+', cdet[k]['levelling'] or '')
+    heroes.append(A_(a) | {'lv': int(lvl.group()) if lvl else None, 'gold': gstat(gold[k]), 'near': near,
+                           # units MetaTFT marks as 3-star that are also on the final board = the reroll targets
+                           'units': [U_(x) for x in cdet[k]['stars'] if x in U and U[x]['cost'] and x in cdet[k]['units_string'].split(', ')]})
+
+# off-meta candidates: rarely picked comps with a good Emerald+ average or a high 1st-place rate (no hand-written notes; few games, so shown as hints only).
+# hero-augment comps (shown under heroes) and the comps of this sheet are left out.
+OFF_MAX_PICK, OFF_MIN_N, OFF_MAX_AVG, OFF_MIN_WIN = 1.0, 100, 4.6, 12.0  # pick %, games, average place, 1st-place %
+em = {r['cluster']: r for r in json.load(open(base + '/mt/comps_stats_emerald.json', encoding='utf-8'))['results']}
+def fstat(r):
+    p = r['places'][:8]; n = r['count']
+    return {'n': n, 'avg': round(sum((i + 1) * v for i, v in enumerate(p)) / n, 2), 'win': round(p[0] / n * 100, 1), 'top4': round(sum(p[:4]) / n * 100, 1)}
+def off_title(name_string):
+    # MetaTFT's name = trait and unit ids ("DA_Swiftstriker19, DA_Bard19") -> Japanese names
+    return ' '.join(T[x]['name'] if x in T else U[x]['name'] for x in name_string.split(', ') if x in T or x in U)
+offmeta = []
+for k, r in em.items():
+    c = cdet.get(k)
+    if not k or not c or k in META or 'HeroAugment' in c['name_string'] or k not in gold: continue
+    st_ = fstat(r)
+    if st_['n'] < OFF_MIN_N or r['count'] / em['']['places'][0] * 100 >= OFF_MAX_PICK: continue
+    if st_['avg'] > OFF_MAX_AVG and st_['win'] < OFF_MIN_WIN: continue
+    units = [x for x in c['units_string'].split(', ') if x in U and U[x]['cost']]
+    carry = next((x for x in c['name_string'].split(', ') if x in units), units[0])
+    offmeta.append({'id': k, 'title': off_title(c['name_string']), 'carry': U_(carry), 'stats': st_, 'statsGold': gstat(gold[k]),
+                    'board': [U_(x) | {'star3': x in c['stars']} for x in units]})
+offmeta.sort(key=lambda o: o['stats']['avg'])
+
+# item recipe grid
+COMP = ['DA_Component_BFSword', 'DA_Component_RecurveBow', 'DA_Component_NeedlesslyLargeRod', 'DA_Component_TearOfTheGoddess',
+        'DA_Component_ChainVest', 'DA_Component_NegatronCloak', 'DA_Component_GiantsBelt', 'DA_Component_SparringGloves',
+        'DA_Component_Spatula', 'DA_Component_FryingPan']
+recipes = {}
+for i in ja['items']:
+    c = i.get('composition') or []
+    if len(c) == 2 and 'Item.Equippable.Item.Craftable' in (i.get('tags') or []):
+        recipes['|'.join(sorted(c))] = I_(i['apiName'])
+use = {}
+for c in comps:
+    for b in c['builds']:
+        for it in b['items']: use.setdefault(it['id'], []).append(c['title'])
+components = [I_(c) for c in COMP]
+
+# general augments for the flowchart (direction-setting only)
+FLOW_AUG = {
+ 'reroll': ['DA_PandorasBench', 'DA_RollingForDays', 'DA_PatienceIsAVirtue', 'DA_WorththeWaitII', 'DA_CaretakersAlly', 'DA_CalculatedLoss'],
+ 'fast': ['DA_EpicRolldown', 'DA_KnowledgeDownload', 'DA_ExplosiveGrowth', 'DA_PatientStudy', 'DA_TimeSkip', 'DA_SlamminPlus'],
+ 'emblem': ['DA_SpreadingRoots', 'DA_TheTraitTree', 'DA_BranchingOut', 'DA_BranchingOutPlus'],
+ 'ad': ['DA_SwordSmith1', 'DA_Swordsmith', 'DA_CarveAPath'],
+ 'ap': ['DA_StaffSmith1', 'DA_Staffsmith', 'DA_CasterApprentice', 'DA_FlowingTears'],
+}
+flowAug = {k: [A_(a) for a in v if a in A] for k, v in FLOW_AUG.items()}
+expert = {t['label']: [A_(x['id']) for x in t['content'] if x['id'] in A][:40] for t in tiers if t['label'] in ('S',)}
+
+# unit details for hover cards, and trait breakpoints for early boards
+def num(v, fmt):
+    if fmt in ('p', 'percent', 'P'): v = v * 100
+    r = round(v, 1); r = int(r) if r == int(r) else r
+    return f'{r}%' if fmt in ('p', 'percent', 'P') else str(r)
+def by_star(vals, fmt):
+    vs = [num(v, fmt) for v in vals[:3]]
+    return vs[0] if len(set(vs)) == 1 else '/'.join(vs)
+def ability_text(u):
+    ab = u.get('ability') or {}
+    attr = ab.get('attributeValues') or u.get('attributeValues') or {}
+    curve = u.get('curveValues') or {}
+    def attr_sub(m):
+        k = re.search(r'attributeI[dD]="([^"]+)"', m.group(0))
+        v = attr.get(k.group(1)) if k else None
+        fmt = re.search(r'format="([^"]+)"', m.group(0))
+        return by_star(v, fmt.group(1) if fmt else '') if v else '—'
+    def curve_sub(m):
+        row = re.search(r'row="([^"]+)"', m.group(0)); fmt = re.search(r'format="([^"]+)"', m.group(0))
+        v = curve.get(row.group(1)) if row else None
+        if not v: return '—'
+        step = lambda star: [y for x, y in v if x <= star][-1]  # step table keyed by star level
+        return by_star([step(1), step(2), step(3)], fmt.group(1) if fmt else '')
+    s = ab.get('desc') or ''
+    s = re.sub(r'<TFTAttribute[^>]*/>', attr_sub, s)
+    s = re.sub(r'<TFTCurveTable[^>]*/>', curve_sub, s)
+    s = re.sub(r'<br\s*/?>', '\n', s)
+    s = re.sub(r'<[^>]+>', '', s)
+    s = re.sub(r'[ \t]+', ' ', s)
+    return re.sub(r'\n\s*\n+', '\n', s.replace('\r', '')).strip()
+units_info, traits_info = {}, {}
+for kind, a in sorted(icons):
+    if kind != 'champions' or a not in U: continue
+    u = U[a]; st = u.get('stats') or {}
+    tl = [t for t in (u.get('traitApiNames') or []) if t in T]
+    for t in tl:
+        tt = T[t]
+        # unique (one-unit) traits and traits without a unit-count breakpoint are active with 1 unit
+        bps = [1] if tt.get('type') == 'unique' else sorted({e['minUnits'] for e in tt['effects'] if e.get('minUnits')}) or [1]
+        star = any('icon.Star' in (e.get('desc') or '') for e in tt['effects'])
+        traits_info[t] = {'name': tt['name'], 'bps': bps, 'star': star}
+    units_info[a] = {'traits': [{'id': t, 'name': T[t]['name']} for t in tl],
+                     'role': ja['roles'].get(u.get('role'), ''),
+                     'hp': st.get('hp'), 'ad': st.get('damage'), 'as': st.get('attackSpeed'), 'range': st.get('range'),
+                     'mana': f"{st.get('initialMana', 0)}/{st.get('mana', 0)}",
+                     'ab': (u.get('ability') or {}).get('name', ''), 'desc': ability_text(u)}
+for t in list(traits_info): icons.add(('traits', t))
+
+main_stats = json.load(open(base + '/mt/comps_stats_emerald.json', encoding='utf-8'))
+main_total = main_stats['results'][0]['places'][0]
+# fetched date and the 3-day window come from the dump itself (MetaTFT 'updated' = ms since epoch)
+STAT_DAYS = 3  # same as days= in the comps_stats URL (README)
+fetched = datetime.datetime.fromtimestamp(main_stats['updated'] / 1000)
+from_ = fetched - datetime.timedelta(days=STAT_DAYS)
+days_label = f'{from_.month}/{from_.day}〜{fetched.month}/{fetched.day}(約{STAT_DAYS}日)'
+data = {'meta': {'patch': '19.1b', 'set': 'Set 19「Prismatic Tour」', 'fetched': fetched.strftime('%Y-%m-%d'),
+                 'rank': 'エメラルド以上', 'boards': main_total, 'boardsGold': gold['']['places'][0], 'days': days_label},
+        'comps': comps, 'components': components, 'recipes': recipes, 'use': use,
+        'flowAug': flowAug, 'heroes': heroes, 'offmeta': offmeta, 'expertS': expert.get('S', []), 'units': units_info, 'traits': traits_info}
+open(out_js, 'w', encoding='utf-8').write('window.TFT=' + json.dumps(data, ensure_ascii=False) + ';\n')
+open(out_icons, 'w', encoding='utf-8').write('\n'.join(f'{k} {v}' for k, v in sorted(icons)))
+print('comps', len(comps), 'icons', len(icons), 'recipes', len(recipes))
+for o in offmeta: print('offmeta', o['title'], o['stats'], 'gold', o['statsGold']['avg'])
+for c in comps:
+    print(c['title'], c['stats'], [u['name'] + ('*' if u['unlock'] else '') for u in c['board']])

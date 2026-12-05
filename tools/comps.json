@@ -1,0 +1,6 @@
+{
+  "_note": "The comps on the sheet. MetaTFT renumbers comps when it re-clusters (cluster 429 -> 430 on 2026-12-04); the daily job stops when cluster or any id no longer matches. Order = standard 8, then conditional 5.",
+  "cluster": "430",
+  "ids": ["430027", "430053", "430000", "430044", "430004", "430002", "430012", "430022",
+          "430008", "430039", "430026", "430024", "430037"]
+}

@@ -529,6 +529,11 @@ window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs
 let start='flow';try{start=localStorage.getItem('tft-tab')||start}catch(e){}
 const h=location.hash.slice(1);if(tabs.some(b=>b.dataset.t===h))start=h;
 show(start);
+// ?measure: page height of every tab, comp and board type, written to #measure-result for tools/measure.py
+if(new URLSearchParams(location.search).has('measure'))addEventListener('load',async()=>{await document.fonts.ready;const H=()=>document.documentElement.scrollHeight,r=[];
+ for(const b of tabs){show(b.dataset.t);r.push([b.dataset.t,H()])}
+ show('comps');for(const c of CS)for(let f=0;f<(c.forms.length||1);f++){formSel[c.id]=f;openComp(c.id);r.push([c.id+(c.forms.length?'#'+f:''),H()])}
+ const p=document.createElement('pre');p.id='measure-result';p.textContent=JSON.stringify({w:innerWidth,h:innerHeight,r});document.body.append(p)});
 }
 </script>
 <div id="tip" role="tooltip"></div>

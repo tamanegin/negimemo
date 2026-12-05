@@ -1,4 +1,4 @@
-# Only the published page goes to GitHub Pages; notes, tools and raw data stay local.
+# Only the page and the scripts that rebuild it (tools/, .github/) go to GitHub; notes and raw data stay local.
 /*
 !/.gitignore
 !/.nojekyll
@@ -8,3 +8,5 @@
 !/bg/
 /bg/*
 !/bg/game.jpg
+!/tools/
+!/.github/

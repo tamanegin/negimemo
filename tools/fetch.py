@@ -1,0 +1,68 @@
+"""Download the MetaTFT dumps the sheet is built from into <base>/mt.
+usage: py -3 -I fetch.py <base dir> [--keep-old]
+  --keep-old  move an existing <base>/mt to <base>/mt_<its fetch time> instead of replacing it
+Exit code 2 = MetaTFT re-clustered or dropped a comp of the sheet (tools/comps.json): the comps must be picked again by hand.
+"""
+import json, os, shutil, sys, time, urllib.request, datetime
+
+API = 'https://api-hc.metatft.com'
+RANKS = {  # file name -> rank filter of comps_stats
+    'comps_stats_emerald.json': 'EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER',
+    'comps_stats_plat.json': 'PLATINUM,EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER',
+    'comps_stats_gold.json': 'GOLD,PLATINUM,EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER',
+}
+DAYS = 3  # same window as STAT_DAYS in make_data.py
+HEADERS = {'User-Agent': 'negimemo-cheatsheet/1.0 (personal, about 20 requests a day)'}
+
+
+def get(url):
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        body = r.read()
+    json.loads(body)  # fail early on an error page
+    time.sleep(1)  # be gentle with an unofficial API
+    return body
+
+
+def main():
+    base = sys.argv[1]
+    keep_old = '--keep-old' in sys.argv[2:]
+    conf = json.load(open(os.path.join(os.path.dirname(__file__), 'comps.json'), encoding='utf-8'))
+    new = os.path.join(base, 'mt_new')
+    shutil.rmtree(new, ignore_errors=True)
+    os.makedirs(os.path.join(new, 'det'))
+
+    def save(name, url):
+        open(os.path.join(new, name), 'wb').write(get(url))
+
+    save('comps_data.json', f'{API}/tft-comps-api/comps_data?queue=1100')
+    for name, rank in RANKS.items():
+        save(name, f'{API}/tft-comps-api/comps_stats?queue=1100&patch=current&days={DAYS}&rank={rank}&permit_filter_adjustment=false')
+    shutil.copy(os.path.join(new, 'comps_stats_emerald.json'), os.path.join(new, 'comps_stats.json'))  # for analyze.py
+    save('set19_ja.json', 'https://data.metatft.com/lookups/TFTSet19_latest_ja_jp.json')
+    save('aug_tiers.json', f'{API}/tft-stat-api/augments_tiers')
+
+    # stop before the per-comp downloads if MetaTFT renumbered its comps
+    cd = json.load(open(os.path.join(new, 'comps_data.json'), encoding='utf-8'))['results']['data']
+    em = {r['cluster'] for r in json.load(open(os.path.join(new, 'comps_stats_emerald.json'), encoding='utf-8'))['results']}
+    cluster = str(cd['cluster_id'])
+    missing = [i for i in conf['ids'] if i not in cd['cluster_details'] or i not in em]
+    if cluster != conf['cluster'] or missing:
+        print(f'STOP: MetaTFT cluster {cluster} (sheet: {conf["cluster"]}), comps missing: {missing}. Pick the comps again.')
+        sys.exit(2)
+    for i in conf['ids']:
+        save(f'det/{i}.json', f'{API}/tft-comps-api/comp_details?comp={i}&cluster_id={cluster}')
+
+    old = os.path.join(base, 'mt')
+    if os.path.exists(old):
+        if keep_old:
+            ts = json.load(open(os.path.join(old, 'comps_stats_emerald.json'), encoding='utf-8'))['updated'] / 1000
+            os.rename(old, os.path.join(base, 'mt_' + datetime.datetime.fromtimestamp(ts).strftime('%Y%m%d-%H%M')))
+        else:
+            shutil.rmtree(old)
+    os.rename(new, old)
+    print('fetched', len(conf['ids']), 'comps into', old)
+
+
+if __name__ == '__main__':
+    main()

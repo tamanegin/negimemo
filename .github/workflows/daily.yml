@@ -1,0 +1,29 @@
+# Numbers-only daily update of the web page: refetch MetaTFT, rebuild data.js, check every page fits 1920x1080, push.
+# The comps themselves are not changed here. If MetaTFT re-clusters, the run fails (exit 2) and the comps
+# must be picked again by hand (README). The claude.ai artifact is not touched.
+name: daily-update
+on:
+  schedule:
+    - cron: '0 21 * * *'  # 06:00 JST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: daily-update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Tokyo  # make_data.py writes the fetch date in local time
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update data.js
+        run: python3 -I tools/daily.py "$RUNNER_TEMP/work"
+      - name: Commit and push if changed
+        run: |
+          git add data.js icons
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Daily stats update ($(date +%F))"
+          git push
