@@ -99,6 +99,9 @@ img.tr{background:#2b2550;padding:3px}
 .clist button small{font-size:11.5px;color:var(--dim)}
 .clist button[aria-current=true]{border-color:var(--gold);background:#2b2412;box-shadow:0 0 0 1px var(--gold) inset}
 .clist .hint{margin:4px 2px 0}
+.off{margin-top:8px;border-top:1px dashed var(--ln);padding-top:5px}.off .lab{font-size:12.5px;font-weight:700;color:var(--gold)}.off .lab small{font-weight:400;color:var(--dim);font-size:11px}
+.off .orow{margin-top:4px}.off .ot{display:flex;justify-content:space-between;gap:4px;font-size:12px;line-height:1.2}.off .ot b{flex:none}.off .ot span{color:var(--dim);font-size:11px;white-space:nowrap}
+.off .ob{display:flex;flex-wrap:wrap;gap:1px}.off .u{width:24px}.off .u img{width:22px;height:22px;border-width:1.5px;border-radius:4px}.off .u .s3,.off .u .lk{display:none}
 .page{display:flex;flex-direction:column;gap:10px}
 .phead{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .phead h2{margin:0;font-size:24px}
@@ -446,7 +449,8 @@ function compPage(base){
  </div>`;
 }
 const clist=document.getElementById('clist'), cpage=document.getElementById('cpage');
-clist.innerHTML=CS.map((c,i)=>`<button data-id="${c.id}">${unit(carry(c),false)}<b>${esc(c.title)}</b><small><span class="tag t-${c.style}" style="font-size:11px">${esc(c.styleLabel)}</span> 平均 <span class="num">${c.stats.avg.toFixed(2)}</span></small></button>`).join('')+'<div class="hint">↑↓ キーでも切り替え。<br>行き先フローの「合う構成」を押しても開く。</div>';
+clist.innerHTML=CS.map((c,i)=>`<button data-id="${c.id}">${unit(carry(c),false)}<b>${esc(c.title)}</b><small><span class="tag t-${c.style}" style="font-size:11px">${esc(c.styleLabel)}</span> 平均 <span class="num">${c.stats.avg.toFixed(2)}</span></small></button>`).join('')+'<div class="hint" title="行き先フローの「合う構成」を押しても開く">↑↓ キーでも切り替え</div>'
+ +(TFT.offmeta.length?`<div class="off"><div class="lab" title="選ばれる率1%未満で、エメラルド以上の平均順位が良い構成。試合数が少なく、数字はぶれやすい。Gはゴールド以上の平均">オフメタ候補 <small>数が少なくぶれやすい</small></div>${TFT.offmeta.map(o=>`<div class="orow"><div class="ot"><b>${esc(o.title)}</b><span title="エメラルド以上の平均・試合数 / G=ゴールド以上の平均">${o.stats.avg.toFixed(2)}・${o.stats.n}試合・G ${o.statsGold.avg.toFixed(2)}</span></div><div class="ob">${o.board.map(u=>unit(u,false)).join('')}</div></div>`).join('')}</div>`:'');
 let cur=CS[0].id;try{const v=localStorage.getItem('tft-comp');if(byId[v])cur=v}catch(e){}
 function openComp(id){cur=id;cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.id===id));try{localStorage.setItem('tft-comp',id)}catch(e){}}
 async function copyText(t){
