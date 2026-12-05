@@ -433,7 +433,7 @@ function compPage(base){
    ${eUnl.length?`<div class="unlbar sm" title="最終盤面にもいる解放駒の条件は、上の赤い帯"><span class="unlh">進行中の解放駒</span>${eUnl.map(u=>`<div class="unlc">${ic(u.id,'ic sm')}<b>${esc(u.name)}</b>${u.unlockLv?`<em>Lv${u.unlockLv}〜</em>`:''}<span>${esc(u.unlock)}</span></div>`).join('')}</div>`:''}
    <div class="sub" style="margin-top:6px">進行中に持たせるアイテム<small> 目安: 主力の完成品を、序盤の同じ役割の駒に仮置き(統計ではない)</small></div>
    ${prog}
-   ${c.auto?`<div class="sub" style="margin-top:8px">動き方・やめる合図・決め手のオーグメント</div><div class="small" style="color:var(--dim)">データから自動で加えた構成なので、手書きの説明は無い(平均か1位率が良く、選ばれる率1%以上)。数字・盤面・アイテムは毎日更新。</div>`:`<div class="sub" style="margin-top:8px">動き方</div><div class="small">${esc(c.plan)}</div>
+   ${c.auto?`<div class="sub" style="margin-top:8px">動き方・やめる合図・決め手のオーグメント</div><div class="small" style="color:var(--dim)">データから自動で加えた構成なので、手書きの説明は無い(平均${D.meta.rule.avg}以下か1位率${D.meta.rule.win}%以上で、選ばれる率${D.meta.rule.pick}%以上)。数字・盤面・アイテムは毎日更新。</div>`:`<div class="sub" style="margin-top:8px">動き方</div><div class="small">${esc(c.plan)}</div>
    <div class="sub">やめる合図</div><div class="small">${esc(c.quit)}</div>
    <div class="sub" style="margin-top:6px">決め手のオーグメント<small> 手選び</small></div>
    <div class="small" style="display:flex;flex-wrap:wrap;gap:5px 12px">${c.augs.map(a=>aug(a)).join('')}</div>`}
@@ -452,7 +452,7 @@ function compPage(base){
 }
 const clist=document.getElementById('clist'), cpage=document.getElementById('cpage');
 clist.innerHTML='<div class="cbtns">'+CS.map((c,i)=>`<button data-id="${c.id}"${c.auto?' class="auto"':''}>${unit(carry(c),false)}<b>${esc(c.title)}</b><small><span class="tag t-${c.style}" style="font-size:11px">${esc(c.styleLabel)}</span> 平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${Math.round(c.stats.win)}%</span>${c.auto?' <span class="atag" title="データから自動で加えた構成(手書きの説明なし)">自動</span>':''}</small></button>`).join('')+'</div><div class="hint" title="行き先フローの「合う構成」を押しても開く">↑↓ キーでも切り替え</div>'
- +(TFT.offmeta.length?`<div class="off"><div class="lab" title="選ばれる率1%未満・エメラルド以上100試合以上で、平均4.6以下か1位率12%以上の構成(平均の良い順)。試合数が少なく、数字はぶれやすい。Gはゴールド以上の平均">オフメタ候補 <small>数が少なくぶれやすい</small></div><div class="olist">${TFT.offmeta.map(o=>`<div class="orow"><b>${esc(o.title)}</b><div class="os" title="エメラルド以上の平均・1位率・試合数 / G=ゴールド以上の平均">平均${o.stats.avg.toFixed(2)}・1位${Math.round(o.stats.win)}%・${o.stats.n}試合・G${o.statsGold.avg.toFixed(2)}</div><div class="ob">${o.board.map(u=>unit(u,false)).join('')}</div></div>`).join('')}</div></div>`:'');
+ +(TFT.offmeta.length?`<div class="off"><div class="lab" title="選ばれる率${D.meta.rule.pick}%未満・エメラルド以上${D.meta.rule.n}試合以上で、平均${D.meta.rule.avg}以下か1位率${D.meta.rule.win}%以上の構成(平均の良い順)。試合数が少なく、数字はぶれやすい。Gはゴールド以上の平均">オフメタ候補 <small>数が少なくぶれやすい</small></div><div class="olist">${TFT.offmeta.map(o=>`<div class="orow"><b>${esc(o.title)}</b><div class="os" title="エメラルド以上の平均・1位率・試合数 / G=ゴールド以上の平均">平均${o.stats.avg.toFixed(2)}・1位${Math.round(o.stats.win)}%・${o.stats.n}試合・G${o.statsGold.avg.toFixed(2)}</div><div class="ob">${o.board.map(u=>unit(u,false)).join('')}</div></div>`).join('')}</div></div>`:'');
 let cur=CS[0].id;try{const v=localStorage.getItem('tft-comp');if(byId[v])cur=v}catch(e){}
 function openComp(id){cur=id;cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-current',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest'})});try{localStorage.setItem('tft-comp',id)}catch(e){}}
 async function copyText(t){

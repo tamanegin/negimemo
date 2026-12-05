@@ -327,7 +327,8 @@ fetched = datetime.datetime.fromtimestamp(main_stats['updated'] / 1000)
 from_ = fetched - datetime.timedelta(days=STAT_DAYS)
 days_label = f'{from_.month}/{from_.day}〜{fetched.month}/{fetched.day}(約{STAT_DAYS}日)'
 data = {'meta': {'patch': '19.1b', 'set': 'Set 19「Prismatic Tour」', 'fetched': fetched.strftime('%Y-%m-%d'),
-                 'rank': 'エメラルド以上', 'boards': main_total, 'boardsGold': gold['']['places'][0], 'days': days_label},
+                 'rank': 'エメラルド以上', 'boards': main_total, 'boardsGold': gold['']['places'][0], 'days': days_label,
+                 'rule': {'n': rules.MIN_N, 'avg': rules.MAX_AVG, 'win': rules.MIN_WIN, 'pick': rules.OFF_MAX_PICK}},
         'comps': comps, 'autoComps': auto_comps, 'components': components, 'recipes': recipes, 'use': use,
         'flowAug': flowAug, 'heroes': heroes, 'offmeta': offmeta, 'expertS': expert.get('S', []), 'units': units_info, 'traits': traits_info}
 open(out_js, 'w', encoding='utf-8').write('window.TFT=' + json.dumps(data, ensure_ascii=False) + ';\n')

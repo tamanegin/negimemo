@@ -1,9 +1,9 @@
 """Which MetaTFT comps the sheet adds automatically, on top of the hand-written ones (META in make_data.py).
-Rule (user, 2026-12-05): Emerald+ games >= MIN_N and (average place <= MAX_AVG or 1st-place % >= MIN_WIN).
+Rule (user, 2026-12-05; 4.5 / 15% since the second change that day): Emerald+ games >= MIN_N and (average place <= MAX_AVG or 1st-place % >= MIN_WIN).
 Picked by >= OFF_MAX_PICK % of boards -> comp list (own page, no hand-written text); below -> off-meta box.
 Used by fetch.py (which comp details to download), build_data.py and make_data.py, so the three always agree.
 """
-MIN_N, MAX_AVG, MIN_WIN, OFF_MAX_PICK = 100, 4.7, 12.0, 1.0
+MIN_N, MAX_AVG, MIN_WIN, OFF_MAX_PICK = 100, 4.5, 15.0, 1.0
 
 
 def fstat(r):
