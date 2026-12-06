@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>ねぎめもっ！19.1b</title>
+<script>window.ERR=[];addEventListener('error',e=>ERR.push(e.message||'not loaded: '+(e.target.src||e.target.href)),true);addEventListener('unhandledrejection',e=>ERR.push(String(e.reason)))</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -115,7 +116,6 @@ img.tr{background:#2b2550;padding:3px}
 .big .u .lk{top:28px}
 .row2{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .lvl{font:700 15px "Barlow Condensed";color:var(--gold);width:34px;flex:none}
-.pct{font:600 13px "Barlow Condensed";color:var(--dim);width:34px;flex:none;text-align:right}
 .ub{display:inline-flex;flex-direction:column;align-items:center;width:56px}
 .unm{font-size:10.5px;line-height:1.1;width:56px;height:26px;display:flex;align-items:flex-end;justify-content:center;text-align:center;overflow:hidden;letter-spacing:-.05em;margin-bottom:2px}
 .toprow{display:flex;gap:10px;align-items:stretch;margin-top:-4px}
@@ -225,7 +225,6 @@ table.fork th.on{color:var(--gold);font-weight:700}table.fork td.on{color:var(--
 .mk b{display:block;font:700 17px "Barlow Condensed";color:var(--ink);background:var(--ln);border-radius:5px;padding:0 5px}
 .mk.roll b{background:var(--gold);color:#1a1405}
 .axis{display:flex;justify-content:space-between;font:600 13px "Barlow Condensed";color:var(--dim)}
-.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 ul.tight{margin:4px 0;padding-left:1.1em}
 ul.tight li{margin:3px 0}
@@ -235,7 +234,7 @@ th{color:var(--dim);font-weight:500}
 footer{padding:6px 18px 12px;color:var(--dim);font-size:12px}
 footer a{color:var(--dim)}
 @media(max-width:1300px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.pcols{grid-template-columns:repeat(2,minmax(0,1fr))}.itemside{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.flow,.cp,.pcols,.cols2,.cols3{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:minmax(0,1fr)}nav{margin-left:0}}
+@media(max-width:700px){.flow,.cp,.pcols,.cols3{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:minmax(0,1fr)}nav{margin-left:0}}
 /* ---------- theme: game client (chosen 2026-12-03; stage was too busy to read) ---------- */
 body{background-color:var(--bg);background-image:linear-gradient(var(--ov,rgba(0,0,0,.45)),var(--ov,rgba(0,0,0,.45))),var(--bgimg,none);background-size:cover;background-position:center;background-attachment:fixed}
 header{background:var(--hd,linear-gradient(90deg,#1b1636,#0e0c1b 60%))}
@@ -302,7 +301,8 @@ const legend=`<span class="legend">枠:<span><i style="background:#6d7889;border
 const C=D.comps, byId=Object.fromEntries([...C,...D.autoComps].map(c=>[c.id,c]));
 const carry=c=>c.carry; // hand-picked main damage unit (make_data.py META)
 const m=D.meta;
-document.getElementById('patch').textContent=m.patch;
+const hideTip=()=>{const t=document.getElementById('tip');if(t)t.style.display='none'}; // the hover card (last script) would stay on a redrawn page
+document.getElementById('patch').textContent=m.patch;document.title='ねぎめもっ！'+m.patch;
 const metaEl=document.getElementById('meta');metaEl.title=`${m.set}・統計: MetaTFT ランク戦 ${m.rank} ${m.boards.toLocaleString()}盤面(${m.days})・取得 ${m.fetched}・暫定: シーズン開始直後で数が少ない`;
 metaEl.innerHTML=`MetaTFT ${esc(m.rank)} <span class="num">${m.boards.toLocaleString()}</span>盤面・${esc(m.fetched.slice(5).replace('-','/'))}取得 <span class="warn">・暫定</span>`;
 
@@ -312,8 +312,8 @@ const chip=(key,iconId,label,comps,cls='ic',iconOnly=false)=>`<button class="chi
 const compsUsing=cid=>C.filter(c=>c.components.slice(0,3).some(x=>x.id===cid)).map(c=>c.id);
 const CP=Object.fromEntries(D.components.map(x=>[x.id,x]));
 const g1=[
-  ['弓が多い(攻撃速度)',['DA_Component_RecurveBow'],'攻撃速度の連射役。ヴェイン、ケイル'],
-  ['剣・手袋が多い',['DA_Component_BFSword','DA_Component_SparringGloves'],'物理のクリティカル(ジン、ゼリ、ザヤ、アッシュ、キヤナ)。手袋はジュエル ガントレットにもなる(ニーコ、アーリ、ケイル)'],
+  ['弓が多い(攻撃速度)',['DA_Component_RecurveBow'],'攻撃速度の連射役。ヴェイン、ケイル、カイ＝サ、ジグス'],
+  ['剣・手袋が多い',['DA_Component_BFSword','DA_Component_SparringGloves'],'物理のクリティカル(ジン、ゼリ、ザヤ、アッシュ、キヤナ、ドレイヴン)。手袋はジュエルにもなる(ニーコ、アーリ、ケイル)'],
   ['ロッド・涙が多い',['DA_Component_NeedlesslyLargeRod','DA_Component_TearOfTheGoddess'],'魔法。アーリ、ニーコ、ジグス、オーロラ、メル'],
   ['ベルト・ベスト・マント',['DA_Component_GiantsBelt','DA_Component_ChainVest','DA_Component_NegatronCloak'],'前衛用。どの構成でも使う。①は他の素材で決める'],
 ];
@@ -382,7 +382,7 @@ document.getElementById('rank').insertAdjacentHTML('beforebegin',`<div class="gr
 const rank=document.getElementById('rank');
 function drawRank(){
   const score=Object.fromEntries(C.map(c=>[c.id,0]));
-  document.querySelectorAll('.chip[aria-pressed=true]').forEach(b=>b.dataset.c.split(',').filter(Boolean).forEach(id=>score[id]++));
+  document.querySelectorAll('.chip[aria-pressed=true]').forEach(b=>b.dataset.c.split(',').filter(Boolean).forEach(id=>{if(id in score)score[id]++}));
   const order=[...C].sort((a,b)=>score[b.id]-score[a.id]||a.stats.avg-b.stats.avg);
   const any=sel.size>0;const best=Math.max(...Object.values(score));
   rank.classList.toggle('sel',any&&best>0);
@@ -471,7 +471,7 @@ const clist=document.getElementById('clist'), cpage=document.getElementById('cpa
 clist.innerHTML='<div class="cbtns">'+CS.map((c,i)=>`<button data-id="${c.id}"${c.auto?' class="auto"':''}>${unit(carry(c),false)}<b>${esc(c.title)}</b><small><span class="tag t-${c.style}" style="font-size:11px">${esc(c.styleLabel)}</span> 平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${Math.round(c.stats.win)}%</span>${c.auto?' <span class="atag" title="データから自動で加えた構成(手書きの説明なし)">自動</span>':''}</small></button>`).join('')+'</div><div class="hint" title="行き先フローの「合う構成」を押しても開く">↑↓ キーでも切り替え</div>'
  +(TFT.offmeta.length?`<div class="off"><div class="lab" title="選ばれる率${D.meta.rule.pick}%未満・エメラルド以上${D.meta.rule.n}試合以上で、平均${D.meta.rule.avg}以下か1位率${D.meta.rule.win}%以上の構成(平均の良い順)。試合数が少なく、数字はぶれやすい。Gはゴールド以上の平均">オフメタ候補 <small>数が少なくぶれやすい</small></div><div class="olist">${TFT.offmeta.map(o=>`<div class="orow"><b>${esc(o.title)}</b><div class="os" title="エメラルド以上の平均・1位率・試合数 / G=ゴールド以上の平均">平均${o.stats.avg.toFixed(2)}・1位${Math.round(o.stats.win)}%・${o.stats.n}試合・G${o.statsGold.avg.toFixed(2)}</div><div class="ob">${o.board.map(u=>unit(u,false)).join('')}</div></div>`).join('')}</div></div>`:'');
 let cur=CS[0].id;try{const v=localStorage.getItem('tft-comp');if(byId[v])cur=v}catch(e){}
-function openComp(id){cur=id;cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-current',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest'})});try{localStorage.setItem('tft-comp',id)}catch(e){}}
+function openComp(id){hideTip();cur=id;cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-current',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest'})});try{localStorage.setItem('tft-comp',id)}catch(e){}}
 async function copyText(t){
  try{await navigator.clipboard.writeText(t);return true}catch(e){}
  const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
@@ -531,27 +531,30 @@ const S5=[
  ['名前の注意',['<b>ロック</b>は「特性(Rock)」と「駒(Locke)」が同じ名前。カードでは特性に<b>(特性)</b>を付けている','セラフィーンは1体の駒。味方を★3にするほどインディー→ライジングスター→スーパースターに変わる。ニーコとジグスのリロールではスーパースターまで育てる。解放はステージ2のドラフトまでに4回リロール']],
  ['プリズム系の特性',['Pentakill、Ionic Spark、True Damage、Heartsteel、K/DAは「プリズムツアー」オーグメントのクエストで最上位が開く','専門家の評価はC〜D。2-1で出ても無理に取らない']],
  ['オーグメント(専門家のS評価・2-1)',[legend+'<br>'+D.expertS.slice(0,15).map(a=>aug(a)).join(' ')]],
- ['このカンペの数字について',[`統計はMetaTFT、ランク戦<b>${esc(m.rank)}</b>、${esc(m.days)}、${m.boards.toLocaleString()}盤面`,'12/4まではエメラルド以上の数が足りずプラチナ以上を使っていた。12/5からエメラルド以上(構成ごとに300〜4,500試合。少ない構成は数字がぶれやすい)','構成カードの<b>盤面・アイテム・レベルの時期・紋章</b>は、構成ごとの全ランクの集計(エメラルド以上だけでは数が足りないため)。平均順位などの成績だけがエメラルド以上',`参考: ゴールド以上は${m.boardsGold.toLocaleString()}盤面。${C.length}構成とも平均順位${Math.min(...C.map(c=>c.statsGold.avg)).toFixed(2)}〜${Math.max(...C.map(c=>c.statsGold.avg)).toFixed(2)}で、順位は入れ替わりうる`,'19.1b(12/3の小さなパッチ): ケイル・ヨネが強化、アーリ・セラフィーン・ソナが弱体。数字の大半は19.1bの試合','次のパッチ19.2は12/15予定(未確認)。出て3〜4日後に更新する']],
+ ['このカンペの数字について',[`統計はMetaTFT、ランク戦<b>${esc(m.rank)}</b>、${esc(m.days)}、${m.boards.toLocaleString()}盤面`,`12/4まではエメラルド以上の数が足りずプラチナ以上を使っていた。12/5からエメラルド以上(構成ごとに${Math.min(...C.map(c=>c.stats.n)).toLocaleString()}〜${Math.max(...C.map(c=>c.stats.n)).toLocaleString()}試合。少ない構成は数字がぶれやすい)`,'構成カードの<b>盤面・アイテム・レベルの時期・紋章</b>は、構成ごとの全ランクの集計(エメラルド以上だけでは数が足りないため)。平均順位などの成績だけがエメラルド以上',`参考: ゴールド以上は${m.boardsGold.toLocaleString()}盤面。${C.length}構成とも平均順位${Math.min(...C.map(c=>c.statsGold.avg)).toFixed(2)}〜${Math.max(...C.map(c=>c.statsGold.avg)).toFixed(2)}で、順位は入れ替わりうる`,'19.1b(12/3の小さなパッチ): ケイル・ヨネが強化、アーリ・セラフィーン・ソナが弱体。数字の大半は19.1bの試合','次のパッチ19.2は12/15予定(未確認)。出て3〜4日後に更新する']],
 ];
 document.getElementById('sea').innerHTML=S5.map(([t,b])=>box(esc(t),b)).join('');
 document.getElementById('foot').innerHTML=`出典: <a href="https://www.metatft.com/comps">MetaTFT(構成・統計・オーグメント評価)</a>、<a href="https://teamfighttactics.leagueoflegends.com/en-us/news/tags/patch-notes/">Riot パッチノート</a>、パッチ内容は <a href="https://riftdaily.com/tft-patch-19-1/">RiftDaily</a> / <a href="https://tftanalytics.com/en/patch-notes">TFT Analytics</a> の要約、仕組みは <a href="https://www.invenglobal.com/articles/28609/music-changes-with-your-board-tft-set-19-prismatic-tour">Inven Global</a>。日本語名とアイコンは MetaTFT の日本語データ。`;
 
 /* ---------- tabs ---------- */
 const tabs=[...document.querySelectorAll('#tabs button')];
-function show(t){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==t);try{localStorage.setItem('tft-tab',t)}catch(e){}if(location.hash!=='#'+t)history.replaceState(null,'','#'+t)}
+function show(t){hideTip();tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==t);try{localStorage.setItem('tft-tab',t)}catch(e){}if(location.hash!=='#'+t)history.replaceState(null,'','#'+t)}
 tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));
-document.addEventListener('keydown',e=>{if(e.target.closest?.('input,textarea'))return;const i='12345'.indexOf(e.key);if(i>=0)show(tabs[i].dataset.t);if(e.key==='Escape')reset();
+document.addEventListener('keydown',e=>{if(e.target.closest?.('input,textarea')||e.ctrlKey||e.metaKey||e.altKey)return;const i='12345'.indexOf(e.key);if(i>=0)show(tabs[i].dataset.t);if(e.key==='Escape')reset();
  if(!document.getElementById('comps').hidden&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();const k=CS.findIndex(c=>c.id===cur);openComp(CS[(k+(e.key==='ArrowDown'?1:CS.length-1))%CS.length].id)}});
 rank.addEventListener('click',e=>{const r=e.target.closest('[data-open]');if(r){openComp(r.dataset.open);show('comps')}});
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs.some(b=>b.dataset.t===h))show(h)});
-let start='flow';try{start=localStorage.getItem('tft-tab')||start}catch(e){}
+let start='flow';try{const v=localStorage.getItem('tft-tab');if(tabs.some(b=>b.dataset.t===v))start=v}catch(e){}
 const h=location.hash.slice(1);if(tabs.some(b=>b.dataset.t===h))start=h;
 show(start);
 // ?measure: page height of every tab, comp and board type, written to #measure-result for tools/measure.py
-if(new URLSearchParams(location.search).has('measure'))addEventListener('load',async()=>{await document.fonts.ready;const H=()=>document.documentElement.scrollHeight,r=[];
- for(const b of tabs){show(b.dataset.t);r.push([b.dataset.t,H()])}
- show('comps');for(const c of CS)for(let f=0;f<(c.forms.length||1);f++){formSel[c.id]=f;openComp(c.id);r.push([c.id+(c.forms.length?'#'+f:''),H()])}
- const p=document.createElement('pre');p.id='measure-result';p.textContent=JSON.stringify({w:innerWidth,h:innerHeight,r});document.body.append(p)});
+// ERR (set in <head>) collects script errors and files that failed to load; measure.py fails on any of them
+if(new URLSearchParams(location.search).has('measure'))addEventListener('load',async()=>{await document.fonts.ready;const r=[],de=document.documentElement;
+ const H=()=>de.scrollWidth>innerWidth?-de.scrollWidth:de.scrollHeight; // negative = wider than the window
+ try{for(const b of tabs){show(b.dataset.t);r.push([b.dataset.t,H()])}
+  show('comps');for(const c of CS)for(let f=0;f<(c.forms.length||1);f++){formSel[c.id]=f;openComp(c.id);r.push([c.id+(c.forms.length?'#'+f:''),H()])}}
+ catch(e){ERR.push('measure: '+e)}
+ const p=document.createElement('pre');p.id='measure-result';p.textContent=JSON.stringify({w:innerWidth,h:innerHeight,r,err:ERR});document.body.append(p)});
 }
 </script>
 <div id="tip" role="tooltip"></div>
@@ -562,9 +565,9 @@ if(new URLSearchParams(location.search).has('measure'))addEventListener('load',a
  const ic=(id,cls)=>`<img class="${cls}" src="icons/${esc(id.toLowerCase())}.png" alt="" onerror="this.style.visibility='hidden'">`;
  const card=(el)=>{const id=el.dataset.u,d=TFT.units[id];if(!d)return'';const host=el.closest('[data-x]');
   const nm=(el.getAttribute('aria-label')||'').split(' / 解放: ');
-  return `<div class="th"><img src="icons/${esc(id.toLowerCase())}.png" alt=""><div><b>${esc(nm[0])}</b> <span class="tc">${(el.className.match(/k(\d)/)||[])[1]||''}コスト</span><div class="ts">${esc(d.role)}・射程${d.range}・マナ${d.mana}</div></div></div>
+  return `<div class="th"><img src="icons/${esc(id.toLowerCase())}.png" alt=""><div><b>${esc(nm[0])}</b> <span class="tc">${(el.className.match(/k(\d)/)||[])[1]||''}コスト</span><div class="ts">${esc(d.role)}・射程${esc(d.range)}・マナ${esc(d.mana)}</div></div></div>
   <div class="tt">${d.traits.map(t=>`<span>${ic(t.id,'ic xs tr')}${esc(t.name)}</span>`).join('')}</div>
-  <div class="ts">体力${d.hp}・攻撃力${d.ad}・攻撃速度${d.as}</div>
+  <div class="ts">体力${esc(d.hp)}・攻撃力${esc(d.ad)}・攻撃速度${esc(d.as)}</div>
   <div class="ta"><b>${esc(d.ab)}</b>
 ${esc(d.desc)}</div>
   ${nm[1]?`<div class="tu">解放: ${esc(nm[1])}</div>`:''}${host?`<div class="tx">${esc(host.dataset.x)}</div>`:''}<div class="tx">数値は ★1/★2/★3</div>`};

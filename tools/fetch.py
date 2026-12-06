@@ -1,7 +1,7 @@
 """Download the MetaTFT dumps the sheet is built from into <base>/mt.
 usage: py -3 -I fetch.py <base dir> [--keep-old]
   --keep-old  move an existing <base>/mt to <base>/mt_<its fetch time> instead of replacing it
-Exit code 2 = MetaTFT re-clustered or dropped a comp of the sheet (tools/comps.json): the comps must be picked again by hand.
+Exit code 2 = MetaTFT re-clustered, dropped a comp of the sheet, or moved to a new patch (tools/comps.json): pick the comps again by hand.
 """
 import json, os, shutil, sys, time, urllib.request, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script folder from the path
@@ -10,7 +10,6 @@ import rules
 API = 'https://api-hc.metatft.com'
 RANKS = {  # file name -> rank filter of comps_stats
     'comps_stats_emerald.json': 'EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER',
-    'comps_stats_plat.json': 'PLATINUM,EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER',
     'comps_stats_gold.json': 'GOLD,PLATINUM,EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER',
 }
 DAYS = 3  # same window as STAT_DAYS in make_data.py
@@ -46,11 +45,15 @@ def main():
 
     # stop before the per-comp downloads if MetaTFT renumbered its comps
     cd = json.load(open(os.path.join(new, 'comps_data.json'), encoding='utf-8'))['results']['data']
-    em = {r['cluster'] for r in json.load(open(os.path.join(new, 'comps_stats_emerald.json'), encoding='utf-8'))['results']}
+    em_dump = json.load(open(os.path.join(new, 'comps_stats_emerald.json'), encoding='utf-8'))
+    em = {r['cluster'] for r in em_dump['results']}
+    gold = {r['cluster'] for r in json.load(open(os.path.join(new, 'comps_stats_gold.json'), encoding='utf-8'))['results']}
+    rp = em_dump.get('resolved_patch') or {}
+    patch = f"{rp.get('patch', '?')}{rp.get('b_patch_version') or ''}"
     cluster = str(cd['cluster_id'])
-    missing = [i for i in conf['ids'] if i not in cd['cluster_details'] or i not in em]
-    if cluster != conf['cluster'] or missing:
-        print(f'STOP: MetaTFT cluster {cluster} (sheet: {conf["cluster"]}), comps missing: {missing}. Pick the comps again.')
+    missing = [i for i in conf['ids'] if i not in cd['cluster_details'] or i not in em or i not in gold]
+    if cluster != conf['cluster'] or missing or patch != conf['patch']:
+        print(f'STOP: MetaTFT cluster {cluster} patch {patch} (sheet: {conf["cluster"]} {conf["patch"]}), comps missing: {missing}. Pick the comps again.')
         sys.exit(2)
     # MetaTFT's suggested augments per comp (matched from its guides, not statistics); optional, so a failure only drops them
     try:

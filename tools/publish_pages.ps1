@@ -2,6 +2,11 @@
 param([Parameter(Mandatory = $true)][string]$Message)
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
+# the same checks the daily job runs: nothing is committed if the page is broken or too tall
+py -3 -I tools/check.py
+if ($LASTEXITCODE -ne 0) { throw 'check.py found a problem' }
+py -3 -I tools/measure.py
+if ($LASTEXITCODE -ne 0) { throw 'measure.py: a page is too tall or has an error' }
 git add -A
 if (-not (git status --porcelain)) { Write-Output 'No changes to publish.'; exit 0 }
 git commit -q -m $Message

@@ -1,6 +1,6 @@
 """Check that every tab, comp and board type fits 1920x1080 with no page scroll.
 usage: py -3 -I measure.py [site dir, default: the folder above tools/]
-Prints one line per page that does not fit; exit 1 if any, 0 if all fit.
+Prints one line per page that does not fit and per script error or file that failed to load; exit 1 if any.
 Uses headless Chrome on index.html?measure (see the ?measure block at the end of index.html).
 """
 import functools, http.server, json, os, re, shutil, subprocess, sys, threading
@@ -48,9 +48,11 @@ def main():
         sys.exit(f"measure: viewport is {res['w']}x{res['h']}, not {W}x{H}")
     bad = [(name, h) for name, h in res['r'] if h != H]
     for name, h in bad:
-        print(f'TOO TALL {name}: {h}px')
-    print(f'measured {len(res["r"])} pages, {len(bad)} too tall')
-    sys.exit(1 if bad else 0)
+        print(f'TOO WIDE {name}: {-h}px' if h < 0 else f'TOO TALL {name}: {h}px')
+    for e in res['err']:
+        print('PAGE ERROR', e)
+    print(f'measured {len(res["r"])} pages, {len(bad)} do not fit, {len(res["err"])} errors')
+    sys.exit(1 if bad or res['err'] or not res['r'] else 0)
 
 if __name__ == '__main__':
     main()
