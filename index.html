@@ -201,6 +201,7 @@ img.xs{width:16px;height:16px;border-radius:3px}
 .chip.cond em{font-style:normal;color:var(--gold);font:600 13px "Barlow Condensed"}.chip.cond small{color:var(--dim);font-size:11px}
 .cndp{flex:0 0 auto;display:flex;align-items:center;max-width:250px;line-height:1.25;background:#5a2a18;color:#ffd9b8;border:1px solid #c0703c;border-radius:5px;padding:1px 8px;font-size:13px;font-weight:700}
 .small{font-size:12px;color:var(--dim);line-height:1.4}
+.pl+.pl{margin-top:2px}.pl b,.akey{color:var(--ink);font-weight:700}.pl b{margin-right:6px}
 .small b{color:var(--ink);font-weight:500}
 .one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .forms{display:inline-flex;gap:0}.fbtn{min-height:30px;padding:3px 12px;font-size:13.5px}.forms .fbtn:first-child{border-radius:6px 0 0 6px}.forms .fbtn:last-child{border-radius:0 6px 6px 0;margin-left:-1px}
@@ -420,6 +421,7 @@ function compPage(base){
  const etr=us=>{const n={};us.forEach(u=>(TFT.units[u.id]?.traits||[]).forEach(t=>{if(TFT.traits[t.id])n[t.id]=(n[t.id]||0)+1}));
   return `<span class="etr">${Object.entries(n).map(([id,k])=>{const t=TFT.traits[id];const on=t.star?k>=2:k>=t.bps[0];if(!on)return'';const hit=t.star?'':[...t.bps].reverse().find(b=>b<=k);
    return [k,`<span title="${esc(t.name)} ${k}体${t.star?'(★の合計で発動)':` / 発動: ${t.bps.join('・')}`}">${ic(id,'ic xs tr')}<b>${k}</b></span>`]}).filter(Boolean).sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join('')}</span>`};
+ const mtA=c.mtAugs.filter(a=>!c.augs.some(x=>x.id===a.id)); // a hand-picked augment is shown once, under 決め手
  const est=(e)=>`<span class="est"><b class="num" title="その盤面だった試合の最終的な平均順位">${e.avg.toFixed(2)}</b><small>勝率${e.win}%・${e.share}%</small></span>`;
  const early=c.earlyNote?`<div class="small">${esc(c.earlyNote)}</div>`:c.earlySteps.map(e=>`<div class="erow"><span class="lvl">Lv${e.lv}</span><div class="eb"><div class="row2"><span class="etag">よく使う</span>${e.units.map(u=>unit(u)).join('')}${etr(e.units)}${est(e)}</div>${e.strong?`<div class="row2 strong"><span class="etag st">強い形</span>${e.strong.units.map(u=>unit(u).replace('class="u ',e.units.some(x=>x.id===u.id)?'class="u ':'class="u new ')).join('')}${etr(e.strong.units)}${est(e.strong)}</div>`:''}</div></div>`).join('');
  const prog=c.progressItems.length?c.progressItems.map(p=>`<div class="prow">${unit(p.holder)}<span class="arr">に</span>${p.items.map(i=>itemIc(i)).join('')}<span class="arr">→ 後で</span>${unit(p.final)}</div>`).join(''):'<div class="small">序盤の形が決まっていないので出していない</div>';
@@ -441,8 +443,8 @@ function compPage(base){
    <div class="row2 small"><b style="color:var(--ink);font-weight:500">集める素材</b> ${c.components.slice(0,4).map(x=>itemIc(x,'ic sm')).join('')}</div>
    <div class="sub" style="margin-top:6px">派生例<small> 基本の盤面からの入れ替え(緑=足す、赤=抜く)</small></div>
    ${vars}
-   <div class="sub" style="margin-top:8px">オーグメント(MetaTFT のおすすめ)<small title="MetaTFT のガイドから、この構成に近い物を当てはめた表。印はこの構成での評価"> 統計ではない</small></div>
-   <div class="small" style="display:flex;flex-wrap:wrap;gap:5px 12px">${c.mtAugs.length?c.mtAugs.map(a=>aug(a)).join(''):'<span style="color:var(--dim)">この構成には無い</span>'}</div>
+   <div class="sub" style="margin-top:8px">オーグメント<small title="決め手 = 手選び。MetaTFT = MetaTFT のガイドから、この構成に近い物を当てはめた表。印はこの構成での評価"> 決め手=手選び・MetaTFT=おすすめ(どちらも統計ではない)</small></div>
+   <div class="small" style="display:flex;flex-wrap:wrap;gap:5px 12px">${c.augs.length?`<b class="akey">決め手</b>${c.augs.map(a=>aug(a)).join('')}`:''}<b class="akey">MetaTFT</b>${mtA.length?mtA.map(a=>aug(a)).join(''):'<span style="color:var(--dim)">この構成には無い</span>'}</div>
   </div>
   <div class="panel">
    <div class="sub">進行中の盤面<small> 数字 = その盤面だった試合の平均順位・ラウンド勝率・そのLvでの割合</small></div>
@@ -450,10 +452,8 @@ function compPage(base){
    ${eUnl.length?`<div class="unlbar sm" title="最終盤面にもいる解放駒の条件は、上の赤い帯"><span class="unlh">進行中の解放駒</span>${eUnl.map(u=>`<div class="unlc">${ic(u.id,'ic sm')}<b>${esc(u.name)}</b>${u.unlockLv?`<em>Lv${u.unlockLv}〜</em>`:''}<span>${esc(u.unlock)}</span></div>`).join('')}</div>`:''}
    <div class="sub" style="margin-top:6px">進行中に持たせるアイテム<small> 目安: 主力の完成品を、序盤の同じ役割の駒に仮置き(統計ではない)</small></div>
    ${prog}
-   ${c.auto?`<div class="sub" style="margin-top:8px">動き方・やめる合図・決め手のオーグメント</div><div class="small" style="color:var(--dim)">データから自動で加えた構成なので、手書きの説明は無い(平均${D.meta.rule.avg}以下か1位率${D.meta.rule.win}%以上で、選ばれる率${D.meta.rule.pick}%以上)。数字・盤面・アイテムは毎日更新。</div>`:`<div class="sub" style="margin-top:8px">動き方</div><div class="small">${esc(c.plan)}</div>
-   <div class="sub">やめる合図</div><div class="small">${esc(c.quit)}</div>
-   <div class="sub" style="margin-top:6px">決め手のオーグメント<small> 手選び</small></div>
-   <div class="small" style="display:flex;flex-wrap:wrap;gap:5px 12px">${c.augs.map(a=>aug(a)).join('')}</div>`}
+   ${c.auto?`<div class="sub" style="margin-top:8px">動き方・やめる合図</div><div class="small" style="color:var(--dim)">データから自動で加えた構成なので、手書きの説明は無い(平均${D.meta.rule.avg}以下か1位率${D.meta.rule.win}%以上で、選ばれる率${D.meta.rule.pick}%以上)。数字・盤面・アイテムは毎日更新。</div>`:`<div class="sub" style="margin-top:8px">動き方</div>${c.plan.map(([k,t])=>`<div class="small pl"><b>${esc(k)}</b>${esc(t)}</div>`).join('')}
+   <div class="sub">やめる合図</div><div class="small">${esc(c.quit)}</div>`}
   </div>
   <div class="panel">
    <div class="sub">配置<small> 最終盤面</small></div>
