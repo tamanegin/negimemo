@@ -312,7 +312,7 @@ const compsUsing=cid=>C.filter(c=>c.components.slice(0,3).some(x=>x.id===cid)).m
 const CP=Object.fromEntries(D.components.map(x=>[x.id,x]));
 const g1=[
   ['弓が多い(攻撃速度)',['DA_Component_RecurveBow'],'攻撃速度の連射役。ヴェイン、ケイル'],
-  ['剣・手袋が多い',['DA_Component_BFSword','DA_Component_SparringGloves'],'物理のクリティカル(ジン、ゼリ、ザヤ、ヴィエゴ、キヤナ)。手袋はジュエル ガントレットにもなる(ニーコ、アーリ、ケイル)'],
+  ['剣・手袋が多い',['DA_Component_BFSword','DA_Component_SparringGloves'],'物理のクリティカル(ジン、ゼリ、ザヤ、アッシュ、キヤナ)。手袋はジュエル ガントレットにもなる(ニーコ、アーリ、ケイル)'],
   ['ロッド・涙が多い',['DA_Component_NeedlesslyLargeRod','DA_Component_TearOfTheGoddess'],'魔法。アーリ、ニーコ、ジグス、オーロラ、メル'],
   ['ベルト・ベスト・マント',['DA_Component_GiantsBelt','DA_Component_ChainVest','DA_Component_NegatronCloak'],'前衛用。どの構成でも使う。①は他の素材で決める'],
 ];
@@ -352,7 +352,7 @@ const augChips=(arr,comps)=>arr.map(a=>augChip(a,comps)).join('');
 const heroChip=h=>`<button class="chip ra-${esc(h.rarity)}" data-k="a:${esc(h.id)}" data-c="${h.near.join(',')}" aria-pressed="false" title="${esc(h.name)}・${RA[h.rarity]||''}・評価 ${esc(h.tier)}・Lv${h.lv}でリロールして★3: ${esc(h.units.map(u=>u.name).join('、'))}・ゴールド以上 平均${h.gold.avg.toFixed(2)}(${h.gold.n.toLocaleString()}試合)${h.near.length?'・押すと近い構成が光る':''}">${augIc(h)}${esc(h.units[0]?.name||h.name)}<i class="gr g-${esc(h.tier)}">${esc(h.tier)}</i></button>`;
 document.getElementById('lg2').innerHTML=legend;
 // item augments sit under ① materials: they decide the same thing (physical or magic)
-document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab">②で物理 / 魔法のアイテムが来る</div><div class="chips">${augChips(fa.ad,['430000','430002','430004','430053','430022','430039','430026','430037'])}${augChips(fa.ap,['430024','430027','430012','430044','430008'])}</div><div class="to">→ 剣系は物理の構成、杖・涙系は魔法の構成へ</div></div>`);
+document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab">②で物理 / 魔法のアイテムが来る</div><div class="chips">${augChips(fa.ad,['430000','430002','430015','430053','430022','430039','430026','430037'])}${augChips(fa.ap,['430024','430027','430012','430044','430008'])}</div><div class="to">→ 剣系は物理の構成、杖・涙系は魔法の構成へ</div></div>`);
 // artifacts drawn early: the comps that use each one (each comp page's "アーティファクトの使用例"), best average with it first
 {const art={};C.forEach(c=>c.artifactUse.forEach(x=>(art[x.id]??={x,us:[]}).us.push({c,x})));
  const arts=Object.values(art).map(o=>({...o,us:o.us.sort((a,b)=>a.x.avg-b.x.avg)})).sort((a,b)=>a.us[0].x.avg-b.us[0].x.avg);
@@ -360,7 +360,7 @@ document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp">
   +`<div class="tx">各構成の最終盤面での使用例(全ランク)。最後まで残った盤面ほど良く見える${us.length>4?`。ほかに ${esc(us.slice(4).map(u=>u.c.title).join('、'))}`:''}</div>`});
  document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab" title="押すと、そのアーティファクトを使う構成が光る。カーソルを合わせると、構成と持たせる駒が出る">アーティファクトを早めに引いたら<small> カーソルで構成</small></div><div class="chips arts">${arts.map(({x,us})=>`<button class="chip" data-k="art:${esc(x.id)}" data-c="${us.map(u=>u.c.id).join(',')}" data-p="a:${esc(x.id)}" aria-pressed="false" aria-label="${esc(x.name)}" style="padding:1px">${ic(x.id,'ic sm')}</button>`).join('')}</div></div>`);}
 document.getElementById('fl2').innerHTML=`
- <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ニーコ / ジグス(Lv5)、キヤナ(Lv6)、ヴィエゴ / ドレイヴン(Lv7)</div></div>
+ <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ニーコ / ジグス(Lv5)、キヤナ / アッシュ(Lv6)、ドレイヴン(Lv7)</div></div>
  <div class="grp"><div class="lab">レベル系(経験値・後半のロール)</div><div class="chips">${augChips(fa.fast,styleOf(['fast8','fast9']))}</div><div class="to">→ <b>Lv8・9を急ぐ</b>: ジン、オーロラ、ヴェイン、ケイル、アーリ(Lv8)、ゼリ、ザヤ、ヴェイン(レル)(Lv9)</div></div>
  <div class="grp"><div class="lab">これが出たら行き先がほぼ決まる</div><div class="chips">${Object.values(C.reduce((o,c)=>{c.augs.forEach(a=>{(o[a.id]??={a,cs:[]}).cs.push(c.id)});return o},{})).map(({a,cs})=>augChip(a,cs)).join('')}</div></div>
  <div class="grp"><div class="lab" title="ヒーローオーグメント: 取るとその駒が1体もらえて主力になる。そのLvでリロールし、駒を★3にする。平均順位はMetaTFTのその専用構成(ゴールド以上)">ヒーロー(その駒が主力)<small class="small"> Lv・平均(ゴールド以上)・★3にする駒</small></div><div class="hero">${D.heroes.map(h=>`<div>${heroChip(h)}<span class="small">Lv${h.lv} <b class="num">${h.gold.avg.toFixed(2)}</b></span>${h.units.slice(1).map(u=>`<span data-u="${esc(u.id)}" class="k${u.cost}" aria-label="${esc(u.name)}">${ic(u.id,'ic xs')}</span>`).join('')}</div>`).join('')}</div></div>
@@ -437,7 +437,7 @@ function compPage(base){
    <div class="board big">${c.board.map(u=>`<span class="ub"><span class="unm">${esc(u.name)}</span>${unit(u,false)}<span class="uit">${u.items.map(i=>itemIc(i,'ic xs')).join('')}</span></span>`).join('')}</div>
    <div class="trs">${c.traits.slice(0,7).map(t=>`<span>${ic(t.id,'ic sm tr')}${esc(t.name)}${t.id==='DA_DemonVision19'?'(特性)':''} <b class="num">${t.id==='DA_KDA19'?'★合計':t.bp}</b></span>`).join('')}</div>
    <div class="sub">おすすめアイテム<small> 使われる順・金枠=一番多い3つ・数字=持つ割合・緑=持つと順位が上がる</small></div>
-   ${c.builds.map(b=>`<div class="bl rec">${ic(b.unit.id,'ic sm')}<span class="who">${esc(b.unit.name)}</span>${(b.rec.length?b.rec:b.items).map(r=>`<span class="ri${b.items.some(i=>i.id===r.id)?' core':''}${r.delta<=-0.15?' good':r.delta>=0.1?' bad':''}" title="${esc(r.name)}${r.n?`・持つ割合${r.pick}%・平均${r.avg.toFixed(2)}・持たない時との差${r.delta>0?'+':''}${r.delta.toFixed(2)}`:''}">${ic(r.id)}<i>${r.pick??''}</i></span>`).join('')}</div>`).join('')}
+   ${c.builds.slice(0,c.board.length>=9?3:4).map(b=>`<div class="bl rec">${ic(b.unit.id,'ic sm')}<span class="who">${esc(b.unit.name)}</span>${(b.rec.length?b.rec:b.items).map(r=>`<span class="ri${b.items.some(i=>i.id===r.id)?' core':''}${r.delta<=-0.15?' good':r.delta>=0.1?' bad':''}" title="${esc(r.name)}${r.n?`・持つ割合${r.pick}%・平均${r.avg.toFixed(2)}・持たない時との差${r.delta>0?'+':''}${r.delta.toFixed(2)}`:''}">${ic(r.id)}<i>${r.pick??''}</i></span>`).join('')}</div>`).join('')}
    <div class="row2 small"><b style="color:var(--ink);font-weight:500">集める素材</b> ${c.components.slice(0,4).map(x=>itemIc(x,'ic sm')).join('')}</div>
    <div class="sub" style="margin-top:6px">派生例<small> 基本の盤面からの入れ替え(緑=足す、赤=抜く)</small></div>
    ${vars}
