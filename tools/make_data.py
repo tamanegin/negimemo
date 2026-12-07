@@ -315,7 +315,7 @@ for kind, a in sorted(icons):
         bps = [1] if tt.get('type') == 'unique' else sorted({e['minUnits'] for e in tt['effects'] if e.get('minUnits')}) or [1]
         star = any('icon.Star' in (e.get('desc') or '') for e in tt['effects'])
         traits_info[t] = {'name': tt['name'], 'bps': bps, 'star': star}
-    units_info[a] = {'name': u['name'], 'cost': u['cost'], 'traits': [{'id': t, 'name': T[t]['name']} for t in tl],
+    units_info[a] = {'name': u['name'], 'cost': u['cost'], 'unlock': U_(a)['unlock'], 'traits': [{'id': t, 'name': T[t]['name']} for t in tl],
                      'role': ja['roles'].get(u.get('role'), ''),
                      'hp': st.get('hp'), 'ad': st.get('damage'), 'as': st.get('attackSpeed'), 'range': st.get('range'),
                      'mana': f"{st.get('initialMana', 0)}/{st.get('mana', 0)}",

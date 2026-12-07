@@ -700,7 +700,7 @@ const NG=(()=>{
  const palHtml=()=>{const q=$('ngQ').value.trim().toLowerCase(),hit=n=>!q||n.toLowerCase().includes(q);
   const ib=x=>`<button type="button" data-add="i:${esc(x.id)}" title="${esc(x.name)}"><span class="it">${ic(x.id)}<span>${esc(x.name)}</span></span></button>`;
   const grp=(h,a)=>{const v=a.filter(x=>hit(x.name));return v.length?`<div class="gh">${h}</div>${v.map(ib).join('')}`:''};
-  if(pt==='u'){const us=Object.entries(D.units).map(([id,d])=>({id,name:d.name,cost:d.cost})).filter(u=>hit(u.name)).sort((a,b)=>a.cost-b.cost||a.name.localeCompare(b.name,'ja'));
+  if(pt==='u'){const us=Object.entries(D.units).map(([id,d])=>({id,name:d.name,cost:d.cost,unlock:d.unlock})).filter(u=>hit(u.name)).sort((a,b)=>a.cost-b.cost||a.name.localeCompare(b.name,'ja'));
    return [...new Set(us.map(u=>u.cost))].map(k=>`<div class="gh">${k}コスト</div>`+us.filter(u=>u.cost===k).map(u=>`<button type="button" data-add="u:${esc(u.id)}" title="${esc(u.name+'('+D.units[u.id].traits.map(t=>t.name).join('・')+')')}">${unit(u)}</button>`).join('')).join('')||'<div class="empty">見つからない</div>'}
   if(pt==='i')return grp('素材',CAT.comp)+grp('完成アイテム',CAT.full)+grp('紋章',CAT.emb)+grp('アーティファクト',CAT.art)||'<div class="empty">見つからない</div>';
   if(pt==='a')return grp('オーグメント',CAT.aug)||'<div class="empty">見つからない</div>';
