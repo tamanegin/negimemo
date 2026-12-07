@@ -645,8 +645,11 @@ const NG=(()=>{
   else if(t.dataset.goto!==undefined){openComp(t.dataset.goto);show('comps')}
   else if(t.dataset.del!==undefined){if(!confirm(`「${c.title}」を消しますか?(元に戻せません)`))return;st.cards=st.cards.filter(x=>x!==c);sel=st.cards[0]?.id||null;save();render()}});
  $('ngNotes').addEventListener('input',e=>{st.notes=e.target.value;save()});
- $('ngExport').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'negio',...st},null,1)],{type:'application/json'}));
-  a.download=`negio-${new Date().toISOString().slice(0,10)}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
+ // inside a claude.ai artifact a plain download link does nothing; its downloads capability saves instead
+ const dl=window.claude&&typeof claude.use==='function'?claude.use('downloads').catch(()=>null):Promise.resolve(null);
+ $('ngExport').addEventListener('click',async()=>{const txt=JSON.stringify({app:'negio',...st},null,1),name=`negio-${new Date().toISOString().slice(0,10)}.json`;
+  const d=await dl;if(d){try{await d.save({filename:name,data:txt})}catch(e){if(e&&e.code!=='declined')alert('書き出せませんでした: '+(e.message||e.code))}return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
  $('ngImportBtn').addEventListener('click',()=>$('ngImport').click());
  $('ngImport').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
   try{if(f.size>1e6)throw new Error('ファイルが大きすぎます');const v=clean(JSON.parse(await f.text()));
