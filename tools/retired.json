@@ -1,0 +1,1605 @@
+{
+ "_note": "Hand-written comps taken off the sheet, kept as they were on their last day (make_data.py adds one automatically when its id leaves comps.json). Newest first.",
+ "comps": [
+  {
+   "retired": "2026-12-06",
+   "asOf": "12/3〜12/6(約3日)",
+   "comp": {
+    "id": "430004",
+    "auto": false,
+    "title": "スレイヤー ヴィエゴ",
+    "carry": {
+     "id": "DA_Viego19",
+     "name": "ヴィエゴ",
+     "cost": 3,
+     "unlock": "",
+     "unlockLv": null
+    },
+    "style": "reroll7",
+    "styleLabel": "リロール(Lv7)",
+    "stats": {
+     "n": 2046,
+     "avg": 4.47,
+     "top4": 49.8,
+     "win": 11.3
+    },
+    "pick": 1.8,
+    "statsGold": {
+     "n": 113602,
+     "avg": 4.26,
+     "top4": 54.4,
+     "win": 11.9
+    },
+    "board": [
+     {
+      "id": "DA_Amumu19",
+      "name": "アムム",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Briar19",
+      "name": "ブライアー",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ]
+     },
+     {
+      "id": "DA_Camille19",
+      "name": "カミール",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Garen19",
+      "name": "ガレン",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド"
+       },
+       {
+        "id": "DA_Mosher19_Emblem",
+        "name": "スレイヤーの紋章"
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Kayn19",
+      "name": "ケイン",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Viego19",
+      "name": "ヴィエゴ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Yasuo19",
+      "name": "ヤスオ",
+      "cost": 4,
+      "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+      "unlockLv": 7,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ]
+     },
+     {
+      "id": "DA_Yone19",
+      "name": "ヨネ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ]
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_Mosher19",
+      "name": "スレイヤー",
+      "n": 6,
+      "bp": 6
+     },
+     {
+      "id": "DA_Choreographer19",
+      "name": "コレオグラファー",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_Amumu19",
+       "name": "アムム",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ"
+       }
+      ],
+      "avg": 3.37,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 21114,
+        "avg": 3.93,
+        "delta": -0.15,
+        "pick": 77
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 9581,
+        "avg": 3.99,
+        "delta": -0.09,
+        "pick": 76
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 9568,
+        "avg": 3.94,
+        "delta": -0.14,
+        "pick": 70
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 9394,
+        "avg": 3.98,
+        "delta": -0.1,
+        "pick": 69
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド",
+        "n": 9015,
+        "avg": 3.91,
+        "delta": -0.17,
+        "pick": 56
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 7071,
+        "avg": 3.75,
+        "delta": -0.34,
+        "pick": 56
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 2564,
+        "avg": 3.74,
+        "delta": -0.34,
+        "pick": 56
+       },
+       {
+        "id": "DA_DragonsClaw",
+        "name": "ドラゴン クロウ",
+        "n": 1937,
+        "avg": 3.87,
+        "delta": -0.21,
+        "pick": 55
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Briar19",
+       "name": "ブライアー",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ],
+      "avg": 3.74,
+      "rec": [
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い",
+        "n": 14675,
+        "avg": 3.93,
+        "delta": -0.19,
+        "pick": 52
+       },
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター",
+        "n": 14022,
+        "avg": 3.99,
+        "delta": -0.14,
+        "pick": 51
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 12106,
+        "avg": 3.89,
+        "delta": -0.24,
+        "pick": 51
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 5098,
+        "avg": 4.06,
+        "delta": -0.07,
+        "pick": 14
+       },
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード",
+        "n": 3424,
+        "avg": 4.44,
+        "delta": 0.31,
+        "pick": 29
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ",
+        "n": 3312,
+        "avg": 4.04,
+        "delta": -0.09,
+        "pick": 14
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 3169,
+        "avg": 3.87,
+        "delta": -0.26,
+        "pick": 9
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 2085,
+        "avg": 3.58,
+        "delta": -0.55,
+        "pick": 30
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Viego19",
+       "name": "ヴィエゴ",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       }
+      ],
+      "avg": 3.92,
+      "rec": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 22533,
+        "avg": 3.97,
+        "delta": -0.17,
+        "pick": 65
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 20318,
+        "avg": 4.02,
+        "delta": -0.12,
+        "pick": 56
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ",
+        "n": 14184,
+        "avg": 4.07,
+        "delta": -0.07,
+        "pick": 58
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 4306,
+        "avg": 3.66,
+        "delta": -0.48,
+        "pick": 57
+       },
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター",
+        "n": 2965,
+        "avg": 4.41,
+        "delta": 0.27,
+        "pick": 11
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い",
+        "n": 2601,
+        "avg": 4.19,
+        "delta": 0.05,
+        "pick": 9
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 2415,
+        "avg": 4.17,
+        "delta": 0.03,
+        "pick": 10
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 1841,
+        "avg": 3.98,
+        "delta": -0.16,
+        "pick": 22
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Yasuo19",
+       "name": "ヤスオ",
+       "cost": 4,
+       "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ],
+      "avg": 3.7,
+      "rec": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター",
+        "n": 3031,
+        "avg": 3.86,
+        "delta": -0.2,
+        "pick": 11
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 2834,
+        "avg": 3.84,
+        "delta": -0.22,
+        "pick": 8
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 2821,
+        "avg": 3.53,
+        "delta": -0.52,
+        "pick": 27
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い",
+        "n": 2584,
+        "avg": 3.76,
+        "delta": -0.29,
+        "pick": 9
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 2388,
+        "avg": 3.67,
+        "delta": -0.39,
+        "pick": 10
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 2228,
+        "avg": 3.82,
+        "delta": -0.23,
+        "pick": 6
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ",
+        "n": 1825,
+        "avg": 3.78,
+        "delta": -0.27,
+        "pick": 7
+       },
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード",
+        "n": 1622,
+        "avg": 4.16,
+        "delta": 0.1,
+        "pick": 14
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_NegatronCloak",
+      "name": "ネガトロン クローク",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_ChainVest",
+      "name": "チェイン ベスト",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_RecurveBow",
+      "name": "リカーブ ボウ",
+      "n": 1
+     }
+    ],
+    "placement": {
+     "DA_Amumu19": 25,
+     "DA_Viego19": 8,
+     "DA_Kayn19": 1,
+     "DA_Briar19": 9,
+     "DA_Camille19": 3,
+     "DA_Yone19": 2,
+     "DA_Yasuo19": 6,
+     "DA_Garen19": 14
+    },
+    "plannerCode": "023ef3f73f840140e43943d43e000000TFTSet19",
+    "progressItems": [
+     {
+      "holder": {
+       "id": "DA_Amumu19",
+       "name": "アムム",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Amumu19",
+       "name": "アムム",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Briar19",
+       "name": "ブライアー",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Briar19",
+       "name": "ブライアー",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Viego19",
+       "name": "ヴィエゴ",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Viego19",
+       "name": "ヴィエゴ",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       }
+      ]
+     }
+    ],
+    "variants": [
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayn19",
+        "name": "ケイン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Nidalee19",
+        "name": "ニダリー",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yasuo19",
+        "name": "ヤスオ",
+        "cost": 4,
+        "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Yone19",
+        "name": "ヨネ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Nidalee19"
+      ],
+      "drop": [
+       "DA_Garen19"
+      ],
+      "avg": 2.98,
+      "n": 657
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Aphelios19",
+        "name": "アフェリオス",
+        "cost": 5,
+        "unlock": "★2のアルーンまたはヨネ。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayn19",
+        "name": "ケイン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yasuo19",
+        "name": "ヤスオ",
+        "cost": 4,
+        "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Yone19",
+        "name": "ヨネ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Aphelios19"
+      ],
+      "drop": [
+       "DA_Garen19"
+      ],
+      "avg": 2.93,
+      "n": 531
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayn19",
+        "name": "ケイン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Syndra19",
+        "name": "シンドラ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yasuo19",
+        "name": "ヤスオ",
+        "cost": 4,
+        "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Yone19",
+        "name": "ヨネ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Syndra19"
+      ],
+      "drop": [
+       "DA_Garen19"
+      ],
+      "avg": 3.25,
+      "n": 186
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Amumu19",
+      "name": "アムム",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Briar19",
+      "name": "ブライアー",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Camille19",
+      "name": "カミール",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Katarina19",
+      "name": "カタリナ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Kayn19",
+      "name": "ケイン",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Viego19",
+      "name": "ヴィエゴ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "",
+    "levels": [
+     [
+      4,
+      "2-2"
+     ],
+     [
+      5,
+      "2-6"
+     ],
+     [
+      6,
+      "3-2"
+     ],
+     [
+      7,
+      "3-6"
+     ],
+     [
+      8,
+      "6-1"
+     ],
+     [
+      9,
+      "7-2"
+     ]
+    ],
+    "rollLevel": "7",
+    "emblems": [
+     {
+      "id": "DA_Mosher19_Emblem",
+      "name": "スレイヤーの紋章",
+      "avg": 4.17,
+      "n": 8290
+     },
+     {
+      "id": "DA_Heartsteel19_Emblem",
+      "name": "Heartsteelの紋章",
+      "avg": 3.87,
+      "n": 1265
+     },
+     {
+      "id": "DA_Choreographer19_Emblem",
+      "name": "コレオグラファーの紋章",
+      "avg": 3.55,
+      "n": 923
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 23,
+      "avg": 3.39,
+      "win": 65,
+      "n": 1731,
+      "units": [
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Katarina19",
+        "name": "カタリナ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayn19",
+        "name": "ケイン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 6,
+       "avg": 3.04,
+       "win": 66,
+       "n": 465,
+       "units": [
+        {
+         "id": "DA_Amumu19",
+         "name": "アムム",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Katarina19",
+         "name": "カタリナ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Kayn19",
+         "name": "ケイン",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Viego19",
+         "name": "ヴィエゴ",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "5",
+      "share": 32,
+      "avg": 3.44,
+      "win": 71,
+      "n": 2865,
+      "units": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayn19",
+        "name": "ケイン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 21,
+       "avg": 3.14,
+       "win": 74,
+       "n": 1884,
+       "units": [
+        {
+         "id": "DA_Amumu19",
+         "name": "アムム",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Camille19",
+         "name": "カミール",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Katarina19",
+         "name": "カタリナ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Kayn19",
+         "name": "ケイン",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Viego19",
+         "name": "ヴィエゴ",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "6",
+      "share": 52,
+      "avg": 3.44,
+      "win": 62,
+      "n": 4120,
+      "units": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Katarina19",
+        "name": "カタリナ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayn19",
+        "name": "ケイン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "7",
+      "share": 63,
+      "avg": 3.29,
+      "win": 64,
+      "n": 77738,
+      "units": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayn19",
+        "name": "ケイン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yasuo19",
+        "name": "ヤスオ",
+        "cost": 4,
+        "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Yone19",
+        "name": "ヨネ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 5,
+       "avg": 3.22,
+       "win": 63,
+       "n": 6424,
+       "units": [
+        {
+         "id": "DA_Amumu19",
+         "name": "アムム",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Briar19",
+         "name": "ブライアー",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Garen19",
+         "name": "ガレン",
+         "cost": 4,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Kayn19",
+         "name": "ケイン",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Viego19",
+         "name": "ヴィエゴ",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Yasuo19",
+         "name": "ヤスオ",
+         "cost": 4,
+         "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+         "unlockLv": 7
+        },
+        {
+         "id": "DA_Yone19",
+         "name": "ヨネ",
+         "cost": 4,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     }
+    ],
+    "finalLv": 8,
+    "finalAvgBoard": 3.03,
+    "overallAvg": 4.14,
+    "emblemUse": [
+     {
+      "id": "DA_Mosher19_Emblem",
+      "name": "スレイヤーの紋章",
+      "n": 8290,
+      "avg": 4.17,
+      "holders": [
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2577,
+        "avg": 4.21
+       },
+       {
+        "id": "DA_Nidalee19",
+        "name": "ニダリー",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1087,
+        "avg": 3.39
+       }
+      ]
+     },
+     {
+      "id": "DA_Heartsteel19_Emblem",
+      "name": "Heartsteelの紋章",
+      "n": 1265,
+      "avg": 3.87,
+      "holders": [
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 285,
+        "avg": 3.95
+       },
+       {
+        "id": "DA_Yasuo19",
+        "name": "ヤスオ",
+        "cost": 4,
+        "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+        "unlockLv": 7,
+        "n": 271,
+        "avg": 3.6
+       }
+      ]
+     },
+     {
+      "id": "DA_Choreographer19_Emblem",
+      "name": "コレオグラファーの紋章",
+      "n": 923,
+      "avg": 3.55,
+      "holders": [
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 200,
+        "avg": 3.49
+       },
+       {
+        "id": "DA_Yasuo19",
+        "name": "ヤスオ",
+        "cost": 4,
+        "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+        "unlockLv": 7,
+        "n": 177,
+        "avg": 3.18
+       }
+      ]
+     },
+     {
+      "id": "DA_Pentakill19_Emblem",
+      "name": "Pentakillの紋章",
+      "n": 546,
+      "avg": 4.16,
+      "holders": [
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 137,
+        "avg": 4.42
+       },
+       {
+        "id": "DA_Yasuo19",
+        "name": "ヤスオ",
+        "cost": 4,
+        "unlock": "合計スターレベル6の「True Damage」または「スレイヤー」チャンピオン",
+        "unlockLv": 7,
+        "n": 103,
+        "avg": 4.14
+       }
+      ]
+     },
+     {
+      "id": "DA_Bodyguard19_Emblem",
+      "name": "ボディーガードの紋章",
+      "n": 332,
+      "avg": 3.91,
+      "holders": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 84,
+        "avg": 3.74
+       },
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 34,
+        "avg": 3.88
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_GoldCollector",
+      "name": "ゴールド コレクター",
+      "n": 1766,
+      "avg": 3.57,
+      "holders": [
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1195,
+        "avg": 3.48
+       },
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 165,
+        "avg": 4.01
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_InfinityForce",
+      "name": "インフィニティ フォース",
+      "n": 1123,
+      "avg": 4.17,
+      "holders": [
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 421,
+        "avg": 4.29
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 359,
+        "avg": 4.13
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_RapidFireCannon",
+      "name": "ラピッド ファイアキャノン",
+      "n": 662,
+      "avg": 4.54,
+      "holders": [
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 487,
+        "avg": 4.52
+       },
+       {
+        "id": "DA_Yone19",
+        "name": "ヨネ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 40,
+        "avg": 3.75
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "モーグル メイル",
+      "n": 602,
+      "avg": 4.19,
+      "holders": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 436,
+        "avg": 4.15
+       },
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 28,
+        "avg": 3.36
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_DeathsDefiance",
+      "name": "デス ディファイアンス",
+      "n": 598,
+      "avg": 4.06,
+      "holders": [
+       {
+        "id": "DA_Briar19",
+        "name": "ブライアー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 231,
+        "avg": 4.16
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 205,
+        "avg": 3.92
+       }
+      ]
+     }
+    ],
+    "augs": [
+     {
+      "id": "DA_19_MosherCrown",
+      "name": "スレイヤーのクラウン",
+      "rarity": "Prismatic",
+      "tier": "B",
+      "desc": "「スレイヤーの紋章」を1個、「巨人の誓い」を1個、カミールを1体獲得する。"
+     }
+    ],
+    "mtAugs": [],
+    "plan": "序盤はカミール・カタリナ・ケイン・ヴィエゴ。Lv7で止めてロールし、ヴィエゴ・ブライアー・アムムを★3。スレイヤーとTrue Damageの★合計6でヤスオ解放。19.1b(12/3)でヨネが強くなった。",
+    "quit": "4-2で主力2体が★3にならなければ、Lv8に上げてヨネ・ガレンで盤面を固める。",
+    "cond": "",
+    "forms": [],
+    "fork": null
+   }
+  }
+ ]
+}

@@ -101,7 +101,9 @@ img.tr{background:#2b2550;padding:3px}
 .clist button[aria-current=true]{border-color:var(--gold);background:#2b2412;box-shadow:0 0 0 1px var(--gold) inset}
 .clist .hint{margin:4px 2px 0}
 .clist{height:calc(100vh - 115px)} /* keep the page at one screen; the comp list and the off-meta list each scroll inside */.clist>*{flex:none}.clist>.cbtns{flex:3 1 0;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:5px;padding-right:3px;scrollbar-width:thin}.cbtns>*{flex:none}.clist>.off{flex:2 1 0;min-height:60px;display:flex;flex-direction:column}.atag{border:1px solid var(--ln);border-radius:4px;padding:0 3px;font-size:10.5px}.off .olist{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
-.off{margin-top:8px;border-top:1px dashed var(--ln);padding-top:5px}.off .lab{font-size:12.5px;font-weight:700;color:var(--gold)}.off .lab small{font-weight:400;color:var(--dim);font-size:11px}
+.off{margin-top:8px;border-top:1px dashed var(--ln);padding-top:5px}
+.otab{display:flex;gap:4px}.clist .ot{display:block;flex:1;background:none;border:1px solid var(--ln);border-radius:6px;color:var(--dim);font-size:12.5px;font-weight:700;padding:2px 4px;text-align:center}.clist .ot[aria-selected=true]{color:var(--gold);border-color:var(--gold)}.ot small{font-weight:400}
+.clist .rrow{width:100%;margin-top:5px;padding:3px 6px}.clist .rrow b{font-size:13px}.rtag{border:1px solid #8a6a3a;color:#e0b070;border-radius:6px;padding:1px 6px;font-size:12px;white-space:nowrap;flex:none}
 .off .orow{margin-top:5px;font-size:12px;line-height:1.2}.off .os{color:var(--dim);font-size:11px;white-space:nowrap;letter-spacing:-.02em}
 .off .ob{display:flex;flex-wrap:wrap;gap:1px}.off .u{width:24px}.off .u img{width:22px;height:22px;border-width:1.5px;border-radius:4px}.off .u .s3,.off .u .lk{display:none}
 .page{display:flex;flex-direction:column;gap:10px}
@@ -373,7 +375,8 @@ const augIc=a=>`<span class="ab"><img src="icons/${esc(a.id.toLowerCase())}.png"
 const aug=(a,withName=true)=>`<span class="ra-${esc(a.rarity)}" title="${esc(a.name)}・${RA[a.rarity]||''}・評価 ${esc(a.tier)}" style="white-space:nowrap">${augIc(a)}${withName?' '+esc(a.name):''}<i class="gr g-${esc(a.tier)}">${esc(a.tier)}</i></span>`;
 const legend=`<span class="legend">枠:<span><i style="background:#6d7889;border-radius:2px"></i>シルバー(四角・灰)</span><span><i style="background:linear-gradient(135deg,#fff0b3,#e0a520)"></i>ゴールド</span><span><i style="background:var(--rainbow);border-radius:50%;box-shadow:0 0 5px #d07dff"></i>プリズム(丸・虹)</span>・文字: 評価<span><i class="gr g-S" style="width:auto;height:auto;margin:0">S</i><i class="gr g-A" style="width:auto;height:auto;margin:0">A</i><i class="gr g-B" style="width:auto;height:auto;margin:0">B</i><i class="gr g-C" style="width:auto;height:auto;margin:0">C</i></span></span>`;
 // C = hand-written comps (used by every tab); D.autoComps = comps added from the data only (comp tab only, tools/rules.py)
-const C=D.comps, byId=Object.fromEntries([...C,...D.autoComps].map(c=>[c.id,c]));
+// RT = comps taken off the sheet (tools/retired.json), frozen on their last day; 'r' keeps their ids apart from live comps
+const C=D.comps, RT=(D.retired||[]).map(c=>({...c,id:'r'+c.id})), byId=Object.fromEntries([...C,...D.autoComps,...RT].map(c=>[c.id,c]));
 const carry=c=>c.carry; // hand-picked main damage unit (make_data.py META)
 const m=D.meta;
 let hideTip=()=>{}; // set by the hover-card block at the end; a redrawn page must not keep a card for an element that is gone
@@ -500,9 +503,9 @@ function compPage(base){
  const est=(e)=>`<span class="est"><b class="num" title="その盤面だった試合の最終的な平均順位">${e.avg.toFixed(2)}</b><small>勝率${e.win}%・${e.share}%</small></span>`;
  const early=c.earlyNote?`<div class="small">${esc(c.earlyNote)}</div>`:c.earlySteps.map(e=>`<div class="erow"><span class="lvl">Lv${e.lv}</span><div class="eb"><div class="row2"><span class="etag">よく使う</span>${e.units.map(u=>unit(u)).join('')}${etr(e.units)}${est(e)}</div>${e.strong?`<div class="row2 strong"><span class="etag st">強い形</span>${e.strong.units.map(u=>unit(u).replace('class="u ',e.units.some(x=>x.id===u.id)?'class="u ':'class="u new ')).join('')}${etr(e.strong.units)}${est(e.strong)}</div>`:''}</div></div>`).join('');
  const prog=c.progressItems.length?c.progressItems.map(p=>`<div class="prow">${unit(p.holder)}<span class="arr">に</span>${p.items.map(i=>itemIc(i)).join('')}<span class="arr">→ 後で</span>${unit(p.final)}</div>`).join(''):'<div class="small">序盤の形が決まっていないので出していない</div>';
- const vars=c.variants.length?c.variants.map(v=>`<div class="varr"><div class="diff"><b class="lvl" style="display:inline-block">Lv${v.lv}</b> ${v.add.map(id=>`<span class="add">+${esc(uName(id))}</span>`).join(' ')} ${v.drop.map(id=>`<span class="drop">−${esc(uName(id))}</span>`).join(' ')} <span class="small">・平均 <b class="num">${v.avg.toFixed(2)}</b>・${v.n.toLocaleString()}盤面</span></div>
+ const vars=c.variants.length?c.variants.slice(0,c.board.length>=9?2:3).map(v=>`<div class="varr"><div class="diff"><b class="lvl" style="display:inline-block">Lv${v.lv}</b> ${v.add.map(id=>`<span class="add">+${esc(uName(id))}</span>`).join(' ')} ${v.drop.map(id=>`<span class="drop">−${esc(uName(id))}</span>`).join(' ')} <span class="small">・平均 <b class="num">${v.avg.toFixed(2)}</b>・${v.n.toLocaleString()}盤面</span></div>
    <div class="board">${v.units.map(u=>unit(u,false).replace('class="u ',v.add.includes(u.id)?'class="u new ':'class="u ')).join('')}</div></div>`).join(''):'<div class="small">目立つ派生は無い</div>';
- return `<div class="phead"><h2 title="${esc(c.title)}">${esc(c.title)}</h2><span class="tag t-${c.style}">${esc(c.styleLabel)}</span>${formBtns}
+ return `<div class="phead"><h2 title="${esc(c.title)}">${esc(c.title)}</h2><span class="tag t-${c.style}">${esc(c.styleLabel)}</span>${formBtns}${c.retired?`<span class="rtag" title="${esc(c.retired)}にカンペから外した。数字(${esc(c.asOf)}の集計)・盤面・文は外した時のまま(更新されない)">外した構成・${esc(c.asOf.replace(/\s*[(（][^)）]*[)）]$/,''))}</span>`:''}
   <div class="stats">${st(c.stats.avg.toFixed(2),'平均順位','avg')}${st(c.stats.top4+'%','トップ4')}${st(c.stats.win+'%','1位')}${st(c.stats.n.toLocaleString(),'試合')}</div>
   <span class="small">選ばれる率 ${c.pick}%・ゴールド以上の平均 ${c.statsGold.avg.toFixed(2)}</span>
   <span class="copy"><code title="ゲーム内のチームプランナーに貼り付けるコード">${esc(c.plannerCode)}</code><button class="btn" id="cpy" data-code="${esc(c.plannerCode)}">チームプランナーのコードをコピー</button><span class="ok" id="cpyok" aria-live="polite"></span></span></div>
@@ -544,9 +547,12 @@ function compPage(base){
 }
 const clist=document.getElementById('clist'), cpage=document.getElementById('cpage');
 clist.innerHTML='<div class="cbtns">'+CS.map((c,i)=>`<button data-id="${c.id}"${c.auto?' class="auto"':''}>${unit(carry(c),false)}<b>${esc(c.title)}</b><small><span class="tag t-${c.style}" style="font-size:11px">${esc(c.styleLabel)}</span> 平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${Math.round(c.stats.win)}%</span>${c.auto?' <span class="atag" title="データから自動で加えた構成(手書きの説明なし)">自動</span>':''}</small></button>`).join('')+'</div><div class="hint" title="行き先フローの「合う構成」を押しても開く">↑↓ キーでも切り替え</div>'
- +(TFT.offmeta.length?`<div class="off"><div class="lab" title="選ばれる率${D.meta.rule.pick}%未満・エメラルド以上${D.meta.rule.n}試合以上で、平均${D.meta.rule.avg}以下か1位率${D.meta.rule.win}%以上の構成(平均の良い順)。試合数が少なく、数字はぶれやすい。Gはゴールド以上の平均">オフメタ候補 <small>数が少なくぶれやすい</small></div><div class="olist">${TFT.offmeta.map(o=>`<div class="orow"><b>${esc(o.title)}</b><div class="os" title="エメラルド以上の平均・1位率・試合数 / G=ゴールド以上の平均">平均${o.stats.avg.toFixed(2)}・1位${Math.round(o.stats.win)}%・${o.stats.n}試合・G${o.statsGold.avg.toFixed(2)}</div><div class="ob">${o.board.map(u=>unit(u,false)).join('')}</div></div>`).join('')}</div></div>`:'');
+ +`<div class="off"><div class="otab" role="tablist"><button type="button" class="ot" role="tab" data-ov="o" aria-selected="true" title="選ばれる率${D.meta.rule.pick}%未満・エメラルド以上${D.meta.rule.n}試合以上で、平均${D.meta.rule.avg}以下か1位率${D.meta.rule.win}%以上の構成(平均の良い順)。試合数が少なく、数字はぶれやすい。Gはゴールド以上の平均">オフメタ候補 <small>${TFT.offmeta.length}</small></button><button type="button" class="ot" role="tab" data-ov="r" aria-selected="false" title="選び直しでカンペから外した構成。外した時の数字と文のまま(更新されない)">外した構成 <small>${RT.length}</small></button></div>
+ <div class="olist" data-ol="o">${TFT.offmeta.length?'<div class="os">数が少なくぶれやすい</div>':'<div class="small">今は無い</div>'}${TFT.offmeta.map(o=>`<div class="orow"><b>${esc(o.title)}</b><div class="os" title="エメラルド以上の平均・1位率・試合数 / G=ゴールド以上の平均">平均${o.stats.avg.toFixed(2)}・1位${Math.round(o.stats.win)}%・${o.stats.n}試合・G${o.statsGold.avg.toFixed(2)}</div><div class="ob">${o.board.map(u=>unit(u,false)).join('')}</div></div>`).join('')}</div>
+ <div class="olist" data-ol="r" hidden>${RT.map(c=>`<button type="button" class="rrow" data-id="${esc(c.id)}">${unit(carry(c),false)}<b>${esc(c.title)}</b><small>${esc(c.retired)}に外した・当時の平均 <span class="num">${c.stats.avg.toFixed(2)}</span></small></button>`).join('')||'<div class="small">まだ無い。選び直しで外れた構成がここに残る。</div>'}</div></div>`;
+const setOv=k=>{clist.querySelectorAll('[data-ov]').forEach(b=>b.setAttribute('aria-selected',b.dataset.ov===k));clist.querySelectorAll('[data-ol]').forEach(l=>l.hidden=l.dataset.ol!==k)};
 let cur=CS[0].id;try{const v=localStorage.getItem('tft-comp');if(byId[v])cur=v}catch(e){}
-function openComp(id){hideTip();cur=id;cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-current',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest'})});try{localStorage.setItem('tft-comp',id)}catch(e){}}
+function openComp(id){hideTip();cur=id;if(id[0]==='r')setOv('r');cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-current',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest'})});try{localStorage.setItem('tft-comp',id)}catch(e){}}
 async function copyText(t){
  try{await navigator.clipboard.writeText(t);return true}catch(e){}
  const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
@@ -555,7 +561,7 @@ async function copyText(t){
 cpage.addEventListener('click',e=>{const b=e.target.closest('[data-form]');if(!b)return;formSel[cur]=Number(b.dataset.form);openComp(cur)});
 cpage.addEventListener('click',async e=>{const b=e.target.closest('#cpy');if(!b)return;const ok=await copyText(b.dataset.code);
  document.getElementById('cpyok').textContent=ok?'コピーしました':'左のコードを選んでコピー';});
-clist.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)openComp(b.dataset.id)});
+clist.addEventListener('click',e=>{const o=e.target.closest('[data-ov]');if(o){setOv(o.dataset.ov);return}const b=e.target.closest('button[data-id]');if(b)openComp(b.dataset.id)});
 openComp(cur);
 
 /* ---------- ③ items ---------- */
@@ -617,7 +623,7 @@ const tabs=[...document.querySelectorAll('#tabs button')];
 function show(t){hideTip();tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==t);try{localStorage.setItem('tft-tab',t)}catch(e){}if(location.hash!=='#'+t)history.replaceState(null,'','#'+t)}
 tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));
 document.addEventListener('keydown',e=>{if(e.target.closest?.('input,textarea,select')||e.ctrlKey||e.metaKey||e.altKey)return;const i='123456'.indexOf(e.key);if(i>=0)show(tabs[i].dataset.t);if(e.key==='Escape')reset();
- if(!document.getElementById('comps').hidden&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();const k=CS.findIndex(c=>c.id===cur);openComp(CS[(k+(e.key==='ArrowDown'?1:CS.length-1))%CS.length].id)}});
+ if(!document.getElementById('comps').hidden&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();const k=CS.findIndex(c=>c.id===cur);openComp(CS[k<0?0:(k+(e.key==='ArrowDown'?1:CS.length-1))%CS.length].id)}});
 rank.addEventListener('click',e=>{const r=e.target.closest('[data-open]');if(r){openComp(r.dataset.open);show('comps')}});
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs.some(b=>b.dataset.t===h))show(h)});
 let start='flow';try{const v=localStorage.getItem('tft-tab');if(tabs.some(b=>b.dataset.t===v))start=v}catch(e){}
@@ -792,7 +798,7 @@ if(new URLSearchParams(location.search).has('measure'))addEventListener('load',a
  for(const f of ['Zen Kaku Gothic New','Barlow Condensed'])if(![...document.fonts].some(x=>x.family.replace(/"/g,'')===f&&x.status==='loaded'))ERR.push('font not loaded: '+f);
  try{for(const b of tabs){show(b.dataset.t);r.push([b.dataset.t,H()])}
   NG.demo();show('negio');r.push(['negio (full)',H()]);
-  show('comps');for(const c of CS)for(let f=0;f<(c.forms.length||1);f++){formSel[c.id]=f;openComp(c.id);r.push([c.id+(c.forms.length?'#'+f:''),H()])}}
+  show('comps');for(const c of [...CS,...RT])for(let f=0;f<(c.forms.length||1);f++){formSel[c.id]=f;openComp(c.id);r.push([c.id+(c.forms.length?'#'+f:''),H()])}}
  catch(e){ERR.push('measure: '+e)}
  const p=document.createElement('pre');p.id='measure-result';p.textContent=JSON.stringify({w:innerWidth,h:innerHeight,r,err:ERR});document.body.append(p)});
 }

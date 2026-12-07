@@ -24,8 +24,8 @@ def main():
     if d['meta']['patch'] != conf['patch']:
         bad.append(f"meta.patch {d['meta']['patch']} != comps.json patch {conf['patch']}")
 
-    # hand-written comps: everything a comp page shows is there
-    for c in d['comps']:
+    # hand-written comps (and the ones taken off the sheet, still opened as pages): everything a comp page shows is there
+    for c in d['comps'] + d.get('retired', []):
         for k in ('board', 'builds', 'levels', 'earlySteps', 'plan', 'quit'):
             if not c.get(k) and not (k == 'earlySteps' and c.get('earlyNote')):
                 bad.append(f"{c['id']}: {k} is empty")
@@ -43,7 +43,7 @@ def main():
         elif isinstance(x, list):
             for i, v in enumerate(x):
                 walk(v, f'{path}[{i}]')
-    walk({k: d[k] for k in ('comps', 'autoComps', 'offmeta')}, 'TFT')
+    walk({k: d.get(k, []) for k in ('comps', 'autoComps', 'offmeta', 'retired')}, 'TFT')
 
     # every icon the page asks for exists (a missing one is hidden, so nobody would notice)
     ids = set(re.findall(r'"id": "((?:DA|TFT)_[A-Za-z0-9_]+)"', js)) | set(d['units']) | set(d['traits'])
