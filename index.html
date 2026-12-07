@@ -274,6 +274,7 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
 .bi .nm2{display:block;text-align:center;font-size:11px;width:calc(var(--z) + 16px);margin:1px -8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 0 3px #000;pointer-events:none}
 .bi .st{position:absolute;top:-9px;left:0;right:0;text-align:center;color:var(--gold);font-size:12px;line-height:1;font-style:normal;text-shadow:0 0 2px #000,0 0 3px #000;pointer-events:none}
 .z1{--z:34px}.z2{--z:50px}.z3{--z:72px}
+.bi.u{width:auto}.bi .lk{top:calc(var(--z) - 12px);right:-6px;pointer-events:none} /* the 解 (needs unlocking) badge sits on the icon's corner at every size */
 .bx{display:flex;flex-direction:column;background:#000a;border:1px dashed #ffffff30}
 .bx .hd{height:11px;flex:none;cursor:grab;background:#ffffff16;border-radius:6px 6px 0 0}
 .bx textarea{flex:1;min-height:0;background:none;border:0;color:inherit;font:inherit;resize:none;padding:2px 6px;line-height:1.35}
@@ -672,7 +673,7 @@ const NG=(()=>{
  const biHtml=(b,k)=>{const pos=`left:${b.x}%;top:${b.y}%`,on=k===si?' on':'';
   if(b.t==='x')return `<div class="bi bx z${b.z} c${b.c}${on}" data-k="${k}" tabindex="0" aria-label="文字の箱" style="${pos};width:${b.w}%;height:${b.h}%"><div class="hd" title="ここを持って動かす"></div><textarea data-k="${k}" maxlength="${MAXT}" aria-label="文字" placeholder="ここに書く">${esc(b.txt)}</textarea><div class="rz" title="引っぱって大きさを変える"></div></div>`;
   const d=b.t==='u'?D.units[b.id]:null;
-  return `<div class="bi ${b.t} z${b.z}${d?' k'+d.cost:''}${on}" data-k="${k}" tabindex="0" role="button" aria-label="${esc(nameOf(b))}" style="${pos}"${d?` data-u="${esc(b.id)}"`:` title="${esc(nameOf(b))}"`}>${b.st?`<i class="st">${'★'.repeat(b.st)}</i>`:''}<img src="icons/${esc(b.id.toLowerCase())}.png" alt="" onerror="this.style.visibility='hidden'">${d?`<span class="nm2">${esc(d.name)}</span>`:''}</div>`};
+  return `<div class="bi ${b.t} z${b.z}${d?' k'+d.cost:''}${on}" data-k="${k}" tabindex="0" role="button" aria-label="${esc(nameOf(b))}${d?.unlock?' / 解放: '+esc(d.unlock):''}" style="${pos}"${d?` data-u="${esc(b.id)}"${d.unlock?` data-ul="${esc(d.unlock)}"`:''}`:` title="${esc(nameOf(b))}"`}>${b.st?`<i class="st">${'★'.repeat(b.st)}</i>`:''}<img src="icons/${esc(b.id.toLowerCase())}.png" alt="" onerror="this.style.visibility='hidden'">${d?.unlock?'<i class="lk">解</i>':''}${d?`<span class="nm2">${esc(d.name)}</span>`:''}</div>`};
  const tbHtml=()=>{const b=cur()?.items[si];
   if(!b)return '右の一覧から押すとボードに置けます。置いた物はドラッグで動かし、押して選ぶと大きさなどを変えられます(矢印キーでも動く)。';
   const z=['小','中','大'].map((t,i)=>`<button class="btn" data-z="${i+1}" aria-pressed="${b.z===i+1}">${t}</button>`).join('');
@@ -719,7 +720,7 @@ const NG=(()=>{
  edit.addEventListener('pointerdown',e=>{const bd=$('ngBd');if(!bd||!bd.contains(e.target))return;const el=e.target.closest('.bi');
   if(!el){pick(-1);return}const k=+el.dataset.k;if(k!==si)pick(k);if(e.target.tagName==='TEXTAREA'||e.button!==0)return;
   e.preventDefault();el.focus({preventScroll:true});hideTip();const b=cur().items[k];
-  drag={el,b,r:bd.getBoundingClientRect(),rs:e.target.classList.contains('rz'),sx:e.clientX,sy:e.clientY,x0:b.x,y0:b.y,w0:b.w,h0:b.h,moved:false};el.setPointerCapture(e.pointerId)});
+  drag={el,b,r:bd.getBoundingClientRect(),rs:e.target.classList.contains('rz'),sx:e.clientX,sy:e.clientY,x0:b.x,y0:b.y,w0:b.w,h0:b.h,moved:false};try{el.setPointerCapture(e.pointerId)}catch(_){}});
  edit.addEventListener('pointermove',e=>{if(!drag)return;const {el,b,r}=drag,dx=(e.clientX-drag.sx)/r.width*100,dy=(e.clientY-drag.sy)/r.height*100;drag.moved=true;
   if(drag.rs){b.w=num(drag.w0+dx,4,100-b.x,b.w);b.h=num(drag.h0+dy,3,100-b.y,b.h);el.style.width=b.w+'%';el.style.height=b.h+'%'}
   else{b.x=num(drag.x0+dx,0,98,b.x);b.y=num(drag.y0+dy,0,98,b.y);el.style.left=b.x+'%';el.style.top=b.y+'%'}});
