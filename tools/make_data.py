@@ -225,9 +225,6 @@ HERO = {'DA_Renekton19_HeroAugment': ['430053'], 'DA_Kennen19_HeroAugment': ['43
         'DA_Lillia19_HeroAugment': ['430027']}
 cdet = json.load(open(base + '/mt/comps_data.json', encoding='utf-8'))['results']['data']['cluster_details']
 gold = {r['cluster']: r for r in json.load(open(base + '/mt/comps_stats_gold.json', encoding='utf-8'))['results']}
-def gstat(r):
-    p = r['places'][:8]; n = r['count']
-    return {'n': n, 'avg': round(sum((i + 1) * v for i, v in enumerate(p)) / n, 2)}
 heroes = []
 for a, near in HERO.items():
     if any(k not in META for k in near): sys.exit(f'HERO {a}: near comp not in META {[k for k in near if k not in META]}')
@@ -235,7 +232,7 @@ for a, near in HERO.items():
     if not cs: sys.exit(f'no MetaTFT comp for {a}')
     k = max(cs, key=lambda k: gold[k]['count'])
     lvl = re.search(r'\d+', cdet[k]['levelling'] or '')
-    heroes.append(A_(a) | {'lv': int(lvl.group()) if lvl else None, 'gold': gstat(gold[k]), 'near': near,
+    heroes.append(A_(a) | {'lv': int(lvl.group()) if lvl else None, 'gold': rules.fstat(gold[k]), 'near': near,
                            # units MetaTFT marks as 3-star that are also on the final board = the reroll targets
                            'units': [U_(x) for x in cdet[k]['stars'] if x in U and U[x]['cost'] and x in cdet[k]['units_string'].split(', ')]})
 
@@ -248,7 +245,7 @@ for k in rules.pick(em, cdet, gold, list(META))[1]:
     c = cdet[k]
     units = [x for x in c['units_string'].split(', ') if x in U and U[x]['cost']]
     carry = next((x for x in c['name_string'].split(', ') if x in units), units[0])
-    offmeta.append({'id': k, 'title': off_title(c['name_string']), 'carry': U_(carry), 'stats': rules.fstat(em[k]), 'statsGold': gstat(gold[k]),
+    offmeta.append({'id': k, 'title': off_title(c['name_string']), 'carry': U_(carry), 'stats': rules.fstat(em[k]), 'statsGold': rules.fstat(gold[k]),
                     'board': [U_(x) | {'star3': x in c['stars']} for x in units]})
 
 # item recipe grid
@@ -318,7 +315,7 @@ for kind, a in sorted(icons):
         bps = [1] if tt.get('type') == 'unique' else sorted({e['minUnits'] for e in tt['effects'] if e.get('minUnits')}) or [1]
         star = any('icon.Star' in (e.get('desc') or '') for e in tt['effects'])
         traits_info[t] = {'name': tt['name'], 'bps': bps, 'star': star}
-    units_info[a] = {'traits': [{'id': t, 'name': T[t]['name']} for t in tl],
+    units_info[a] = {'name': u['name'], 'cost': u['cost'], 'traits': [{'id': t, 'name': T[t]['name']} for t in tl],
                      'role': ja['roles'].get(u.get('role'), ''),
                      'hp': st.get('hp'), 'ad': st.get('damage'), 'as': st.get('attackSpeed'), 'range': st.get('range'),
                      'mana': f"{st.get('initialMana', 0)}/{st.get('mana', 0)}",

@@ -16,7 +16,7 @@ jobs:
     env:
       TZ: Asia/Tokyo  # make_data.py writes the fetch date in local time
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0, pinned to a commit: a moved tag cannot change what runs with write access
       - name: Update data.js
         run: python3 -I tools/daily.py "$RUNNER_TEMP/work"
       - name: Commit and push if changed

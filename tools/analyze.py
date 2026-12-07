@@ -1,4 +1,6 @@
-import json, sys, ast
+import json, os, sys, ast
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script folder from the path
+import rules
 sys.stdout.reconfigure(encoding='utf-8')
 base = sys.argv[1]
 cd = json.load(open(base + '/mt/comps_data.json', encoding='utf-8'))['results']['data']['cluster_details']
@@ -7,8 +9,8 @@ ja = json.load(open(base + '/mt/set19_ja.json', encoding='utf-8'))
 U = {u['apiName']: u for u in ja['units']}
 T = {t['apiName']: t for t in ja['traits']}
 I = {i['apiName']: i for i in ja['items']}
-total = st[0]['places'][0]
-S = {r['cluster']: r for r in st if r['cluster']}
+S = {r['cluster']: r for r in st}
+total = S.pop('')['places'][0]  # the '' row is all boards
 
 def un(a): return U.get(a, {}).get('name', a)
 def tn(a):
@@ -20,9 +22,8 @@ rows = []
 for cid, c in cd.items():
     s = S.get(cid)
     if not s: continue
-    p = s['places'][:8]; n = s['count']
-    avg = sum((i + 1) * v for i, v in enumerate(p)) / n
-    rows.append((avg, n, sum(p[:4]) / n, p[0] / n, cid, c))
+    f = rules.fstat(s)
+    rows.append((f['avg'], f['n'], f['top4'] / 100, f['win'] / 100, cid, c))
 rows.sort()
 print('total boards', total)
 for avg, n, t4, w, cid, c in rows:

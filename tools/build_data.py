@@ -39,11 +39,6 @@ def merged(options, key):
     for m in out.values(): m['avg'] = m['w'] / m['count']; m['win'] = m['ww'] / m['count']
     return sorted(out.values(), key=lambda m: -m['count'])
 
-def stat(r):
-    p = r['places'][:8]; n = r['count']
-    return {'n': n, 'avg': round(sum((i + 1) * v for i, v in enumerate(p)) / n, 2),
-            'top4': round(sum(p[:4]) / n * 100, 1), 'win': round(p[0] / n * 100, 1)}
-
 def unit(a):
     u = U.get(a)
     if not u: return None
@@ -136,7 +131,7 @@ data = {'comps': []}
 for cid in ids:
     c = cd[cid]
     d = L(f'det/{cid}.json')['results']
-    s_p, s_g = stat(main_[cid]), stat(gold[cid])
+    s_p, s_g = rules.fstat(main_[cid]), rules.fstat(gold[cid])
     lvl = c.get('levelling')
     final_lv = 9 if '9' in (lvl or '') else 8
     opts = d['options'].get(str(final_lv)) or d['options']['8']
