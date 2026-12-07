@@ -234,7 +234,7 @@ th{color:var(--dim);font-weight:500}
 footer{padding:6px 18px 12px;color:var(--dim);font-size:12px}
 footer a{color:var(--dim)}
 @media(max-width:1300px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.pcols{grid-template-columns:repeat(2,minmax(0,1fr))}.itemside{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.flow,.cp,.pcols,.cols3,.ng,.ne{grid-template-columns:minmax(0,1fr)}.ng{height:auto}.tl{grid-template-columns:minmax(0,1fr)}nav{margin-left:0}}
+@media(max-width:700px){.flow,.cp,.pcols,.cols3,.ng{grid-template-columns:minmax(0,1fr)}.ng{height:auto}.nbd{height:600px;flex:none}.tl{grid-template-columns:minmax(0,1fr)}nav{margin-left:0}}
 /* ---------- theme: game client (chosen 2026-12-03; stage was too busy to read) ---------- */
 body{background-color:var(--bg);background-image:linear-gradient(var(--ov,rgba(0,0,0,.45)),var(--ov,rgba(0,0,0,.45))),var(--bgimg,none);background-size:cover;background-position:center;background-attachment:fixed}
 header{background:var(--hd,linear-gradient(90deg,#1b1636,#0e0c1b 60%))}
@@ -246,7 +246,7 @@ body[data-theme=game] header{border-bottom:1px solid transparent;border-image:li
 body[data-theme=game] .panel{border:1px solid #8c6f34;box-shadow:inset 0 0 0 3px rgba(9,20,34,.9),inset 0 0 0 4px rgba(201,162,90,.35),0 6px 20px rgba(0,0,0,.5);border-radius:4px}
 body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426;border-radius:3px}
 /* ねぎお式: the owner's own sheet, edited in the page and kept in this browser */
-.ng{display:grid;grid-template-columns:330px minmax(0,1fr) 400px;gap:12px;height:calc(100vh - 113px)} /* header + main padding; measure.py fails if this no longer fits */
+.ng{display:grid;grid-template-columns:300px minmax(0,1fr) 360px;gap:12px;height:calc(100vh - 113px)} /* header + main padding; measure.py fails if this no longer fits */
 .ng>.panel{display:flex;flex-direction:column;min-height:0}
 .ng .scroll{overflow:auto;min-height:0;flex:1}
 .ng input[type=text],.ng select,.ng textarea{width:100%;background:var(--pn2);color:var(--ink);border:1px solid var(--ln);border-radius:6px;padding:6px 8px;font:inherit;font-size:14px}
@@ -254,20 +254,48 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
 .ng input:focus-visible,.ng select:focus-visible,.ng textarea:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
 .ng .row{display:flex;gap:6px;align-items:center;margin:6px 0}
 .ng .btn{min-height:32px;padding:4px 10px;white-space:nowrap}
+.ng .btn[disabled]{opacity:.35;cursor:default}
 .nl button{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 8px;align-items:center;width:100%;text-align:left;background:var(--pn);color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:4px 8px;margin-bottom:5px;font:inherit;cursor:pointer}
 .nl button[aria-current=true]{border-color:var(--gold);background:#2b2412}
 .nl .nm{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .nl .sm{font-size:12px;color:var(--dim)}
-.ne{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 14px;flex:1;min-height:0;grid-template-rows:auto auto auto minmax(0,1fr) minmax(0,1fr)}
-.ne .full{grid-column:1/-1}
-.ne label{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:700;color:var(--gold);min-height:0}
-.ne label textarea{flex:1;min-height:0}
-.nb{display:flex;flex-wrap:wrap;gap:4px;min-height:58px;align-items:flex-start}
-.nb button,.pk button{background:none;border:1px solid transparent;border-radius:6px;padding:1px;cursor:pointer;color:inherit;font:inherit}
-.pk{display:flex;flex-wrap:wrap;gap:2px}
-.pk button[aria-pressed=true]{border-color:var(--gold);background:#3a3014}
+.nhd{display:flex;gap:6px;align-items:center}
+.nhd input[type=text]{flex:1;font-size:17px;font-weight:700}
+.ntb{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:6px 0;min-height:28px;font-size:12.5px;color:var(--dim)}
+.ntb .btn{min-height:26px;padding:2px 9px;font-size:12.5px}
+.ntb b{color:var(--ink);margin-right:4px}
+/* the free board: positions are % of the board, so a guide looks the same at any window size */
+.nbd{position:relative;flex:1;min-height:0;overflow:hidden;border:1px solid var(--ln);border-radius:8px;background:#0b0f16 radial-gradient(#ffffff12 1px,transparent 1px) 0 0/24px 24px;touch-action:none}
+.nbd .empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.bi{position:absolute;cursor:grab;user-select:none;border-radius:6px;outline-offset:2px}
+.bi:focus-visible,.bi.on{outline:2px solid var(--gold)}
+.bi img{display:block;width:var(--z);height:var(--z);border-radius:6px;background:#000;pointer-events:none}
+.bi.u img{border:2px solid var(--cc,#666)}
+.bi .nm2{display:block;text-align:center;font-size:11px;width:calc(var(--z) + 16px);margin:1px -8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 0 3px #000;pointer-events:none}
+.bi .st{position:absolute;top:-9px;left:0;right:0;text-align:center;color:var(--gold);font-size:12px;line-height:1;font-style:normal;text-shadow:0 0 2px #000,0 0 3px #000;pointer-events:none}
+.z1{--z:34px}.z2{--z:50px}.z3{--z:72px}
+.bx{display:flex;flex-direction:column;background:#000a;border:1px dashed #ffffff30}
+.bx .hd{height:11px;flex:none;cursor:grab;background:#ffffff16;border-radius:6px 6px 0 0}
+.bx textarea{flex:1;min-height:0;background:none;border:0;color:inherit;font:inherit;resize:none;padding:2px 6px;line-height:1.35}
+.ng .bx textarea{font:inherit;padding:2px 6px;border:0;background:none}
+.bx.z1{font-size:14px}.bx.z2{font-size:19px;font-weight:700}.bx.z3{font-size:30px;font-weight:700}
+.bx.c1{color:var(--gold)}.bx.c2{color:#ff7a6a}.bx.c3{color:#7fd0ff}
+.bx .rz{position:absolute;right:0;bottom:0;width:14px;height:14px;cursor:nwse-resize;background:linear-gradient(135deg,transparent 50%,#ffffff70 50%);border-radius:0 0 6px 0}
+.npl{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:700;color:var(--gold);height:170px;flex:none;margin-top:8px}
+.npl textarea{flex:1;min-height:0}
+.pt{display:flex;gap:4px;margin-bottom:6px}
+.pt button{flex:1;padding:4px 2px;font-size:13px}
+.pt button[aria-selected=true]{border-color:var(--gold);background:#3a3014}
+.pk{display:flex;flex-wrap:wrap;gap:2px;align-content:flex-start;margin-top:6px}
+.pk button{background:none;border:1px solid transparent;border-radius:6px;padding:1px;cursor:pointer;color:inherit;font:inherit}
+.pk button:hover,.pk button:focus-visible{border-color:var(--gold)}
 .pk .u{width:40px}.pk .u img{width:30px;height:30px}.pk .u span{min-height:0;-webkit-line-clamp:1}
-.ng .live{font-size:13px;color:var(--dim)}
+.pk .it{display:inline-flex;flex-direction:column;align-items:center;width:46px;font-size:10px;line-height:1.15}
+.pk .it img{width:32px;height:32px;border-radius:5px}
+.pk .it span{max-width:46px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.pk .gh{width:100%;font-size:12px;color:var(--gold);font-weight:700;margin:6px 0 1px}
+.pk .tx{width:100%;text-align:left;border:1px solid var(--ln);padding:8px 10px;margin-bottom:4px;background:var(--pn)}
+.ng .live{font-size:13px;color:var(--dim);margin-top:4px}
 .ng .empty{color:var(--dim);font-size:14px;padding:30px 10px;text-align:center}
 .ng .saved{font-size:12px;color:var(--good);min-height:1em}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -312,18 +340,21 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
 <section id="season" hidden><div class="cols3" id="sea"></div></section>
 <section id="negio" hidden>
   <div class="ng">
-    <div class="panel"><div class="h2">マイ構成<small>押すと右で編集</small></div>
+    <div class="panel"><div class="h2">マイ指南<small>押すと中央で編集</small></div>
       <div class="row"><select id="ngBase" aria-label="シートの構成"></select><button class="btn" id="ngAdd">追加</button></div>
       <div class="row"><button class="btn" id="ngNew" style="flex:1">白紙から作る</button></div>
-      <div class="scroll nl" id="ngList"></div></div>
-    <div class="panel" id="ngEdit"></div>
-    <div class="panel"><div class="h2">いつも見るメモ<small>どの構成にも共通</small></div>
-      <textarea id="ngNotes" maxlength="4000" style="flex:1;min-height:0" placeholder="例: 2-1で弓2本ならヴェインかケイル。HP40以下になったらLv8で止める。"></textarea>
-      <div class="h2" style="margin-top:12px">保存<small>このブラウザに自動で保存</small></div>
+      <div class="scroll nl" id="ngList"></div>
+      <div class="h2" style="margin-top:10px">いつも見るメモ<small>どの指南にも共通</small></div>
+      <textarea id="ngNotes" maxlength="4000" style="height:140px;flex:none" placeholder="例: 2-1で弓2本ならヴェインかケイル。HP40以下になったらLv8で止める。"></textarea>
       <div class="saved" id="ngSaved" aria-live="polite"></div>
-      <div class="row"><button class="btn" id="ngExport">ファイルに書き出す</button><button class="btn" id="ngImportBtn">ファイルから読み込む</button><input type="file" id="ngImport" accept=".json,application/json" hidden></div>
-      <div class="small">別のPCやブラウザへ移す時は、書き出したファイルを向こうで読み込む。ブラウザの履歴やサイトデータを消すと、ここの保存も消える。</div>
-      <div class="row" style="margin-top:10px"><button class="btn" id="ngClear" style="border-color:#8a3a3a">全部消す</button></div></div>
+      <div class="row"><button class="btn" id="ngExport" style="flex:1">書き出す</button><button class="btn" id="ngImportBtn" style="flex:1">読み込む</button><input type="file" id="ngImport" accept=".json,application/json" hidden></div>
+      <div class="small">このブラウザに自動で保存。別のPCへ移す時は書き出したファイルを読み込む。サイトデータを消すとここも消える。</div>
+      <div class="row"><button class="btn" id="ngClear" style="border-color:#8a3a3a">全部消す</button></div></div>
+    <div class="panel" id="ngEdit"></div>
+    <div class="panel"><div class="h2">置く物<small>押すとボードに置く</small></div>
+      <div class="pt" role="tablist"><button class="btn" role="tab" data-pt="u">キャラ</button><button class="btn" role="tab" data-pt="i">アイテム</button><button class="btn" role="tab" data-pt="a">オーグメント</button><button class="btn" role="tab" data-pt="x">文字</button></div>
+      <input type="text" id="ngQ" placeholder="名前で探す" aria-label="名前で探す">
+      <div class="scroll pk" id="ngPk"></div></div>
   </div>
 </section>
 </main>
@@ -593,75 +624,145 @@ const h=location.hash.slice(1);if(tabs.some(b=>b.dataset.t===h))start=h;
 show(start);
 /* ---------- ⑥ ねぎお式: the owner's own sheet (this browser's localStorage + file export/import) ---------- */
 const NG=(()=>{
- const KEY='negio-v1', MAXC=40, MAXU=10;
+ // v2 = a free board per guide; v1 (units list + text fields) is read once and converted, and left in storage as a backup
+ const KEY='negio-v2', OLD='negio-v1', MAXC=40, MAXI=120, MAXT=2000;
  const all=[...C,...D.autoComps];
  const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';
+ const num=(v,lo,hi,d)=>typeof v==='number'&&isFinite(v)?Math.min(hi,Math.max(lo,Math.round(v*10)/10)):d;
  const rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+ const ID=/^[A-Za-z0-9_]{1,80}$/;
+ // palette: every item / augment the data names, sorted into groups (units and traits are not items)
+ const NAMES=new Map(), CAT={comp:[],full:[],emb:[],art:[],aug:[]}, recipeIds=new Set(Object.values(D.recipes).map(r=>r.id));
+ const walk=x=>{if(Array.isArray(x))x.forEach(walk);else if(x&&typeof x==='object'){const id=x.id;
+   if(typeof id==='string'&&typeof x.name==='string'&&ID.test(id)&&!D.units[id]&&!D.traits[id]&&!NAMES.has(id)){
+    const g=x.rarity?'aug':/^DA_Component_/.test(id)?'comp':/^DA_Artifact_/.test(id)?'art':/_Emblem$/.test(id)?'emb':recipeIds.has(id)||id==='DA_TacticiansCrown'?'full':null;
+    if(g){NAMES.set(id,x.name);CAT[g].push({id,name:x.name})}}
+   Object.values(x).forEach(walk)}};
+ walk(D);Object.values(CAT).forEach(a=>a.sort((p,q)=>p.name.localeCompare(q.name,'ja')));
+ const cleanItem=b=>{if(!b||typeof b!=='object'||!['u','i','x'].includes(b.t))return null;
+  const o={t:b.t,x:num(b.x,0,98,2),y:num(b.y,0,98,2),z:[1,2,3].includes(b.z)?b.z:2};
+  if(b.t==='x'){o.txt=str(b.txt,MAXT);o.c=[0,1,2,3].includes(b.c)?b.c:0;o.w=num(b.w,4,100,30);o.h=num(b.h,3,100,12)}
+  else{if(typeof b.id!=='string'||!ID.test(b.id))return null;o.id=b.id;if(b.t==='u')o.st=[0,1,2,3].includes(b.st)?b.st:0}
+  return o};
+ const row=(us,y)=>us.map((u,i)=>({t:'u',id:u.id||u,x:2+i*6,y,z:2,st:u.star3?3:0}));
+ const text=(txt,x,y,w,h,c=0,z=1)=>({t:'x',txt,x,y,w,h,c,z});
+ const fromV1=c=>{const us=(Array.isArray(c.units)?c.units:[]).slice(0,10),it=row(us,3);
+  if(typeof c.memo==='string'&&c.memo)it.push(text(c.memo,2,22,46,40));
+  if(typeof c.quit==='string'&&c.quit)it.push(text(c.quit,52,22,46,24,2));return it};
  // anything read from storage or a file is checked here before it is used
  const clean=o=>{if(!o||typeof o!=='object'||!Array.isArray(o.cards))throw new Error('ねぎお式のファイルではありません');
-  const seen=new Set(); // a card needs a title or units; ids must be unique or picking a card goes wrong
-  return {notes:str(o.notes,4000),cards:o.cards.filter(c=>c&&typeof c==='object'&&('title' in c||'units' in c)).slice(0,MAXC).map(c=>({
+  const seen=new Set(); // ids must be unique or picking a guide goes wrong
+  return {notes:str(o.notes,4000),cards:o.cards.filter(c=>c&&typeof c==='object'&&('title' in c||'items' in c||'units' in c)).slice(0,MAXC).map(c=>({
    id:/^[a-z0-9]{1,20}$/.test(c.id)&&!seen.has(c.id)&&seen.add(c.id)?c.id:rid(), base:/^\d{1,9}$/.test(c.base)?c.base:null, title:str(c.title,60)||'無題',
-   units:(Array.isArray(c.units)?c.units:[]).filter(u=>typeof u==='string'&&/^[A-Za-z0-9_]{1,60}$/.test(u)).slice(0,MAXU),
-   plan:str(c.plan,2000), quit:str(c.quit,1000), memo:str(c.memo,2000)}))}};
- let st={notes:'',cards:[]}, sel=null, demo=false;
- try{const v=localStorage.getItem(KEY);if(v)st=clean(JSON.parse(v))}catch(e){}
- const $=id=>document.getElementById(id), list=$('ngList'), edit=$('ngEdit');
+   items:(Array.isArray(c.items)?c.items:fromV1(c)).map(cleanItem).filter(Boolean).slice(0,MAXI),
+   plan:str(c.plan,MAXT)}))}};
+ let st={notes:'',cards:[]}, sel=null, si=-1, demo=false, drag=null, pt='u';
+ try{const v=localStorage.getItem(KEY)??localStorage.getItem(OLD);if(v)st=clean(JSON.parse(v))}catch(e){}
+ const $=id=>document.getElementById(id), list=$('ngList'), edit=$('ngEdit'), pk=$('ngPk');
  let tmr=0;
  const save=()=>{if(demo)return;clearTimeout(tmr);tmr=setTimeout(()=>{try{localStorage.setItem(KEY,JSON.stringify(st));$('ngSaved').textContent='保存しました '+new Date().toLocaleTimeString().slice(0,5)}
   catch(e){$('ngSaved').textContent='保存できませんでした(ブラウザの設定を確認)'}},300)};
- const cardOf=id=>st.cards.find(c=>c.id===id);
- const uOf=id=>{const d=D.units[id];return d?{id,name:d.name,cost:d.cost}:null};
+ const cur=()=>st.cards.find(c=>c.id===sel);
+ const nameOf=b=>b.t==='u'?D.units[b.id]?.name||b.id:NAMES.get(b.id)||b.id;
  $('ngBase').innerHTML='<option value="">シートの構成から選ぶ</option>'+all.map(c=>`<option value="${esc(c.id)}">${esc(c.title)}</option>`).join('');
  $('ngNotes').value=st.notes;
- const listHtml=()=>st.cards.length?st.cards.map(c=>{const b=byId[c.base],u=uOf(c.units[0]);
+ const listHtml=()=>st.cards.length?st.cards.map(c=>{const b=byId[c.base],f=c.items.find(x=>x.t==='u'&&D.units[x.id]),u=f&&{id:f.id,cost:D.units[f.id].cost,name:D.units[f.id].name};
   return `<button type="button" data-ng="${esc(c.id)}" aria-current="${c.id===sel}">${u?unit(u,false):'<span></span>'}<span><span class="nm">${esc(c.title)}</span><span class="sm">${b?`平均 ${b.stats.avg.toFixed(2)}・${esc(b.styleLabel)}`:c.base?'今のシートには無い構成':'自作'}</span></span></button>`}).join('')
   :'<div class="empty">まだ空です。上でシートの構成を選んで「追加」するか、「白紙から作る」を押します。</div>';
- const picker=c=>{const us=Object.keys(D.units).map(uOf).sort((a,b)=>a.cost-b.cost||a.name.localeCompare(b.name,'ja'));
-  return us.map(u=>`<button type="button" data-pick="${esc(u.id)}" aria-pressed="${c.units.includes(u.id)}" title="${esc(u.name+'(' + D.units[u.id].traits.map(t=>t.name).join('・')+')')}">${unit(u)}</button>`).join('')};
- const editHtml=c=>{if(!c)return '<div class="h2">編集</div><div class="empty">左で構成を選ぶと、ここで題名・駒・動き方・メモを書けます。</div>';
+ const biHtml=(b,k)=>{const pos=`left:${b.x}%;top:${b.y}%`,on=k===si?' on':'';
+  if(b.t==='x')return `<div class="bi bx z${b.z} c${b.c}${on}" data-k="${k}" tabindex="0" aria-label="文字の箱" style="${pos};width:${b.w}%;height:${b.h}%"><div class="hd" title="ここを持って動かす"></div><textarea data-k="${k}" maxlength="${MAXT}" aria-label="文字" placeholder="ここに書く">${esc(b.txt)}</textarea><div class="rz" title="引っぱって大きさを変える"></div></div>`;
+  const d=b.t==='u'?D.units[b.id]:null;
+  return `<div class="bi ${b.t} z${b.z}${d?' k'+d.cost:''}${on}" data-k="${k}" tabindex="0" role="button" aria-label="${esc(nameOf(b))}" style="${pos}"${d?` data-u="${esc(b.id)}"`:` title="${esc(nameOf(b))}"`}>${b.st?`<i class="st">${'★'.repeat(b.st)}</i>`:''}<img src="icons/${esc(b.id.toLowerCase())}.png" alt="" onerror="this.style.visibility='hidden'">${d?`<span class="nm2">${esc(d.name)}</span>`:''}</div>`};
+ const tbHtml=()=>{const b=cur()?.items[si];
+  if(!b)return '右の一覧から押すとボードに置けます。置いた物はドラッグで動かし、押して選ぶと大きさなどを変えられます(矢印キーでも動く)。';
+  const z=['小','中','大'].map((t,i)=>`<button class="btn" data-z="${i+1}" aria-pressed="${b.z===i+1}">${t}</button>`).join('');
+  return `<b>${b.t==='x'?'文字':esc(nameOf(b))}</b>${z}${b.t==='u'?`<button class="btn" data-st>★${b.st||'なし'}</button>`:''}${b.t==='x'?`<button class="btn" data-c>色を変える</button>`:''}<button class="btn" data-front>前へ出す</button><button class="btn" data-dup>複製</button><button class="btn" data-rm style="border-color:#8a3a3a">消す</button>`};
+ const editHtml=c=>{if(!c)return '<div class="h2">編集</div><div class="empty">左で指南を選ぶか、「白紙から作る」を押します。</div>';
   const b=byId[c.base];
-  return `<div class="h2">編集<small>書いたそばから保存</small><span style="margin-left:auto;display:flex;gap:6px"><button class="btn" data-mv="-1" title="一覧で上へ">↑</button><button class="btn" data-mv="1" title="一覧で下へ">↓</button>${b?`<button class="btn" data-goto="${esc(b.id)}">元の構成ページ</button>`:''}<button class="btn" data-del style="border-color:#8a3a3a">この構成を消す</button></span></div>
-  <div class="ne">
-   <label class="full">題名<input type="text" data-f="title" maxlength="60" value="${esc(c.title)}"></label>
-   <div class="full live">${b?`元: ${esc(b.title)}・平均 <b class="num">${b.stats.avg.toFixed(2)}</b>・1位 ${esc(b.stats.win)}%・${esc(b.styleLabel)}(数字は毎日更新)`:c.base?'元の構成は今のシートに無い(書いた内容はそのまま)':'自作の構成'}</div>
-   <div class="full"><div class="sub" style="margin:0 0 4px">駒<small> 下から押して出し入れ(最大${MAXU}体)</small></div><div class="nb" id="ngBoard">${c.units.map(uOf).filter(Boolean).map(u=>`<button type="button" data-pick="${esc(u.id)}" title="外す">${unit(u)}</button>`).join('')||'<span class="small">駒がまだ無い</span>'}</div>
-    <div class="pk" style="margin-top:6px">${picker(c)}</div></div>
-   <label>動き方<textarea data-f="plan" maxlength="2000" placeholder="例: 3-2でLv6、4-2でLv8にしてロール">${esc(c.plan)}</textarea></label>
-   <label>メモ<textarea data-f="memo" maxlength="2000" placeholder="例: この構成で勝った時のアイテム、苦手な相手">${esc(c.memo)}</textarea></label>
-   <label class="full">やめる合図<textarea data-f="quit" maxlength="1000" placeholder="例: 4-1で主力が★2にならなければ…">${esc(c.quit)}</textarea></label>
-  </div>`};
- const render=()=>{list.innerHTML=listHtml();edit.innerHTML=editHtml(cardOf(sel))};
- const add=c=>{if(st.cards.length>=MAXC){alert(`ねぎお式に入れられるのは${MAXC}構成までです`);return}st.cards.push(c);sel=c.id;save();render()};
+  return `<div class="nhd"><input type="text" data-f="title" maxlength="60" value="${esc(c.title)}" aria-label="題名"><button class="btn" data-mv="-1" title="一覧で上へ">↑</button><button class="btn" data-mv="1" title="一覧で下へ">↓</button>${b?`<button class="btn" data-goto="${esc(b.id)}">元の構成ページ</button>`:''}<button class="btn" data-del style="border-color:#8a3a3a">この指南を消す</button></div>
+  <div class="live">${b?`元: ${esc(b.title)}・平均 <b class="num">${b.stats.avg.toFixed(2)}</b>・1位 ${esc(b.stats.win)}%・${esc(b.styleLabel)}(数字は毎日更新)`:c.base?'元の構成は今のシートに無い(書いた内容はそのまま)':'自作の指南'}・書いたそばから保存</div>
+  <div class="ntb" id="ngTb">${tbHtml()}</div>
+  <div class="nbd" id="ngBd">${c.items.map(biHtml).join('')||'<div class="empty">ボードは空です。右の一覧から押して置きます。</div>'}</div>
+  <label class="npl">動き方<textarea data-f="plan" maxlength="${MAXT}" placeholder="例: 2-1でLv4、3-2でLv6。4-2でLv8にしてロールし、主力を★2にする。">${esc(c.plan)}</textarea></label>`};
+ const render=()=>{list.innerHTML=listHtml();edit.innerHTML=editHtml(cur())};
+ const board=()=>{const c=cur(),bd=$('ngBd');if(!c||!bd)return;bd.innerHTML=c.items.map(biHtml).join('')||'<div class="empty">ボードは空です。右の一覧から押して置きます。</div>';$('ngTb').innerHTML=tbHtml()};
+ const pick=k=>{si=k;edit.querySelectorAll('.bi').forEach(el=>el.classList.toggle('on',+el.dataset.k===k));const tb=$('ngTb');if(tb)tb.innerHTML=tbHtml()};
+ const add=c=>{if(st.cards.length>=MAXC){alert(`ねぎお式に入れられるのは${MAXC}個までです`);return null}st.cards.push(c);sel=c.id;si=-1;save();render();return c};
+ const blank=()=>add({id:rid(),base:null,title:'自作の指南',items:[],plan:''});
  $('ngAdd').addEventListener('click',()=>{const b=byId[$('ngBase').value];if(!b)return;
-  add({id:rid(),base:b.id,title:b.title,units:b.board.map(u=>u.id).slice(0,MAXU),plan:(b.plan||[]).map(([k,t])=>`${k}: ${t}`).join('\n'),quit:b.quit||'',memo:''})});
- $('ngNew').addEventListener('click',()=>add({id:rid(),base:null,title:'自作の構成',units:[],plan:'',quit:'',memo:''}));
- list.addEventListener('click',e=>{const b=e.target.closest('[data-ng]');if(b){sel=b.dataset.ng;render()}});
- edit.addEventListener('input',e=>{const f=e.target.dataset.f,c=cardOf(sel);if(!f||!c)return;c[f]=e.target.value;save();
+  const it=row(b.board.slice(0,10),3);
+  (b.builds||[]).slice(0,3).forEach((bd,j)=>{const y=22+j*15;it.push({t:'u',id:bd.unit.id,x:2,y,z:2,st:0});bd.items.slice(0,3).forEach((x,k)=>it.push({t:'i',id:x.id,x:8+k*4.5,y:y+1,z:1}))});
+  if(b.quit)it.push(text('やめる合図: '+b.quit,40,22,56,16,2));
+  add({id:rid(),base:b.id,title:b.title,items:it.map(cleanItem).filter(Boolean),plan:(b.plan||[]).map(([k,t])=>`${k}: ${t}`).join('\n')})});
+ $('ngNew').addEventListener('click',blank);
+ list.addEventListener('click',e=>{const b=e.target.closest('[data-ng]');if(b){sel=b.dataset.ng;si=-1;render()}});
+ // palette
+ const palHtml=()=>{const q=$('ngQ').value.trim().toLowerCase(),hit=n=>!q||n.toLowerCase().includes(q);
+  const ib=x=>`<button type="button" data-add="i:${esc(x.id)}" title="${esc(x.name)}"><span class="it">${ic(x.id)}<span>${esc(x.name)}</span></span></button>`;
+  const grp=(h,a)=>{const v=a.filter(x=>hit(x.name));return v.length?`<div class="gh">${h}</div>${v.map(ib).join('')}`:''};
+  if(pt==='u'){const us=Object.entries(D.units).map(([id,d])=>({id,name:d.name,cost:d.cost})).filter(u=>hit(u.name)).sort((a,b)=>a.cost-b.cost||a.name.localeCompare(b.name,'ja'));
+   return [...new Set(us.map(u=>u.cost))].map(k=>`<div class="gh">${k}コスト</div>`+us.filter(u=>u.cost===k).map(u=>`<button type="button" data-add="u:${esc(u.id)}" title="${esc(u.name+'('+D.units[u.id].traits.map(t=>t.name).join('・')+')')}">${unit(u)}</button>`).join('')).join('')||'<div class="empty">見つからない</div>'}
+  if(pt==='i')return grp('素材',CAT.comp)+grp('完成アイテム',CAT.full)+grp('紋章',CAT.emb)+grp('アーティファクト',CAT.art)||'<div class="empty">見つからない</div>';
+  if(pt==='a')return grp('オーグメント',CAT.aug)||'<div class="empty">見つからない</div>';
+  return TX.map((x,i)=>`<button type="button" class="tx bx c${x.c}" data-add="x:${i}" style="position:static;font-size:${[14,19,30][x.z-1]}px">${esc(x.label)}</button>`).join('')};
+ const TX=[{label:'文字',c:0,z:1,w:30,h:12,txt:''},{label:'見出し(金・大)',c:1,z:2,w:30,h:8,txt:''},{label:'注意(赤)',c:2,z:1,w:30,h:12,txt:''},{label:'補足(青)',c:3,z:1,w:30,h:12,txt:''},{label:'→ 矢印',c:1,z:3,w:7,h:9,txt:'→'}];
+ const pal=()=>{document.querySelectorAll('#negio [data-pt]').forEach(b=>b.setAttribute('aria-selected',b.dataset.pt===pt));pk.innerHTML=palHtml()};
+ document.querySelector('#negio .pt').addEventListener('click',e=>{const b=e.target.closest('[data-pt]');if(b){pt=b.dataset.pt;pal()}});
+ $('ngQ').addEventListener('input',pal);
+ pk.addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const c=cur()||blank();if(!c)return;
+  if(c.items.length>=MAXI){alert(`1つのボードに置けるのは${MAXI}個までです`);return}
+  const [t,v]=b.dataset.add.split(':'),n=c.items.length,x=2+(n%13)*7.5,y=3+Math.floor(n/13)%7*13;
+  const o=t==='x'?(({label,...p})=>({t:'x',...p,x:Math.min(x,70),y}))(TX[+v]):{t,id:v,x,y,z:t==='u'?2:1,st:0};
+  c.items.push(cleanItem(o));save();si=c.items.length-1;list.innerHTML=listHtml();board();
+  const el=edit.querySelector(`.bi[data-k="${si}"]`);if(t==='x')el?.querySelector('textarea').focus();else el?.focus()});
+ // board: drag to move, the corner of a text box to resize; arrow keys move the chosen piece
+ edit.addEventListener('pointerdown',e=>{const bd=$('ngBd');if(!bd||!bd.contains(e.target))return;const el=e.target.closest('.bi');
+  if(!el){pick(-1);return}const k=+el.dataset.k;if(k!==si)pick(k);if(e.target.tagName==='TEXTAREA'||e.button!==0)return;
+  e.preventDefault();el.focus({preventScroll:true});hideTip();const b=cur().items[k];
+  drag={el,b,r:bd.getBoundingClientRect(),rs:e.target.classList.contains('rz'),sx:e.clientX,sy:e.clientY,x0:b.x,y0:b.y,w0:b.w,h0:b.h,moved:false};el.setPointerCapture(e.pointerId)});
+ edit.addEventListener('pointermove',e=>{if(!drag)return;const {el,b,r}=drag,dx=(e.clientX-drag.sx)/r.width*100,dy=(e.clientY-drag.sy)/r.height*100;drag.moved=true;
+  if(drag.rs){b.w=num(drag.w0+dx,4,100-b.x,b.w);b.h=num(drag.h0+dy,3,100-b.y,b.h);el.style.width=b.w+'%';el.style.height=b.h+'%'}
+  else{b.x=num(drag.x0+dx,0,98,b.x);b.y=num(drag.y0+dy,0,98,b.y);el.style.left=b.x+'%';el.style.top=b.y+'%'}});
+ const drop=()=>{if(drag){if(drag.moved)save();drag=null}};
+ edit.addEventListener('pointerup',drop);edit.addEventListener('pointercancel',drop);
+ edit.addEventListener('keydown',e=>{const el=e.target.closest?.('.bi');if(!el||e.target!==el)return;const c=cur(),b=c?.items[+el.dataset.k];if(!b)return;
+  const s=e.shiftKey?5:1,mv={ArrowLeft:[-s,0],ArrowRight:[s,0],ArrowUp:[0,-s],ArrowDown:[0,s]}[e.key];
+  if(mv){e.preventDefault();b.x=num(b.x+mv[0],0,98,b.x);b.y=num(b.y+mv[1],0,98,b.y);el.style.left=b.x+'%';el.style.top=b.y+'%';save()}
+  else if(e.key==='Delete'||e.key==='Backspace'){e.preventDefault();c.items.splice(+el.dataset.k,1);si=-1;save();board()}});
+ edit.addEventListener('input',e=>{const c=cur();if(!c)return;const t=e.target;
+  if(t.matches('textarea[data-k]')){const b=c.items[+t.dataset.k];if(b){b.txt=t.value;save()}return}
+  const f=t.dataset.f;if(!f)return;c[f]=t.value;save();
   if(f==='title'){const nm=list.querySelector(`[data-ng="${CSS.escape(c.id)}"] .nm`);if(nm)nm.textContent=c.title||'無題'}});
- edit.addEventListener('click',e=>{const c=cardOf(sel);if(!c)return;const t=e.target.closest('button');if(!t)return;
-  if(t.dataset.pick){const i=c.units.indexOf(t.dataset.pick);if(i>=0)c.units.splice(i,1);else if(c.units.length<MAXU)c.units.push(t.dataset.pick);else return;save();render()}
+ edit.addEventListener('click',e=>{const c=cur();if(!c)return;const t=e.target.closest('button');if(!t)return;const b=c.items[si];
+  if(t.dataset.z&&b){b.z=+t.dataset.z;save();board()}
+  else if(t.dataset.st!==undefined&&b){b.st=(b.st+1)%4;save();board()}
+  else if(t.dataset.c!==undefined&&b){b.c=(b.c+1)%4;save();board()}
+  else if(t.dataset.front!==undefined&&b){c.items.splice(si,1);c.items.push(b);si=c.items.length-1;save();board()}
+  else if(t.dataset.dup!==undefined&&b){if(c.items.length>=MAXI)return;c.items.push({...b,x:num(b.x+3,0,98,b.x),y:num(b.y+3,0,98,b.y)});si=c.items.length-1;save();board()}
+  else if(t.dataset.rm!==undefined&&b){c.items.splice(si,1);si=-1;save();board()}
   else if(t.dataset.mv){const i=st.cards.indexOf(c),j=i+Number(t.dataset.mv);if(j<0||j>=st.cards.length)return;[st.cards[i],st.cards[j]]=[st.cards[j],st.cards[i]];save();render()}
   else if(t.dataset.goto!==undefined){openComp(t.dataset.goto);show('comps')}
-  else if(t.dataset.del!==undefined){if(!confirm(`「${c.title}」を消しますか?(元に戻せません)`))return;st.cards=st.cards.filter(x=>x!==c);sel=st.cards[0]?.id||null;save();render()}});
+  else if(t.dataset.del!==undefined){if(!confirm(`「${c.title}」を消しますか?(元に戻せません)`))return;st.cards=st.cards.filter(x=>x!==c);sel=st.cards[0]?.id||null;si=-1;save();render()}});
  $('ngNotes').addEventListener('input',e=>{st.notes=e.target.value;save()});
  // inside a claude.ai artifact a plain download link does nothing; its downloads capability saves instead
  const dl=window.claude&&typeof claude.use==='function'?claude.use('downloads').catch(()=>null):Promise.resolve(null);
- $('ngExport').addEventListener('click',async()=>{const txt=JSON.stringify({app:'negio',...st},null,1),name=`negio-${new Date().toISOString().slice(0,10)}.json`;
+ $('ngExport').addEventListener('click',async()=>{const txt=JSON.stringify({app:'negio',v:2,...st},null,1),name=`negio-${new Date().toISOString().slice(0,10)}.json`;
   const d=await dl;if(d){try{await d.save({filename:name,data:txt})}catch(e){if(e&&e.code!=='declined')alert('書き出せませんでした: '+(e.message||e.code))}return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
  $('ngImportBtn').addEventListener('click',()=>$('ngImport').click());
  $('ngImport').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
-  try{if(f.size>1e6)throw new Error('ファイルが大きすぎます');const v=clean(JSON.parse(await f.text()));
-   if(st.cards.length&&!confirm(`今のねぎお式(${st.cards.length}構成)を、読み込んだ物(${v.cards.length}構成)で置き換えますか?`))return;
-   st=v;sel=st.cards[0]?.id||null;$('ngNotes').value=st.notes;save();render()}
+  try{if(f.size>2e6)throw new Error('ファイルが大きすぎます');const v=clean(JSON.parse(await f.text()));
+   if(st.cards.length&&!confirm(`今のねぎお式(${st.cards.length}個)を、読み込んだ物(${v.cards.length}個)で置き換えますか?`))return;
+   st=v;sel=st.cards[0]?.id||null;si=-1;$('ngNotes').value=st.notes;save();render()}
   catch(err){alert('読み込めませんでした: '+err.message)}});
  $('ngClear').addEventListener('click',()=>{if(!st.cards.length&&!st.notes)return;if(!confirm('ねぎお式を全部消しますか?(元に戻せません。先に書き出しておくと安全)'))return;
-  st={notes:'',cards:[]};sel=null;$('ngNotes').value='';save();render()});
- sel=st.cards[0]?.id||null;render();
- // ?measure: a full sheet with long text, shown but never saved
- return {demo(){demo=true;const L='あ'.repeat(1900);st=clean({notes:L,cards:all.slice(0,MAXC).map(b=>({id:'d'+b.id,base:b.id,title:b.title+'(長い題名の確認用)'.repeat(3),units:b.board.map(u=>u.id),plan:L,quit:L.slice(0,990),memo:L}))});
-  sel=st.cards[0].id;$('ngNotes').value=st.notes;render()}};
+  st={notes:'',cards:[]};sel=null;si=-1;$('ngNotes').value='';save();render()});
+ sel=st.cards[0]?.id||null;render();pal();
+ // ?measure: a full guide with long text, shown but never saved
+ return {demo(){demo=true;const L='あ'.repeat(1900);
+  st=clean({notes:L,cards:all.slice(0,MAXC).map(b=>({id:'d'+b.id,base:b.id,title:b.title+'(長い題名の確認用)'.repeat(3),
+   items:[...row(b.board,3),...Array.from({length:MAXI-b.board.length},(_,i)=>i%3?{t:'i',id:'DA_InfinityEdge',x:i%98,y:i%90,z:3}:text(L,i%70,i%80,30,20,i%4,3))],plan:L}))});
+  sel=st.cards[0].id;si=0;$('ngNotes').value=st.notes;render()}};
 })();
 /* ---------- hover card: units ([data-u]) and the flow tab's progress chips ([data-p]); also on keyboard focus ---------- */
 {const tip=document.getElementById('tip');let on=null;
