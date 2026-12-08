@@ -4,5 +4,5 @@
   "_patch_note": "MetaTFT resolved_patch (patch + b_patch_version). On a new patch the daily job stops (exit 2) until the comps and the patch notes on the page are checked by hand.",
   "cluster": "430",
   "ids": ["430008", "430015", "430027", "430044", "430002", "430000", "430037", "430012",
-          "430053", "430039", "430024", "430022", "430026"]
+          "430053", "430039", "430024", "430010", "430026"]
 }

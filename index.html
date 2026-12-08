@@ -391,7 +391,7 @@ const compsUsing=cid=>C.filter(c=>c.components.slice(0,3).some(x=>x.id===cid)).m
 const CP=Object.fromEntries(D.components.map(x=>[x.id,x]));
 const g1=[
   ['弓が多い(攻撃速度)',['DA_Component_RecurveBow'],'攻撃速度の連射役。ヴェイン、ケイル、カイ＝サ、ジグス'],
-  ['剣・手袋が多い',['DA_Component_BFSword','DA_Component_SparringGloves'],'物理のクリティカル(ジン、ゼリ、ザヤ、アッシュ、キヤナ、ドレイヴン)。手袋はジュエルにもなる(ニーコ、アーリ、ケイル)'],
+  ['剣・手袋が多い',['DA_Component_BFSword','DA_Component_SparringGloves'],'物理のクリティカル(ジン、ゼリ、アッシュ、キヤナ、ドレイヴン)。手袋はジュエルにもなる(ニーコ、アーリ、ケイル)'],
   ['ロッド・涙が多い',['DA_Component_NeedlesslyLargeRod','DA_Component_TearOfTheGoddess'],'魔法。アーリ、ニーコ、ジグス、オーロラ、メル'],
   ['ベルト・ベスト・マント',['DA_Component_GiantsBelt','DA_Component_ChainVest','DA_Component_NegatronCloak'],'前衛用。どの構成でも使う。①は他の素材で決める'],
 ];
@@ -431,7 +431,7 @@ const augChips=(arr,comps)=>arr.map(a=>augChip(a,comps)).join('');
 const heroChip=h=>`<button class="chip ra-${esc(h.rarity)}" data-k="a:${esc(h.id)}" data-c="${h.near.join(',')}" aria-pressed="false" title="${esc(h.name)}・${RA[h.rarity]||''}・評価 ${esc(h.tier)}・Lv${h.lv}でリロールして★3: ${esc(h.units.map(u=>u.name).join('、'))}・ゴールド以上 平均${h.gold.avg.toFixed(2)}(${h.gold.n.toLocaleString()}試合)${h.near.length?'・押すと近い構成が光る':''}">${augIc(h)}${esc(h.units[0]?.name||h.name)}<i class="gr g-${esc(h.tier)}">${esc(h.tier)}</i></button>`;
 document.getElementById('lg2').innerHTML=legend;
 // item augments sit under ① materials: they decide the same thing (physical or magic)
-document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab">②で物理 / 魔法のアイテムが来る</div><div class="chips">${augChips(fa.ad,['430000','430002','430015','430053','430022','430039','430026','430037'])}${augChips(fa.ap,['430024','430027','430012','430044','430008'])}</div><div class="to">→ 剣系は物理の構成、杖・涙系は魔法の構成へ</div></div>`);
+document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab">②で物理 / 魔法のアイテムが来る</div><div class="chips">${augChips(fa.ad,['430000','430002','430015','430053','430010','430039','430026','430037'])}${augChips(fa.ap,['430024','430027','430012','430044','430008'])}</div><div class="to">→ 剣系は物理の構成、杖・涙系は魔法の構成へ</div></div>`);
 // artifacts drawn early: the comps that use each one (each comp page's "アーティファクトの使用例"), best average with it first
 {const art={};C.forEach(c=>c.artifactUse.forEach(x=>(art[x.id]??={x,us:[]}).us.push({c,x})));
  const arts=Object.values(art).map(o=>({...o,us:o.us.sort((a,b)=>a.x.avg-b.x.avg)})).sort((a,b)=>a.us[0].x.avg-b.us[0].x.avg);
@@ -439,8 +439,8 @@ document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp">
   +`<div class="tx">各構成の最終盤面での使用例(全ランク)。最後まで残った盤面ほど良く見える${us.length>4?`。ほかに ${esc(us.slice(4).map(u=>u.c.title).join('、'))}`:''}</div>`});
  document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab" title="押すと、そのアーティファクトを使う構成が光る。カーソルを合わせると、構成と持たせる駒が出る">アーティファクトを早めに引いたら<small> カーソルで構成</small></div><div class="chips arts">${arts.map(({x,us})=>`<button class="chip" data-k="art:${esc(x.id)}" data-c="${us.map(u=>u.c.id).join(',')}" data-p="a:${esc(x.id)}" aria-pressed="false" aria-label="${esc(x.name)}" style="padding:1px">${ic(x.id,'ic sm')}</button>`).join('')}</div></div>`);}
 document.getElementById('fl2').innerHTML=`
- <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ニーコ / ジグス(Lv5)、キヤナ / アッシュ(Lv6)、ドレイヴン(Lv7)</div></div>
- <div class="grp"><div class="lab">レベル系(経験値・後半のロール)</div><div class="chips">${augChips(fa.fast,styleOf(['fast8','fast9']))}</div><div class="to">→ <b>Lv8・9を急ぐ</b>: ジン、オーロラ、ヴェイン、ケイル、アーリ(Lv8)、ゼリ、ザヤ、ヴェイン(レル)(Lv9)</div></div>
+ <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ニーコ / ジグス(Lv5)、キヤナ / アッシュ / ジャックス(Lv6)、ドレイヴン(Lv7)</div></div>
+ <div class="grp"><div class="lab">レベル系(経験値・後半のロール)</div><div class="chips">${augChips(fa.fast,styleOf(['fast8','fast9']))}</div><div class="to">→ <b>Lv8・9を急ぐ</b>: ジン、オーロラ、ヴェイン、ケイル、アーリ(Lv8)、ゼリ、ヴェイン(レル)(Lv9)</div></div>
  <div class="grp"><div class="lab">これが出たら行き先がほぼ決まる</div><div class="chips">${Object.values(C.reduce((o,c)=>{c.augs.forEach(a=>{(o[a.id]??={a,cs:[]}).cs.push(c.id)});return o},{})).map(({a,cs})=>augChip(a,cs)).join('')}</div></div>
  <div class="grp"><div class="lab" title="ヒーローオーグメント: 取るとその駒が1体もらえて主力になる。そのLvでリロールし、駒を★3にする。平均順位はMetaTFTのその専用構成(ゴールド以上)">ヒーロー(その駒が主力)<small class="small"> Lv・平均(ゴールド以上)・★3にする駒</small></div><div class="hero">${D.heroes.map(h=>`<div>${heroChip(h)}<span class="small">Lv${h.lv} <b class="num">${h.gold.avg.toFixed(2)}</b></span>${h.units.slice(1).map(u=>`<span data-u="${esc(u.id)}" class="k${u.cost}" aria-label="${esc(u.name)}">${ic(u.id,'ic xs')}</span>`).join('')}</div>`).join('')}</div></div>
 `;
@@ -453,7 +453,7 @@ document.getElementById('fl3').innerHTML=`
  <div class="grp"><div class="lab">紋章が出るオーグメント</div><div class="chips">${augChips(fa.emblem,[])}</div><div class="to">→ 出た紋章を下の「持っている紋章」で押す</div></div>
  <div class="grp"><div class="lab">持っている紋章<small class="small">(その構成の特性で、よく使われる物)</small></div><div class="chips">${Object.entries(emb).map(([id,cs])=>chip('e:'+id,id,embName[id],cs,'ic',true)).join('')}</div></div>
  <div class="grp"><div class="lab">HPと連勝・連敗</div><div class="chips">${chip('h:win','','連勝・HP70以上',styleOf(['fast9']))}${chip('h:mid','','HP40〜70',styleOf(['fast8']))}${chip('h:low','','連敗・HP40以下',styleOf(['fast8']))}</div>
- <div class="to">連勝中はLv9のゼリ・ザヤ・ヴェイン(レル)も狙える。HPが少なければ、4-1(Lv7)か4-2(Lv8)でロールして盤面を作る。リロールに行くかは3-2までに「同じ駒のペア+リロール系オーグメント」で決め、HPが減ってからは移らない。</div></div>
+ <div class="to">連勝中はLv9のゼリ・ヴェイン(レル)も狙える。HPが少なければ、4-1(Lv7)か4-2(Lv8)でロールして盤面を作る。リロールに行くかは3-2までに「同じ駒のペア+リロール系オーグメント」で決め、HPが減ってからは移らない。</div></div>
  <div class="grp"><div class="lab">解放(解)が必要な主力</div><div class="to">駒にカーソルを合わせると解放の条件が出る</div><div class="ulist">${C.flatMap(c=>c.board.filter(u=>u.unlock&&(u.id===carry(c)?.id||u.cost>=4))).filter((u,i,a)=>a.findIndex(v=>v.id===u.id)===i).map(u=>unit(u)).join('')}</div></div>`;
 // conditional comps: high 1st-place rate when their condition lines up (cond is hand-written in make_data.py)
 document.getElementById('rank').insertAdjacentHTML('beforebegin',`<div class="grp cgrp"><div class="lab" title="1位率は高いが試合数が少ない構成。条件に当てはまったら押す">条件がそろえば1位を狙える<small> 当てはまったら押す</small></div>${C.filter(c=>c.cond).sort((a,b)=>b.stats.win-a.stats.win).map(c=>`<button class="chip cond" data-k="cd:${c.id}" data-c="${c.id}" aria-pressed="false">${ic(carry(c).id,'ic sm')}<span><b>${esc(c.title)}</b> <em>1位${c.stats.win}%</em><br><small>${esc(c.cond)}</small></span></button>`).join('')}</div>`);
@@ -600,7 +600,7 @@ document.getElementById('econ').innerHTML=`
  <li>ステージ2・3の2コスト・3コストだけのドラフトを削除</li>
  <li>ステージ4以降の5コストが多いドラフトを減らした</li></ul></div>
  <div class="panel"><div class="h2">HP別の判断</div><ul class="tight small">
- <li><b>HP70以上・連勝</b>: 利子を守ってLv8→9。ゼリ・ザヤ・ヴェイン(レル)を狙う</li>
+ <li><b>HP70以上・連勝</b>: 利子を守ってLv8→9。ゼリ・ヴェイン(レル)を狙う</li>
  <li><b>HP40〜70</b>: 4-2でLv8にしてロール。主力の★2を2体そろえる</li>
  <li><b>HP40以下</b>: 4-1か4-2で全部使って、今ある駒で一番強い盤面を作る。この時期からLv5リロールには移らない</li></ul>
  <div class="hint">HPの線は一般的な目安で、統計ではありません。</div></div>`;

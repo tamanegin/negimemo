@@ -2,6 +2,1468 @@
  "_note": "Hand-written comps taken off the sheet, kept as they were on their last day (make_data.py adds one automatically when its id leaves comps.json). Newest first.",
  "comps": [
   {
+   "retired": "2026-12-08",
+   "asOf": "12/5〜12/8(約3日)",
+   "comp": {
+    "id": "430022",
+    "auto": false,
+    "title": "グォ・フォン ザヤ",
+    "carry": {
+     "id": "DA_Xayah19",
+     "name": "ザヤ",
+     "cost": 4,
+     "unlock": "",
+     "unlockLv": null
+    },
+    "style": "fast9",
+    "styleLabel": "Lv9を急ぐ",
+    "stats": {
+     "n": 7138,
+     "avg": 4.66,
+     "win": 13.6,
+     "top4": 45.4
+    },
+    "pick": 1.5,
+    "statsGold": {
+     "n": 228705,
+     "avg": 4.71,
+     "win": 14.2,
+     "top4": 44.2
+    },
+    "board": [
+     {
+      "id": "DA_Alune19",
+      "name": "アルーン",
+      "cost": 4,
+      "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+      "unlockLv": 7,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_DrMundo19",
+      "name": "ドクター・ムンド",
+      "cost": 5,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ]
+     },
+     {
+      "id": "DA_Janna19",
+      "name": "ジャンナ",
+      "cost": 5,
+      "unlock": "ザヤがフィールドにいる状態で利子を25獲得する。",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ]
+     },
+     {
+      "id": "DA_KSante19",
+      "name": "カ・サンテ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_LeeSin19",
+      "name": "リー・シン",
+      "cost": 5,
+      "unlock": "ザヤがフィールドにいる状態で40のプレイヤーダメージを与える。",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_Heavenscale19_DangerousItem",
+        "name": "野獣の書"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       }
+      ]
+     },
+     {
+      "id": "DA_Leona19",
+      "name": "レオナ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_MissFortune19",
+      "name": "ミス・フォーチュン",
+      "cost": 5,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     },
+     {
+      "id": "DA_Wukong19",
+      "name": "ウーコン",
+      "cost": 4,
+      "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ]
+     },
+     {
+      "id": "DA_Xayah19",
+      "name": "ザヤ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_Heavenscale19",
+      "name": "グォ・フォン",
+      "n": 4,
+      "bp": 4
+     },
+     {
+      "id": "DA_Manager19",
+      "name": "マネージャー",
+      "n": 3,
+      "bp": 3
+     },
+     {
+      "id": "DA_Prodigy19",
+      "name": "プロディジー",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Bodyguard19",
+      "name": "ボディーガード",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Hitmaker19",
+      "name": "ヒットメーカー",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_Wukong19",
+       "name": "ウーコン",
+       "cost": 4,
+       "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ],
+      "avg": 4.44,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 35044,
+        "avg": 4.77,
+        "delta": -0.01,
+        "pick": 70
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 16820,
+        "avg": 4.58,
+        "delta": -0.2,
+        "pick": 67
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 16508,
+        "avg": 4.61,
+        "delta": -0.17,
+        "pick": 64
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 11353,
+        "avg": 4.59,
+        "delta": -0.19,
+        "pick": 62
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 5286,
+        "avg": 4.38,
+        "delta": -0.4,
+        "pick": 55
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド",
+        "n": 5173,
+        "avg": 4.6,
+        "delta": -0.18,
+        "pick": 48
+       },
+       {
+        "id": "DA_DragonsClaw",
+        "name": "ドラゴン クロウ",
+        "n": 4850,
+        "avg": 4.83,
+        "delta": 0.05,
+        "pick": 59
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 4824,
+        "avg": 4.77,
+        "delta": -0.01,
+        "pick": 47
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Xayah19",
+       "name": "ザヤ",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ],
+      "avg": 4.8,
+      "rec": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 36789,
+        "avg": 4.78,
+        "delta": -0.03,
+        "pick": 83
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 33834,
+        "avg": 4.86,
+        "delta": 0.05,
+        "pick": 66
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー",
+        "n": 22867,
+        "avg": 4.86,
+        "delta": 0.05,
+        "pick": 74
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 8152,
+        "avg": 4.78,
+        "delta": -0.03,
+        "pick": 67
+       },
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード",
+        "n": 8049,
+        "avg": 5.02,
+        "delta": 0.21,
+        "pick": 45
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 5486,
+        "avg": 4.65,
+        "delta": -0.16,
+        "pick": 48
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 5453,
+        "avg": 4.52,
+        "delta": -0.29,
+        "pick": 62
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 3827,
+        "avg": 4.65,
+        "delta": -0.15,
+        "pick": 28
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_LeeSin19",
+       "name": "リー・シン",
+       "cost": 5,
+       "unlock": "ザヤがフィールドにいる状態で40のプレイヤーダメージを与える。",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_Heavenscale19_DangerousItem",
+        "name": "野獣の書"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       }
+      ],
+      "avg": 3.42,
+      "rec": [
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 9351,
+        "avg": 3.56,
+        "delta": -0.5,
+        "pick": 68
+       },
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター",
+        "n": 9162,
+        "avg": 3.61,
+        "delta": -0.45,
+        "pick": 76
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ",
+        "n": 7178,
+        "avg": 3.54,
+        "delta": -0.52,
+        "pick": 79
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い",
+        "n": 6203,
+        "avg": 3.71,
+        "delta": -0.35,
+        "pick": 68
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 5563,
+        "avg": 3.75,
+        "delta": -0.31,
+        "pick": 69
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 3159,
+        "avg": 3.46,
+        "delta": -0.61,
+        "pick": 13
+       },
+       {
+        "id": "DA_Quicksilver",
+        "name": "クイックシルバー",
+        "n": 2312,
+        "avg": 3.7,
+        "delta": -0.36,
+        "pick": 65
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 1467,
+        "avg": 3.62,
+        "delta": -0.44,
+        "pick": 13
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_MissFortune19",
+       "name": "ミス・フォーチュン",
+       "cost": 5,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ],
+      "avg": 3.69,
+      "rec": [
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー",
+        "n": 4412,
+        "avg": 3.76,
+        "delta": -0.54,
+        "pick": 14
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 4100,
+        "avg": 3.86,
+        "delta": -0.43,
+        "pick": 9
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 3917,
+        "avg": 3.93,
+        "delta": -0.37,
+        "pick": 8
+       },
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード",
+        "n": 2683,
+        "avg": 4.13,
+        "delta": -0.17,
+        "pick": 15
+       },
+       {
+        "id": "DA_RedBuff",
+        "name": "レッドバフ",
+        "n": 2466,
+        "avg": 3.83,
+        "delta": -0.47,
+        "pick": 18
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 2043,
+        "avg": 2.95,
+        "delta": -1.35,
+        "pick": 8
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 2014,
+        "avg": 3.66,
+        "delta": -0.64,
+        "pick": 17
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 1652,
+        "avg": 3.61,
+        "delta": -0.69,
+        "pick": 14
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "女神の涙",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_SparringGloves",
+      "name": "スパーリング グローブ",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_ChainVest",
+      "name": "チェイン ベスト",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_NegatronCloak",
+      "name": "ネガトロン クローク",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_RecurveBow",
+      "name": "リカーブ ボウ",
+      "n": 1
+     }
+    ],
+    "placement": {
+     "DA_Xayah19": 7,
+     "DA_Wukong19": 25,
+     "DA_Janna19": 6,
+     "DA_Alune19": 5,
+     "DA_MissFortune19": 1,
+     "DA_KSante19": 24,
+     "DA_LeeSin19": 14,
+     "DA_Leona19": 23,
+     "DA_DrMundo19": 26
+    },
+    "plannerCode": "023ee3fb40641144f41241a43b43c000TFTSet19",
+    "progressItems": [],
+    "variants": [
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Janna19",
+        "name": "ジャンナ",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で利子を25獲得する。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_LeeSin19",
+        "name": "リー・シン",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で40のプレイヤーダメージを与える。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_MissFortune19",
+        "name": "ミス・フォーチュン",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Rell19",
+        "name": "レル",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Xayah19",
+        "name": "ザヤ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Rell19"
+      ],
+      "drop": [
+       "DA_Alune19"
+      ],
+      "avg": 4.01,
+      "n": 420
+     },
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Janna19",
+        "name": "ジャンナ",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で利子を25獲得する。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Jinx19",
+        "name": "ジンクス",
+        "cost": 4,
+        "unlock": "「Ionic Spark」または「ヒットメーカー」チャンピオンにアイテムを3個装備する。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_LeeSin19",
+        "name": "リー・シン",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で40のプレイヤーダメージを与える。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Xayah19",
+        "name": "ザヤ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Jinx19"
+      ],
+      "drop": [
+       "DA_MissFortune19"
+      ],
+      "avg": 4.68,
+      "n": 420
+     },
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Janna19",
+        "name": "ジャンナ",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で利子を25獲得する。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_LeeSin19",
+        "name": "リー・シン",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で40のプレイヤーダメージを与える。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lucian19",
+        "name": "ルシアン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Xayah19",
+        "name": "ザヤ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Lucian19"
+      ],
+      "drop": [
+       "DA_MissFortune19"
+      ],
+      "avg": 4.97,
+      "n": 286
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Ezreal19",
+      "name": "エズリアル",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Galio19",
+      "name": "ガリオ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Kayn19",
+      "name": "ケイン",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Lucian19",
+      "name": "ルシアン",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Sett19",
+      "name": "セト",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Xayah19",
+      "name": "ザヤ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "序盤は決まった形が無い。ナー・カーサス・オラフ・タリックや、エズリアル・ガリオ・カ・サンテ・ルシアン・セトでHPを残し、ザヤを早めに置く。",
+    "levels": [
+     [
+      5,
+      "2-5"
+     ],
+     [
+      6,
+      "3-2"
+     ],
+     [
+      7,
+      "3-5"
+     ],
+     [
+      8,
+      "4-2"
+     ],
+     [
+      9,
+      "5-2"
+     ],
+     [
+      10,
+      "6-5"
+     ]
+    ],
+    "rollLevel": "9",
+    "emblems": [
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "avg": 4.6,
+      "n": 3480
+     },
+     {
+      "id": "DA_Hitmaker19_Emblem",
+      "name": "ヒットメーカーの紋章",
+      "avg": 4.91,
+      "n": 2702
+     },
+     {
+      "id": "DA_Bodyguard19_Emblem",
+      "name": "ボディーガードの紋章",
+      "avg": 4.31,
+      "n": 1594
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 17,
+      "avg": 5.06,
+      "win": 70,
+      "n": 158,
+      "units": [
+       {
+        "id": "DA_Annie19",
+        "name": "アニー",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Karthus19",
+        "name": "カーサス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "5",
+      "share": 15,
+      "avg": 5.46,
+      "win": 71,
+      "n": 59,
+      "units": [
+       {
+        "id": "DA_Ezreal19",
+        "name": "エズリアル",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayn19",
+        "name": "ケイン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lucian19",
+        "name": "ルシアン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Sett19",
+        "name": "セト",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "6",
+      "share": 19,
+      "avg": 4.81,
+      "win": 84,
+      "n": 37,
+      "units": [
+       {
+        "id": "DA_Ezreal19",
+        "name": "エズリアル",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayn19",
+        "name": "ケイン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lucian19",
+        "name": "ルシアン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Sett19",
+        "name": "セト",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Xayah19",
+        "name": "ザヤ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "7",
+      "share": 16,
+      "avg": 3.57,
+      "win": 83,
+      "n": 47,
+      "units": [
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Janna19",
+        "name": "ジャンナ",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で利子を25獲得する。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_LeeSin19",
+        "name": "リー・シン",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で40のプレイヤーダメージを与える。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Xayah19",
+        "name": "ザヤ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     }
+    ],
+    "finalLv": 9,
+    "finalAvgBoard": 3.71,
+    "overallAvg": 4.81,
+    "emblemUse": [
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "n": 3480,
+      "avg": 4.6,
+      "holders": [
+       {
+        "id": "DA_Janna19",
+        "name": "ジャンナ",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で利子を25獲得する。",
+        "unlockLv": null,
+        "n": 991,
+        "avg": 4.24
+       },
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null,
+        "n": 591,
+        "avg": 4.88
+       }
+      ]
+     },
+     {
+      "id": "DA_Hitmaker19_Emblem",
+      "name": "ヒットメーカーの紋章",
+      "n": 2702,
+      "avg": 4.91,
+      "holders": [
+       {
+        "id": "DA_LeeSin19",
+        "name": "リー・シン",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で40のプレイヤーダメージを与える。",
+        "unlockLv": null,
+        "n": 1149,
+        "avg": 4.03
+       },
+       {
+        "id": "DA_Janna19",
+        "name": "ジャンナ",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で利子を25獲得する。",
+        "unlockLv": null,
+        "n": 253,
+        "avg": 5.79
+       }
+      ]
+     },
+     {
+      "id": "TFT_Emblem_CHANGEME",
+      "name": "プロディジーの紋章",
+      "n": 2317,
+      "avg": 4.26,
+      "holders": [
+       {
+        "id": "DA_Xayah19",
+        "name": "ザヤ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 498,
+        "avg": 4.86
+       },
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null,
+        "n": 426,
+        "avg": 4.09
+       }
+      ]
+     },
+     {
+      "id": "DA_Bodyguard19_Emblem",
+      "name": "ボディーガードの紋章",
+      "n": 1594,
+      "avg": 4.31,
+      "holders": [
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null,
+        "n": 786,
+        "avg": 4.54
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 244,
+        "avg": 4.14
+       }
+      ]
+     },
+     {
+      "id": "DA_Heartsteel19_Emblem",
+      "name": "Heartsteelの紋章",
+      "n": 1569,
+      "avg": 4.35,
+      "holders": [
+       {
+        "id": "DA_LeeSin19",
+        "name": "リー・シン",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で40のプレイヤーダメージを与える。",
+        "unlockLv": null,
+        "n": 332,
+        "avg": 3.65
+       },
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null,
+        "n": 279,
+        "avg": 4.81
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_GoldCollector",
+      "name": "ゴールド コレクター",
+      "n": 2599,
+      "avg": 4.26,
+      "holders": [
+       {
+        "id": "DA_Xayah19",
+        "name": "ザヤ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2265,
+        "avg": 4.31
+       },
+       {
+        "id": "DA_MissFortune19",
+        "name": "ミス・フォーチュン",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 188,
+        "avg": 3.74
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "モーグル メイル",
+      "n": 1260,
+      "avg": 4.64,
+      "holders": [
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null,
+        "n": 889,
+        "avg": 4.63
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 143,
+        "avg": 3.31
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_GamblersBlade",
+      "name": "ギャンブラーの剣",
+      "n": 590,
+      "avg": 5.02,
+      "holders": [
+       {
+        "id": "DA_Xayah19",
+        "name": "ザヤ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 240,
+        "avg": 5.38
+       },
+       {
+        "id": "DA_MissFortune19",
+        "name": "ミス・フォーチュン",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 111,
+        "avg": 4.47
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_Manazane",
+      "name": "マナザネ",
+      "n": 479,
+      "avg": 4.52,
+      "holders": [
+       {
+        "id": "DA_Xayah19",
+        "name": "ザヤ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 220,
+        "avg": 4.89
+       },
+       {
+        "id": "DA_Janna19",
+        "name": "ジャンナ",
+        "cost": 5,
+        "unlock": "ザヤがフィールドにいる状態で利子を25獲得する。",
+        "unlockLv": null,
+        "n": 183,
+        "avg": 4.15
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_TheIndomitable",
+      "name": "不屈",
+      "n": 473,
+      "avg": 4.65,
+      "holders": [
+       {
+        "id": "DA_Wukong19",
+        "name": "ウーコン",
+        "cost": 4,
+        "unlock": "ザヤがフィールドにいる状態で味方が25000のダメージを与える。",
+        "unlockLv": null,
+        "n": 313,
+        "avg": 4.55
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 82,
+        "avg": 3.91
+       }
+      ]
+     }
+    ],
+    "augs": [
+     {
+      "id": "DA_Augment19_Manager_StakeholderMeeting",
+      "name": "ステークホルダー管理",
+      "rarity": "Gold",
+      "tier": "A",
+      "desc": "「マネージャー」のマスが2つ増える。「マネージャー」のマスに配置された「マネージャー」は、最大体力が増加し、さらにマスのボーナスが増加する。ラウンドでレオナ1体と「プロディジー」チ"
+     }
+    ],
+    "mtAugs": [],
+    "plan": [
+     [
+      "ステージ3",
+      "ザヤ以外のグォ・フォンは解放で手に入る。3-5ごろまでにザヤを1体引けて状況が良ければ向かう。3-2でLv6、3-5でLv7。ザヤを置いたら物理アイテム(インフィニティ エッジ・ラスト ウィスパー・ショウジン)を持たせる。"
+     ],
+     [
+      "4-2",
+      "Lv8。3-5のLv7からザヤを置いたまま条件を満たし、4-2までにウーコン・リー・シン・ジャンナを解放(上の赤い帯)。ロールは少なくし、ゴールドを貯める。"
+     ],
+     [
+      "5-2",
+      "Lv9にしてロールし、ミス・フォーチュン・アルーン(「Heartsteel」か「プロディジー」4種類で解放)・ムンド・レオナを足す。ムンド・ウーコン・レオナにタンク用、ジャンナに魔法アイテム。"
+     ],
+     [
+      "終盤",
+      "6-5でLv10にしてアフェリオスを足す。マネージャーの紋章があると強い。"
+     ]
+    ],
+    "quit": "ザヤが4-2までに置けない時は、前衛はそのままでアーリ・メルに魔法アイテムを持たせる。",
+    "cond": "ザヤを早く置けて、Lv9に届く",
+    "forms": [],
+    "fork": null
+   }
+  },
+  {
    "retired": "2026-12-06",
    "asOf": "12/3〜12/6(約3日)",
    "comp": {
