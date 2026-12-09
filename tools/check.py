@@ -61,6 +61,16 @@ def main():
     known = {c['id'] for c in d['comps']}
     for i in sorted(set(re.findall(r"'(4\d{5})'", html)) - known):
         bad.append(f'index.html names comp {i}, which is not on the sheet')
+    # ...and the other way: a comp added in a re-pick must be put in the AD or AP list of the item augments (flow tab)
+    lists = dict(re.findall(r"augChips\(fa\.(ad|ap),\[([^\]]*)\]\)", html))
+    if set(lists) != {'ad', 'ap'}:
+        bad.append('index.html: the AD / AP comp lists of the item augments were not found')
+    else:
+        listed = re.findall(r"'(4\d{5})'", lists['ad'] + lists['ap'])
+        for i in sorted(known - set(listed)):
+            bad.append(f'index.html: comp {i} is in neither the AD nor the AP list of the item augments')
+        for i in sorted({x for x in listed if listed.count(x) > 1}):
+            bad.append(f'index.html: comp {i} is in the AD / AP lists twice')
 
     for b in bad:
         print('CHECK', b)
