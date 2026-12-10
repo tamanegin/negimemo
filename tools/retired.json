@@ -2,6 +2,1610 @@
  "_note": "Hand-written comps taken off the sheet, kept as they were on their last day (make_data.py adds one automatically when its id leaves comps.json). Newest first.",
  "comps": [
   {
+   "retired": "2026-12-10",
+   "asOf": "12/5〜12/8(約3日)",
+   "comp": {
+    "id": "430039",
+    "auto": false,
+    "title": "ロック ヴェイン(レル)",
+    "carry": {
+     "id": "DA_Vayne19",
+     "name": "ヴェイン",
+     "cost": 4,
+     "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+     "unlockLv": 7
+    },
+    "style": "fast9",
+    "styleLabel": "Lv9を急ぐ",
+    "stats": {
+     "n": 5785,
+     "avg": 4.6,
+     "win": 15.4,
+     "top4": 46.5
+    },
+    "pick": 1.2,
+    "statsGold": {
+     "n": 97630,
+     "avg": 4.74,
+     "win": 12.7,
+     "top4": 44.1
+    },
+    "board": [
+     {
+      "id": "DA_Galio19",
+      "name": "ガリオ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Pyke19",
+      "name": "パイク",
+      "cost": 5,
+      "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+      "unlockLv": 7,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       }
+      ]
+     },
+     {
+      "id": "DA_Rell19",
+      "name": "レル",
+      "cost": 5,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Samira19",
+      "name": "サミーラ",
+      "cost": 2,
+      "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Smeech19",
+      "name": "スミーチ",
+      "cost": 7,
+      "unlock": "非固有特性を9つ以上発動させる。",
+      "unlockLv": 9,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ]
+     },
+     {
+      "id": "DA_Swain19",
+      "name": "スウェイン",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Vayne19",
+      "name": "ヴェイン",
+      "cost": 4,
+      "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+      "unlockLv": 7,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード"
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       }
+      ]
+     },
+     {
+      "id": "DA_Vladimir19",
+      "name": "ブラッドミア",
+      "cost": 5,
+      "unlock": "戦場の前衛2列に1のチャンピオンのみ。",
+      "unlockLv": 8,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ"
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Yone19",
+      "name": "ヨネ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_DemonVision19",
+      "name": "ロック",
+      "n": 3,
+      "bp": 3
+     },
+     {
+      "id": "DA_Jazz19",
+      "name": "ジャズ",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Frontman19",
+      "name": "フロントマン",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Renegade19",
+      "name": "反逆者",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Virtuosos19",
+      "name": "クラシック",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Trickshot19",
+      "name": "トリックショット",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Mosher19",
+      "name": "スレイヤー",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Arcanist19",
+      "name": "アルカニスト",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_Smeech19",
+       "name": "スミーチ",
+       "cost": 7,
+       "unlock": "非固有特性を9つ以上発動させる。",
+       "unlockLv": 9
+      },
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ],
+      "avg": 2.89,
+      "rec": [
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 4367,
+        "avg": 3.1,
+        "delta": -0.55,
+        "pick": 46
+       },
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター",
+        "n": 3860,
+        "avg": 3.28,
+        "delta": -0.37,
+        "pick": 48
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ",
+        "n": 3232,
+        "avg": 3.19,
+        "delta": -0.46,
+        "pick": 32
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 2625,
+        "avg": 3.28,
+        "delta": -0.36,
+        "pick": 32
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い",
+        "n": 2517,
+        "avg": 3.02,
+        "delta": -0.63,
+        "pick": 53
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 1989,
+        "avg": 3.09,
+        "delta": -0.56,
+        "pick": 10
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 1653,
+        "avg": 3.54,
+        "delta": -0.11,
+        "pick": 15
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 1131,
+        "avg": 2.85,
+        "delta": -0.8,
+        "pick": 17
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Vayne19",
+       "name": "ヴェイン",
+       "cost": 4,
+       "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード"
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       }
+      ],
+      "avg": 4.76,
+      "rec": [
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード",
+        "n": 24709,
+        "avg": 4.75,
+        "delta": 0.03,
+        "pick": 81
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 14038,
+        "avg": 4.85,
+        "delta": 0.12,
+        "pick": 72
+       },
+       {
+        "id": "DA_KrakensFury",
+        "name": "クラーケンの怒り",
+        "n": 11250,
+        "avg": 4.63,
+        "delta": -0.1,
+        "pick": 94
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー",
+        "n": 11048,
+        "avg": 4.69,
+        "delta": -0.03,
+        "pick": 71
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 3771,
+        "avg": 4.75,
+        "delta": 0.02,
+        "pick": 55
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 2314,
+        "avg": 4.71,
+        "delta": -0.01,
+        "pick": 36
+       },
+       {
+        "id": "DA_RedBuff",
+        "name": "レッドバフ",
+        "n": 1189,
+        "avg": 4.74,
+        "delta": 0.01,
+        "pick": 22
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 739,
+        "avg": 4.68,
+        "delta": -0.04,
+        "pick": 22
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Rell19",
+       "name": "レル",
+       "cost": 5,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ],
+      "avg": 3.95,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 11741,
+        "avg": 3.94,
+        "delta": -0.4,
+        "pick": 49
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 7306,
+        "avg": 4.04,
+        "delta": -0.3,
+        "pick": 47
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 5795,
+        "avg": 4.02,
+        "delta": -0.32,
+        "pick": 48
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 4857,
+        "avg": 3.93,
+        "delta": -0.41,
+        "pick": 47
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 3147,
+        "avg": 4.02,
+        "delta": -0.32,
+        "pick": 42
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド",
+        "n": 1925,
+        "avg": 3.67,
+        "delta": -0.67,
+        "pick": 32
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 1815,
+        "avg": 3.93,
+        "delta": -0.41,
+        "pick": 32
+       },
+       {
+        "id": "DA_SteadfastHeart",
+        "name": "揺るがぬ心",
+        "n": 1199,
+        "avg": 3.83,
+        "delta": -0.52,
+        "pick": 45
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Swain19",
+       "name": "スウェイン",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ],
+      "avg": 5.6,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 5336,
+        "avg": 5.51,
+        "delta": 0.76,
+        "pick": 22
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 3516,
+        "avg": 5.36,
+        "delta": 0.6,
+        "pick": 23
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 2627,
+        "avg": 5.35,
+        "delta": 0.59,
+        "pick": 22
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 2318,
+        "avg": 5.34,
+        "delta": 0.58,
+        "pick": 22
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 1669,
+        "avg": 4.73,
+        "delta": -0.03,
+        "pick": 29
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド",
+        "n": 1653,
+        "avg": 4.65,
+        "delta": -0.1,
+        "pick": 27
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 1437,
+        "avg": 5.2,
+        "delta": 0.44,
+        "pick": 19
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 741,
+        "avg": 4.63,
+        "delta": -0.13,
+        "pick": 7
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_RecurveBow",
+      "name": "リカーブ ボウ",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_SparringGloves",
+      "name": "スパーリング グローブ",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_NegatronCloak",
+      "name": "ネガトロン クローク",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_ChainVest",
+      "name": "チェイン ベスト",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "ムダニ デカイ ロッド",
+      "n": 1
+     }
+    ],
+    "placement": {
+     "DA_Vayne19": 7,
+     "DA_Swain19": 25,
+     "DA_Samira19": 1,
+     "DA_Pyke19": 14,
+     "DA_Vladimir19": 11,
+     "DA_Galio19": 24,
+     "DA_Rell19": 26,
+     "DA_Smeech19": 8,
+     "DA_Yone19": 23
+    },
+    "plannerCode": "0240042042242542a42d43743a43e000TFTSet19",
+    "progressItems": [],
+    "variants": [
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Rell19",
+        "name": "レル",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9
+       },
+       {
+        "id": "DA_Swain19",
+        "name": "スウェイン",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Vladimir19",
+        "name": "ブラッドミア",
+        "cost": 5,
+        "unlock": "戦場の前衛2列に1のチャンピオンのみ。",
+        "unlockLv": 8
+       }
+      ],
+      "add": [
+       "DA_TwistedFate19"
+      ],
+      "drop": [
+       "DA_Yone19"
+      ],
+      "avg": 4.0,
+      "n": 1061
+     },
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Rell19",
+        "name": "レル",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9
+       },
+       {
+        "id": "DA_Swain19",
+        "name": "スウェイン",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Vladimir19",
+        "name": "ブラッドミア",
+        "cost": 5,
+        "unlock": "戦場の前衛2列に1のチャンピオンのみ。",
+        "unlockLv": 8
+       }
+      ],
+      "add": [
+       "DA_Camille19",
+       "DA_TwistedFate19"
+      ],
+      "drop": [
+       "DA_Vayne19",
+       "DA_Yone19"
+      ],
+      "avg": 4.46,
+      "n": 479
+     },
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Rell19",
+        "name": "レル",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9
+       },
+       {
+        "id": "DA_Swain19",
+        "name": "スウェイン",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Vladimir19",
+        "name": "ブラッドミア",
+        "cost": 5,
+        "unlock": "戦場の前衛2列に1のチャンピオンのみ。",
+        "unlockLv": 8
+       }
+      ],
+      "add": [
+       "DA_Camille19"
+      ],
+      "drop": [
+       "DA_Yone19"
+      ],
+      "avg": 4.37,
+      "n": 212
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Camille19",
+      "name": "カミール",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Gnar19",
+      "name": "ナー",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Olaf19",
+      "name": "オラフ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Samira19",
+      "name": "サミーラ",
+      "cost": 2,
+      "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Swain19",
+      "name": "スウェイン",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Viego19",
+      "name": "ヴィエゴ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "序盤は決まった形が無い。カミール・ナー・オラフ・ヴァルス・ヴィエゴなどでHPを残す。",
+    "levels": [
+     [
+      5,
+      "2-5"
+     ],
+     [
+      6,
+      "3-2"
+     ],
+     [
+      7,
+      "3-5"
+     ],
+     [
+      8,
+      "4-2"
+     ],
+     [
+      9,
+      "5-1"
+     ],
+     [
+      10,
+      "6-6"
+     ]
+    ],
+    "rollLevel": "9",
+    "emblems": [
+     {
+      "id": "DA_DemonVision19_Emblem",
+      "name": "ロックの紋章",
+      "avg": 4.21,
+      "n": 2846
+     },
+     {
+      "id": "DA_Mosher19_Emblem",
+      "name": "スレイヤーの紋章",
+      "avg": 3.52,
+      "n": 2245
+     },
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "avg": 4.01,
+      "n": 2093
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 20,
+      "avg": 4.39,
+      "win": 76,
+      "n": 302,
+      "units": [
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Karthus19",
+        "name": "カーサス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 13,
+       "avg": 4.17,
+       "win": 79,
+       "n": 202,
+       "units": [
+        {
+         "id": "DA_Annie19",
+         "name": "アニー",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gnar19",
+         "name": "ナー",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Karthus19",
+         "name": "カーサス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Olaf19",
+         "name": "オラフ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "5",
+      "share": 19,
+      "avg": 4.43,
+      "win": 82,
+      "n": 177,
+      "units": [
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Karthus19",
+        "name": "カーサス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 16,
+       "avg": 4.1,
+       "win": 84,
+       "n": 152,
+       "units": [
+        {
+         "id": "DA_Annie19",
+         "name": "アニー",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gnar19",
+         "name": "ナー",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Karthus19",
+         "name": "カーサス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Olaf19",
+         "name": "オラフ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Samira19",
+         "name": "サミーラ",
+         "cost": 2,
+         "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "6",
+      "share": 19,
+      "avg": 4.58,
+      "win": 56,
+      "n": 84,
+      "units": [
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Swain19",
+        "name": "スウェイン",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "7",
+      "share": 18,
+      "avg": 4.74,
+      "win": 64,
+      "n": 95,
+      "units": [
+       {
+        "id": "DA_Camille19",
+        "name": "カミール",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Swain19",
+        "name": "スウェイン",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Varus19",
+        "name": "ヴァルス",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7
+       }
+      ]
+     }
+    ],
+    "finalLv": 9,
+    "finalAvgBoard": 4.14,
+    "overallAvg": 4.75,
+    "emblemUse": [
+     {
+      "id": "DA_DemonVision19_Emblem",
+      "name": "ロックの紋章",
+      "n": 2846,
+      "avg": 4.21,
+      "holders": [
+       {
+        "id": "DA_Vladimir19",
+        "name": "ブラッドミア",
+        "cost": 5,
+        "unlock": "戦場の前衛2列に1のチャンピオンのみ。",
+        "unlockLv": 8,
+        "n": 542,
+        "avg": 4.46
+       },
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9,
+        "n": 529,
+        "avg": 3.39
+       }
+      ]
+     },
+     {
+      "id": "DA_Mosher19_Emblem",
+      "name": "スレイヤーの紋章",
+      "n": 2245,
+      "avg": 3.52,
+      "holders": [
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7,
+        "n": 873,
+        "avg": 3.35
+       },
+       {
+        "id": "DA_Vladimir19",
+        "name": "ブラッドミア",
+        "cost": 5,
+        "unlock": "戦場の前衛2列に1のチャンピオンのみ。",
+        "unlockLv": 8,
+        "n": 472,
+        "avg": 3.47
+       }
+      ]
+     },
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "n": 2093,
+      "avg": 4.01,
+      "holders": [
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7,
+        "n": 734,
+        "avg": 4.7
+       },
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9,
+        "n": 523,
+        "avg": 2.93
+       }
+      ]
+     },
+     {
+      "id": "DA_Swiftstriker19_Emblem",
+      "name": "早業の紋章",
+      "n": 1716,
+      "avg": 3.12,
+      "holders": [
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7,
+        "n": 445,
+        "avg": 3.77
+       },
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9,
+        "n": 436,
+        "avg": 3.0
+       }
+      ]
+     },
+     {
+      "id": "DA_Bodyguard19_Emblem",
+      "name": "ボディーガードの紋章",
+      "n": 1519,
+      "avg": 3.17,
+      "holders": [
+       {
+        "id": "DA_Swain19",
+        "name": "スウェイン",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 318,
+        "avg": 3.41
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 238,
+        "avg": 3.03
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_GamblersBlade",
+      "name": "ギャンブラーの剣",
+      "n": 1822,
+      "avg": 4.29,
+      "holders": [
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7,
+        "n": 1135,
+        "avg": 4.4
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 370,
+        "avg": 3.85
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_GoldCollector",
+      "name": "ゴールド コレクター",
+      "n": 1156,
+      "avg": 4.0,
+      "holders": [
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7,
+        "n": 892,
+        "avg": 4.07
+       },
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9,
+        "n": 84,
+        "avg": 3.18
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "モーグル メイル",
+      "n": 801,
+      "avg": 4.41,
+      "holders": [
+       {
+        "id": "DA_Rell19",
+        "name": "レル",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 413,
+        "avg": 3.79
+       },
+       {
+        "id": "DA_Swain19",
+        "name": "スウェイン",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 183,
+        "avg": 5.49
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_NavoriFlickerblade",
+      "name": "フリッカーブレード",
+      "n": 516,
+      "avg": 4.66,
+      "holders": [
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7,
+        "n": 447,
+        "avg": 4.7
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 48,
+        "avg": 4.08
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_InfinityForce",
+      "name": "インフィニティ フォース",
+      "n": 264,
+      "avg": 4.44,
+      "holders": [
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9,
+        "n": 108,
+        "avg": 3.25
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7,
+        "n": 65,
+        "avg": 4.98
+       }
+      ]
+     }
+    ],
+    "augs": [
+     {
+      "id": "DA_DemonVision19_RockAllNite",
+      "name": "ロックンロール ナイト",
+      "rarity": "Gold",
+      "tier": "C",
+      "desc": "「ロック」チャンピオンが攻撃力と魔力を%獲得する。「インファーナルアイドル」が秒生存するごとに、獲得量が%増加する。ヴァルス、オラフ、カミールを1体ずつ獲得する。"
+     },
+     {
+      "id": "DA_DemonVision19_Deathbringer",
+      "name": "死兆",
+      "rarity": "Gold",
+      "tier": "C",
+      "desc": "「ロック」チャンピオンまたは「インファーナルアイドル」でキル/アシストを回奪うたびに、恒久的に体力が、攻撃力と魔力が%増加する。ヴァルス、オラフ、カミールを1体ずつ獲得する。"
+     }
+    ],
+    "mtAugs": [
+     {
+      "id": "DA_BonusGift",
+      "name": "ボーナスギフト",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "戦利品オーブを開けるたびに、の確率でグレーの戦利品オーブを1個獲得する。グレーの戦利品オーブを個獲得する。"
+     },
+     {
+      "id": "DA_BonusGiftPlus",
+      "name": "ボーナスギフト+",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "戦利品オーブを開けるたびに、の確率でグレーの戦利品オーブを1個獲得する。グレーの戦利品オーブを個獲得する。"
+     },
+     {
+      "id": "DA_BodyguardTraining",
+      "name": "ボディーガードの訓練",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "味方の物理防御と魔法防御が増加し、プレイヤーレベル1ごとにずつ増加する。 2022 Gizmos & Gadgets Championship"
+     },
+     {
+      "id": "DA_Swordsmith",
+      "name": "剣鍛冶II",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "「B.F.ソード」から派生したランダムな完成アイテムを即座に個獲得する。ラウンド後にもう1個獲得する。"
+     },
+     {
+      "id": "DA_SwordOverflow",
+      "name": "ソード オーバーフロー",
+      "rarity": "Prismatic",
+      "tier": "S",
+      "desc": "「B.F.ソード」を個獲得する。味方の「B.F.ソード」が付与する攻撃速度が増加する。"
+     }
+    ],
+    "plan": [
+     [
+      "ステージ2",
+      "ナー・オラフ・タリックで耐え、ナーにアイテム2個でサミーラを解放。2-1でLv4、2-5でLv5。サミーラにヴェイン用の攻撃速度アイテム(グインソー・インフィニティ エッジ・ラスト ウィスパー)を仮置き。"
+     ],
+     [
+      "ステージ3",
+      "3-2でLv6、3-5でLv7。カミール・スウェイン・ガリオを足し、Lv7でヴェインを解放(上の赤い帯)してアイテムを移す。"
+     ],
+     [
+      "4-2〜5-1",
+      "4-2でLv8。ゴールドを貯めて5-1でLv9にしてロールし、レル・ブラッドミア・ヨネ・パイクを集め、特性を9つ発動してスミーチを解放(固有の特性は数えない)。前衛はレル・スウェイン・ガリオにタンク用。"
+     ],
+     [
+      "終盤",
+      "6-6でLv10にしてラカンを足す。"
+     ]
+    ],
+    "quit": "1位は取れるがトップ4は低め。Lv9が遠い時は、ヴェインをジャガーノート ヴェインの形(グレイブス・ザック・タリック)に寄せる。",
+    "cond": "HPに余裕があり、Lv9に届く・弓がある",
+    "forms": [],
+    "fork": null
+   }
+  },
+  {
    "retired": "2026-12-08",
    "asOf": "12/5〜12/8(約3日)",
    "comp": {

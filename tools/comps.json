@@ -1,8 +1,8 @@
 {
   "_note": "The comps on the sheet. MetaTFT renumbers comps when it re-clusters (cluster 429 -> 430 on 2026-12-04); the daily job stops when cluster or any id no longer matches. Order = standard 8, then conditional 5.",
-  "patch": "19.1b",
+  "patch": "19.1c",
   "_patch_note": "MetaTFT resolved_patch (patch + b_patch_version). On a new patch the daily job stops (exit 2) until the comps and the patch notes on the page are checked by hand.",
   "cluster": "430",
-  "ids": ["430008", "430015", "430027", "430044", "430002", "430000", "430037", "430012",
-          "430053", "430039", "430024", "430010", "430026"]
+  "ids": ["430008", "430015", "430010", "430002", "430000", "430037", "430012", "430044",
+          "430053", "430022", "430027", "430024", "430026"]
 }
