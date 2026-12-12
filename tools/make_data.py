@@ -382,6 +382,34 @@ collab = {'date': col['date'], 'patch': col['patch'], 'overall': col['overall'],
           'groups': [{'units': g['units'], 'land': [x | {'title': META.get(x['id'], {}).get('title') or off_title(cdet[x['id']]['name_string']),
                                                         'board': [U_(u) for u in x['board']]} for x in g['land'] if x['id'] in cdet and 'HeroAugment' not in cdet[x['id']]['name_string']]} for g in col['groups']]}
 
+# Collab landing comps: Sona + 2 champions of the group (tools/collab_boards.py)
+cc = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'collab_comps.json'), encoding='utf-8'))
+SONA_ORIGINS = {'DA_Heartsteel19', 'DA_IonicSpark19', 'DA_KDA19', 'DA_Pentakill19', 'DA_TrueDamage19'}  # she takes one of these
+
+def collab_traits(x):
+    have = {}
+    for u in x['units']:
+        for t in U[u].get('traitApiNames') or []: have[t] = have.get(t, 0) + (u != 'DA_Sona19')
+    out, emblems = [], []
+    for k in x['traits']:
+        t, _, lv = k.rpartition('_')
+        mins = sorted({e['minUnits'] for e in T[t]['effects'] if e.get('minUnits')}) if t in T else []
+        if not mins or t == 'DA_Collab19' or int(lv) > len(mins) or mins[int(lv) - 1] < 2: continue
+        need = mins[int(lv) - 1]
+        out.append(T_({'id': t, 'name': T[t]['name'], 'bp': need}))
+        # K/DA counts star levels, not units; one unit short of Sona's origins is Sona herself
+        if t != 'DA_KDA19' and need - have.get(t, 0) > (t in SONA_ORIGINS): emblems.append(T[t]['name'])
+    return {'traits': sorted(out, key=lambda t: -t['bp']), 'emblems': emblems}
+
+collab |= {'five': cc['five'], 'fiveSona': cc['fiveSona'], 'compDate': cc['date']}
+for g, land in zip(collab['groups'], cc['groups']):
+    g['comps'] = [{'id': x['id'], 'title': (META.get(x['id'], {}).get('title') or off_title(cdet[x['id']]['name_string'])) + ' + ソナ',
+                   'n': x['n'], 'avg': x['avg'], 'win': x['win'], 'units': [U_(u) for u in x['units']], 'has': x['has'],
+                   'holders': [{'unit': U_(h['unit']), 'items': [I_(i) for i in h['items']]} for h in x['holders'] if h['n'] >= 10] or
+                              [{'unit': U_(h['unit']), 'items': [I_(i) for i in h['items']]} for h in x['holders'][:1]],
+                   'mid': [U_(u) for u in x['mid'] or []], 'code': planner_code(x['units']), **collab_traits(x)}
+                  for x in land if x['id'] in cdet]
+
 units_info, traits_info = {}, {}
 for kind, a in sorted(icons):
     if kind != 'champions' or a not in U: continue
