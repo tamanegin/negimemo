@@ -2,6 +2,7 @@
 usage: py -3 -I build_data.py <scratchpad> <out.json> [--verbose]
 Comps = the hand-written ones (tools/comps.json) + the automatic ones (tools/rules.py).
 """
+from itertools import combinations
 import json, os, sys, ast
 from collections import Counter
 sys.stdout.reconfigure(encoding='utf-8')
@@ -42,6 +43,28 @@ def merged(options, key):
 STRONG_MIN_SHARE = 0.005  # of the games at that level; fewer is noise
 STRONG_TOP = 12
 
+BOARD_MIN_SHARE = 0.0015  # about 200 games on 3 days of data
+
+def strong_boards(u, lv):
+    """The boards with unit u that win the most rounds at Lv4 and 5 (2 each). Lv3 has no public data, so it is a guess:
+    the 3 units (cost 1-2, what a Lv3 shop gives) whose Lv4 boards win the most."""
+    def top(pool, total, k):
+        # rank by win rate minus one standard error, so a small sample does not win by luck
+        ok = [(w / n, n, b) for b, (n, w) in pool.items() if n >= total * BOARD_MIN_SHARE]
+        ok.sort(key=lambda x: -(x[0] - (x[0] * (1 - x[0]) / x[1]) ** 0.5))
+        return [{'units': sorted(b, key=lambda a: (U[a]['cost'], a)), 'win': round(p * 100), 'n': n} for p, n, b in ok[:k]]
+    out = {}
+    for l in ('4', '5'):
+        out[l] = top({b: v for b, v in lv[l]['boards'].items() if u in b and len(b) == int(l) and all(x in U for x in b)}, lv[l]['n'], 2)
+    trios = {}
+    for b, (n, w) in lv['4']['boards'].items():
+        if u not in b or len(b) != 4: continue
+        for t in combinations([x for x in b if x in U and U[x]['cost'] <= 2], 3):
+            if u in t:
+                r = trios.setdefault(t, [0, 0.0]); r[0] += n; r[1] += w
+    out['3'] = [{'units': r['units']} for r in top(trios, lv['4']['n'], 1)]
+    return out
+
 def early_strong(ids):
     """Units whose boards win the most rounds at Lv4-5 (about stage 2 to 3-2), whether or not they stay to the end.
     'win' in early_options is MetaTFT's round win rate. Each comp gives only its 10 most common boards per level."""
@@ -49,8 +72,10 @@ def early_strong(ids):
     for cid in ids:
         for l, boards in L(f'det/{cid}.json')['results']['early_options'].items():
             for b in merged(boards, 'unit_list'):
-                a = lv.setdefault(l, {'n': 0, 'w': 0.0, 'units': {}})
+                a = lv.setdefault(l, {'n': 0, 'w': 0.0, 'units': {}, 'boards': {}})
                 a['n'] += b['count']; a['w'] += b['ww']
+                t = a['boards'].setdefault(tuple(b['units']), [0, 0.0])
+                t[0] += b['count']; t[1] += b['ww']
                 for u in b['units']:
                     r = a['units'].setdefault(u, {'n': 0, 'w': 0.0, 'comps': Counter()})
                     r['n'] += b['count']; r['w'] += b['ww']; r['comps'][cid] += b['count']
@@ -64,7 +89,7 @@ def early_strong(ids):
         if len(comps) < 2: continue  # one comp only: that is the comp's strength, not the unit's
         win = {l: round(r['w'] / r['n'] * 100) for l, r in (('4', r4), ('5', r5))}
         gain = ((r4['w'] / r4['n'] - mean['4']) + (r5['w'] / r5['n'] - mean['5'])) / 2
-        rows.append((gain, {'unit': u, 'win': win, 'n': r4['n'] + r5['n'], 'comps': [k for k, _ in comps.most_common()]}))
+        rows.append((gain, {'unit': u, 'win': win, 'n': r4['n'] + r5['n'], 'comps': [k for k, _ in comps.most_common()], 'boards': strong_boards(u, lv)}))
     rows.sort(key=lambda x: -x[0])
     return {'mean': {l: round(mean[l] * 100) for l in ('4', '5')}, 'units': [r for g, r in rows if g > 0][:STRONG_TOP]}
 

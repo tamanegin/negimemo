@@ -252,7 +252,7 @@ for a, near in HERO.items():
 # hero-augment comps (shown under heroes) and the comps of this sheet are left out.
 # off-meta box: comps picked by under 1% that pass tools/rules.py (sorted by average place)
 em = {r['cluster']: r for r in json.load(open(base + '/mt/comps_stats_emerald.json', encoding='utf-8'))['results']}
-early_strong = _draft['early_strong'] and _draft['early_strong'] | {'units': [{**U_(x['unit']), 'win': x['win'], 'n': x['n'], 'comps': x['comps']} for x in _draft['early_strong']['units']]}
+early_strong = _draft['early_strong'] and _draft['early_strong'] | {'units': [{**U_(x['unit']), 'win': x['win'], 'n': x['n'], 'comps': x['comps'], 'boards': {l: [b | {'units': [U_(u) for u in b['units']]} for b in bs] for l, bs in x['boards'].items()}} for x in _draft['early_strong']['units']]}
 
 offmeta = []
 for k in rules.pick(em, cdet, gold, list(META))[1]:
