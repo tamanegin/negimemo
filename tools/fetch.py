@@ -12,8 +12,9 @@ RANKS = {  # file name -> rank filter of comps_stats
     'comps_stats_emerald.json': 'EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER',
     'comps_stats_gold.json': 'GOLD,PLATINUM,EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER',
 }
+EMBLEM_RANK = 'PLATINUM,EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER'  # one emblem in one comp is rare, so one rank lower than the stats
 DAYS = 3  # same window as STAT_DAYS in make_data.py
-HEADERS = {'User-Agent': 'negimemo-cheatsheet/1.0 (personal, about 20 requests a day)'}
+HEADERS = {'User-Agent': 'negimemo-cheatsheet/1.0 (personal, about 110 requests a day)'}
 
 
 def get(url):
@@ -23,6 +24,23 @@ def get(url):
     json.loads(body)  # fail early on an error page
     time.sleep(1)  # be gentle with an unofficial API
     return body
+
+
+def emblem_boards(carry, emblem):
+    """Final boards (Platinum+, all players with this carry and this emblem), games summed per set of units, most played first."""
+    d = json.loads(get(f'{API}/tft-explorer-api/exact_units_traits2?formatnoarray=true&compact=true&queue=1100&patch=current&days={DAYS}'
+                       f'&rank={EMBLEM_RANK}&permit_filter_adjustment=false&unit_unique={carry}-1&item_unique={emblem}-1'))
+    boards = {}
+    for r in d['data']:
+        units, _, traits = r['units_traits'].partition('|')
+        n = sum(r['placement_count'])
+        if not n: continue
+        b = boards.setdefault('&'.join(sorted(units.split('&'))), {'n': 0, 'sum': 0, 'top': 0, 'traits': ''})
+        b['n'] += n
+        b['sum'] += sum((i + 1) * v for i, v in enumerate(r['placement_count']))
+        if n > b['top']: b['top'], b['traits'] = n, traits  # the trait levels most games of this board had
+    rows = [{'units': u.split('&'), 'traits': b['traits'].split('&'), 'n': b['n'], 'avg': round(b['sum'] / b['n'], 2)} for u, b in boards.items()]
+    return sorted(rows, key=lambda r: -r['n'])[:60]
 
 
 def main():
@@ -63,6 +81,19 @@ def main():
     auto = rules.load_pick(new, conf['ids'])[0]  # comps added automatically (tools/rules.py)
     for i in conf['ids'] + auto:
         save(f'det/{i}.json', f'{API}/tft-comps-api/comp_details?comp={i}&cluster_id={cluster}')
+    # boards of each comp when it has an emblem (the emblem rows' hover card); optional too
+    try:
+        lookup = json.load(open(os.path.join(new, 'set19_ja.json'), encoding='utf-8'))
+        units, items = {u['apiName'] for u in lookup['units']}, {i['apiName']: i for i in lookup['items']}
+        emblems = {}
+        for i in conf['ids'] + auto:
+            carry = conf['carry'].get(i) or next((x for x in cd['cluster_details'][i]['name_string'].split(', ') if x in units), None)
+            if not carry: continue
+            det = json.load(open(os.path.join(new, 'det', f'{i}.json'), encoding='utf-8'))['results']
+            emblems[i] = {x['itemNames']: emblem_boards(carry, x['itemNames']) for x in rules.used_items(det, items, 'Emblem')}
+        json.dump(emblems, open(os.path.join(new, 'emblems.json'), 'w', encoding='utf-8'))
+    except Exception as e:
+        print('emblem boards not fetched:', e)
 
     old = os.path.join(base, 'mt')
     if os.path.exists(old):

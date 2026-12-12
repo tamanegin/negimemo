@@ -39,6 +39,35 @@ def merged(options, key):
     for m in out.values(): m['avg'] = m['w'] / m['count']; m['win'] = m['ww'] / m['count']
     return sorted(out.values(), key=lambda m: -m['count'])
 
+STRONG_MIN_SHARE = 0.005  # of the games at that level; fewer is noise
+STRONG_TOP = 12
+
+def early_strong(ids):
+    """Units whose boards win the most rounds at Lv4-5 (about stage 2 to 3-2), whether or not they stay to the end.
+    'win' in early_options is MetaTFT's round win rate. Each comp gives only its 10 most common boards per level."""
+    lv = {}
+    for cid in ids:
+        for l, boards in L(f'det/{cid}.json')['results']['early_options'].items():
+            for b in merged(boards, 'unit_list'):
+                a = lv.setdefault(l, {'n': 0, 'w': 0.0, 'units': {}})
+                a['n'] += b['count']; a['w'] += b['ww']
+                for u in b['units']:
+                    r = a['units'].setdefault(u, {'n': 0, 'w': 0.0, 'comps': Counter()})
+                    r['n'] += b['count']; r['w'] += b['ww']; r['comps'][cid] += b['count']
+    mean = {l: a['w'] / a['n'] for l, a in lv.items() if a['n']}
+    if not {'4', '5'} <= set(mean): return None
+    rows = []
+    for u, r4 in lv['4']['units'].items():
+        r5 = lv['5']['units'].get(u)
+        if u not in U or not r5 or any(r['n'] < lv[l]['n'] * STRONG_MIN_SHARE for l, r in (('4', r4), ('5', r5))): continue
+        comps = r4['comps'] + r5['comps']
+        if len(comps) < 2: continue  # one comp only: that is the comp's strength, not the unit's
+        win = {l: round(r['w'] / r['n'] * 100) for l, r in (('4', r4), ('5', r5))}
+        gain = ((r4['w'] / r4['n'] - mean['4']) + (r5['w'] / r5['n'] - mean['5'])) / 2
+        rows.append((gain, {'unit': u, 'win': win, 'n': r4['n'] + r5['n'], 'comps': [k for k, _ in comps.most_common()]}))
+    rows.sort(key=lambda x: -x[0])
+    return {'mean': {l: round(mean[l] * 100) for l in ('4', '5')}, 'units': [r for g, r in rows if g > 0][:STRONG_TOP]}
+
 def unit(a):
     u = U.get(a)
     if not u: return None
@@ -124,6 +153,22 @@ def board_part(d, board, final_lv, others):
             'components': comps_need.most_common(), 'placement': placement, 'unit_items': unit_items, 'rec_items': rec,
             'variants': variants, 'board_stat': {'n': same[0]['count'], 'avg': round(same[0]['avg'], 2)} if same else None}
 
+EMB = L('emblems.json') if os.path.exists(base + '/mt/emblems.json') else {}  # optional (fetch.py)
+EMB_MIN_N = 30
+
+def emblem_boards(rows, base, others, lv):
+    """What the comp looks like with an emblem: the most played board at its final level, then the most played ones that
+    differ from the sheet's board: one more at that level and one a level higher. Boards sharing under half the units, or closer to
+    another comp on the sheet (Ahri has two), are left out."""
+    def mine(units):
+        same = len(set(units) & set(base))
+        return same * 2 >= len(base) and all(len(set(units) & set(o)) <= same for o in others)
+    ok = [r for r in rows if r['n'] >= EMB_MIN_N and all(u in U for u in r['units']) and mine(r['units'])]
+    here, up = ([r for r in ok if len(r['units']) == x] for x in (lv, lv + 1))
+    out = here[:1]
+    out += [r for r in here[1:] if set(r['units']) != set(base)][:1]
+    return out + up[:1]
+
 data = {'comps': []}
 for cid in ids:
     c = cd[cid]
@@ -152,12 +197,10 @@ for cid in ids:
             if best_o and best_o is not eo[0]: early[lv]['strong'] = pack(best_o)
     levels = [(l['level'], f"{l['stage']}-{l['round']}") for l in d['levels'] if l['stage']]
     # how emblems / artifacts are actually used in this comp (all ranks)
-    def item_use(tag, k):
-        rows = [x for x in d['itemNames'] if tag in (I.get(x['itemNames'], {}).get('tags') or []) and x.get('units')]
-        rows = sorted(rows, key=lambda x: -x['count'])[:k]
+    def item_use(tag):
         return [{'item': x['itemNames'], 'n': x['count'], 'avg': round(x['avg'], 2),
                  'holders': [{'unit': h['units'], 'n': h['count'], 'avg': round(h['avg'], 2)} for h in x['units'][:2] if h['units'] in U]}
-                for x in rows]
+                for x in rules.used_items(d, I, tag)]
     mp = parts[0]
     data['comps'].append({
         'id': cid, 'key': c['name_string'], 'levelling': lvl, 'stats': s_p, 'stats_gold': s_g,
@@ -166,7 +209,8 @@ for cid in ids:
         'early': early, 'levels': levels,
         'final_avg_board': round(best['avg'], 2) if cid not in FORMS else mp['board_stat']['avg'], 'final_lv': final_lv,
         'overall_avg': round(d['overall']['avg'], 2),
-        'emblem_use': item_use('Emblem', 5), 'artifact_use': item_use('Artifact', 5),
+        'emblem_use': item_use('Emblem'),
+        'artifact_use': item_use('Artifact'),
         'forms': parts if cid in FORMS else [],
     })
     # review output: one line per comp; --verbose adds board, items and early boards
@@ -180,4 +224,10 @@ for cid in ids:
     print(' comps:', [(nm(k), v) for k, v in mp['components']])
     print(' early:', {k: ' '.join(nm(u) for u in v['units']) + f" {v['share']}%" for k, v in early.items()})
     print(' levels:', levels)
+# emblem boards need every comp's final boards, so they come after the loop
+for c in data['comps']:
+    others = [b for o in data['comps'] if o['id'] != c['id'] for b in [o['board']] + [f['board'] for f in o['forms']]]
+    for e in c['emblem_use']:
+        e['boards'] = emblem_boards(EMB.get(c['id'], {}).get(e['item'], []), c['board'], others, c['final_lv'])
+data['early_strong'] = early_strong(ids)
 json.dump(data, open(out, 'w', encoding='utf-8'), ensure_ascii=False)

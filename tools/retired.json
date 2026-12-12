@@ -1606,6 +1606,1520 @@
    }
   },
   {
+   "retired": "2026-12-10",
+   "asOf": "12/5〜12/8(約3日)",
+   "comp": {
+    "id": "430037-反逆者型",
+    "auto": false,
+    "title": "反逆者 キヤナ(反逆者型)",
+    "carry": {
+     "id": "DA_Qiyana19",
+     "name": "キヤナ",
+     "cost": 2,
+     "unlock": "",
+     "unlockLv": null
+    },
+    "style": "reroll6",
+    "styleLabel": "リロール(Lv6)",
+    "stats": {
+     "n": 19069,
+     "avg": 4.38,
+     "win": 11.5,
+     "top4": 52.5
+    },
+    "pick": 4.1,
+    "statsGold": {
+     "n": 230902,
+     "avg": 4.32,
+     "win": 12.2,
+     "top4": 54.0
+    },
+    "board": [
+     {
+      "id": "DA_Braum19",
+      "name": "ブラウム",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Draven19",
+      "name": "ドレイヴン",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Ekko19",
+      "name": "エコー",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド"
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Graves19",
+      "name": "グレイブス",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Kennen19",
+      "name": "ケネン",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Nasus19",
+      "name": "ナサス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": []
+     },
+     {
+      "id": "DA_Qiyana19",
+      "name": "キヤナ",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード"
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       }
+      ]
+     },
+     {
+      "id": "DA_Samira19",
+      "name": "サミーラ",
+      "cost": 2,
+      "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_TrueDamage19",
+      "name": "True Damage",
+      "n": 3,
+      "bp": 3
+     },
+     {
+      "id": "DA_Renegade19",
+      "name": "反逆者",
+      "n": 3,
+      "bp": 3
+     },
+     {
+      "id": "DA_Illbeats19",
+      "name": "ILLBEATS",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Juggernaut19",
+      "name": "ジャガーノート",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Trickshot19",
+      "name": "トリックショット",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Bodyguard19",
+      "name": "ボディーガード",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Virtuosos19",
+      "name": "クラシック",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_Qiyana19",
+       "name": "キヤナ",
+       "cost": 2,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード"
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       }
+      ],
+      "avg": 4.29,
+      "rec": [
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 77094,
+        "avg": 4.28,
+        "delta": -0.09,
+        "pick": 65
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ",
+        "n": 68452,
+        "avg": 4.26,
+        "delta": -0.1,
+        "pick": 84
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 28246,
+        "avg": 4.36,
+        "delta": -0.0,
+        "pick": 83
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 8688,
+        "avg": 4.2,
+        "delta": -0.17,
+        "pick": 27
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 8062,
+        "avg": 4.24,
+        "delta": -0.12,
+        "pick": 58
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 7565,
+        "avg": 4.39,
+        "delta": 0.03,
+        "pick": 43
+       },
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター",
+        "n": 5400,
+        "avg": 4.7,
+        "delta": 0.34,
+        "pick": 31
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 5342,
+        "avg": 4.44,
+        "delta": 0.08,
+        "pick": 23
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Ekko19",
+       "name": "エコー",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド"
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ"
+       }
+      ],
+      "avg": 3.12,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 13590,
+        "avg": 4.02,
+        "delta": -0.3,
+        "pick": 26
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド",
+        "n": 12658,
+        "avg": 3.61,
+        "delta": -0.72,
+        "pick": 33
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 8737,
+        "avg": 3.53,
+        "delta": -0.8,
+        "pick": 33
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 8071,
+        "avg": 3.66,
+        "delta": -0.67,
+        "pick": 29
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 7154,
+        "avg": 3.83,
+        "delta": -0.49,
+        "pick": 25
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 6357,
+        "avg": 3.85,
+        "delta": -0.48,
+        "pick": 26
+       },
+       {
+        "id": "DA_Renegade19_Emblem",
+        "name": "反逆者の紋章",
+        "n": 4867,
+        "avg": 4.88,
+        "delta": 0.55,
+        "pick": 30
+       },
+       {
+        "id": "DA_IonicSpark",
+        "name": "アイオニック スパーク",
+        "n": 3945,
+        "avg": 3.43,
+        "delta": -0.9,
+        "pick": 25
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Samira19",
+       "name": "サミーラ",
+       "cost": 2,
+       "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ],
+      "avg": 4.77,
+      "rec": [
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー",
+        "n": 2633,
+        "avg": 4.81,
+        "delta": 0.1,
+        "pick": 14
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 1725,
+        "avg": 4.83,
+        "delta": 0.13,
+        "pick": 11
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 1189,
+        "avg": 4.83,
+        "delta": 0.13,
+        "pick": 9
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 1127,
+        "avg": 4.57,
+        "delta": -0.14,
+        "pick": 3
+       },
+       {
+        "id": "DA_RedBuff",
+        "name": "レッドバフ",
+        "n": 1037,
+        "avg": 4.69,
+        "delta": -0.01,
+        "pick": 5
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 855,
+        "avg": 4.64,
+        "delta": -0.06,
+        "pick": 3
+       },
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード",
+        "n": 729,
+        "avg": 5.28,
+        "delta": 0.57,
+        "pick": 12
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 417,
+        "avg": 4.59,
+        "delta": -0.12,
+        "pick": 5
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_ChainVest",
+      "name": "チェイン ベスト",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "女神の涙",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_SparringGloves",
+      "name": "スパーリング グローブ",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "ムダニ デカイ ロッド",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_NegatronCloak",
+      "name": "ネガトロン クローク",
+      "n": 1
+     }
+    ],
+    "placement": {
+     "DA_Qiyana19": 22,
+     "DA_Kennen19": 26,
+     "DA_Ekko19": 23,
+     "DA_Graves19": 15,
+     "DA_Samira19": 1,
+     "DA_Draven19": 2,
+     "DA_Nasus19": 25,
+     "DA_Braum19": 24
+    },
+    "plannerCode": "023f63fa3fc44940f44a421425000000TFTSet19",
+    "progressItems": [
+     {
+      "holder": {
+       "id": "DA_Qiyana19",
+       "name": "キヤナ",
+       "cost": 2,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Qiyana19",
+       "name": "キヤナ",
+       "cost": 2,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード"
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Ekko19",
+       "name": "エコー",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Ekko19",
+       "name": "エコー",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド"
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Qiyana19",
+       "name": "キヤナ",
+       "cost": 2,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Samira19",
+       "name": "サミーラ",
+       "cost": 2,
+       "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     }
+    ],
+    "variants": [
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kennen19",
+        "name": "ケネン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Evelynn19",
+       "DA_Gragas19",
+       "DA_KSante19",
+       "DA_Pyke19"
+      ],
+      "drop": [
+       "DA_Braum19",
+       "DA_Draven19",
+       "DA_Nasus19",
+       "DA_Samira19"
+      ],
+      "avg": 3.38,
+      "n": 816
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Akali_TrueDamage19",
+        "name": "アカリ",
+        "cost": 5,
+        "unlock": "K/DA アカリを解除せずに320 「True Damage」アクセサリーを獲得する。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Akali_TrueDamage19",
+       "DA_Evelynn19",
+       "DA_Gragas19",
+       "DA_KSante19",
+       "DA_Leona19"
+      ],
+      "drop": [
+       "DA_Braum19",
+       "DA_Draven19",
+       "DA_Kennen19",
+       "DA_Nasus19",
+       "DA_Samira19"
+      ],
+      "avg": 2.13,
+      "n": 716
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kennen19",
+        "name": "ケネン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Evelynn19",
+       "DA_Gragas19",
+       "DA_KSante19"
+      ],
+      "drop": [
+       "DA_Braum19",
+       "DA_Draven19",
+       "DA_Nasus19"
+      ],
+      "avg": 3.97,
+      "n": 627
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Ekko19",
+      "name": "エコー",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Evelynn19",
+      "name": "イブリン",
+      "cost": 3,
+      "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Gragas19",
+      "name": "グラガス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_KSante19",
+      "name": "カ・サンテ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Kennen19",
+      "name": "ケネン",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Qiyana19",
+      "name": "キヤナ",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "",
+    "levels": [
+     [
+      5,
+      "3-1"
+     ],
+     [
+      6,
+      "3-2"
+     ],
+     [
+      7,
+      "4-5"
+     ],
+     [
+      8,
+      "5-6"
+     ],
+     [
+      9,
+      "6-5"
+     ]
+    ],
+    "rollLevel": "6",
+    "emblems": [
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "avg": 4.35,
+      "n": 16137
+     },
+     {
+      "id": "DA_TrueDamage19_Emblem",
+      "name": "True Damageの紋章",
+      "avg": 3.69,
+      "n": 4872
+     },
+     {
+      "id": "DA_Bodyguard19_Emblem",
+      "name": "ボディーガードの紋章",
+      "avg": 3.68,
+      "n": 1492
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 20,
+      "avg": 3.65,
+      "win": 55,
+      "n": 1626,
+      "units": [
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kennen19",
+        "name": "ケネン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "5",
+      "share": 31,
+      "avg": 3.84,
+      "win": 61,
+      "n": 2562,
+      "units": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kennen19",
+        "name": "ケネン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 9,
+       "avg": 3.61,
+       "win": 67,
+       "n": 717,
+       "units": [
+        {
+         "id": "DA_Ekko19",
+         "name": "エコー",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Evelynn19",
+         "name": "イブリン",
+         "cost": 3,
+         "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Kennen19",
+         "name": "ケネン",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Lillia19",
+         "name": "リリア",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Qiyana19",
+         "name": "キヤナ",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "6",
+      "share": 69,
+      "avg": 4.07,
+      "win": 67,
+      "n": 44684,
+      "units": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kennen19",
+        "name": "ケネン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 7,
+       "avg": 3.91,
+       "win": 68,
+       "n": 4627,
+       "units": [
+        {
+         "id": "DA_Ekko19",
+         "name": "エコー",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Evelynn19",
+         "name": "イブリン",
+         "cost": 3,
+         "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gragas19",
+         "name": "グラガス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Kennen19",
+         "name": "ケネン",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Lillia19",
+         "name": "リリア",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Qiyana19",
+         "name": "キヤナ",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "7",
+      "share": 57,
+      "avg": 3.42,
+      "win": 62,
+      "n": 26895,
+      "units": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kennen19",
+        "name": "ケネン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     }
+    ],
+    "finalLv": 8,
+    "finalAvgBoard": 4.07,
+    "overallAvg": 4.37,
+    "emblemUse": [
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "n": 16137,
+      "avg": 4.35,
+      "holders": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 4867,
+        "avg": 4.88
+       },
+       {
+        "id": "DA_Akali_TrueDamage19",
+        "name": "アカリ",
+        "cost": 5,
+        "unlock": "K/DA アカリを解除せずに320 「True Damage」アクセサリーを獲得する。",
+        "unlockLv": null,
+        "n": 2668,
+        "avg": 2.6
+       }
+      ]
+     },
+     {
+      "id": "DA_TrueDamage19_Emblem",
+      "name": "True Damageの紋章",
+      "n": 4872,
+      "avg": 3.69,
+      "holders": [
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null,
+        "n": 2097,
+        "avg": 3.88
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 839,
+        "avg": 3.08
+       }
+      ]
+     },
+     {
+      "id": "DA_KDA19_Emblem",
+      "name": "K/DAの紋章",
+      "n": 4176,
+      "avg": 4.06,
+      "holders": [
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2328,
+        "avg": 4.23
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 544,
+        "avg": 3.91
+       }
+      ]
+     },
+     {
+      "id": "DA_Bodyguard19_Emblem",
+      "name": "ボディーガードの紋章",
+      "n": 1492,
+      "avg": 3.68,
+      "holders": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 503,
+        "avg": 3.58
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 502,
+        "avg": 3.8
+       }
+      ]
+     },
+     {
+      "id": "TFT_Emblem_CHANGEME",
+      "name": "プロディジーの紋章",
+      "n": 1419,
+      "avg": 3.71,
+      "holders": [
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null,
+        "n": 323,
+        "avg": 4.26
+       },
+       {
+        "id": "DA_Aurora19",
+        "name": "オーロラ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 238,
+        "avg": 3.17
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_GoldCollector",
+      "name": "ゴールド コレクター",
+      "n": 6562,
+      "avg": 3.8,
+      "holders": [
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 6031,
+        "avg": 3.78
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 179,
+        "avg": 3.71
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_InfinityForce",
+      "name": "インフィニティ フォース",
+      "n": 1654,
+      "avg": 4.28,
+      "holders": [
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1114,
+        "avg": 4.39
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null,
+        "n": 300,
+        "avg": 4.4
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_Mittens",
+      "name": "ミトン",
+      "n": 1117,
+      "avg": 4.18,
+      "holders": [
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 898,
+        "avg": 4.2
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null,
+        "n": 112,
+        "avg": 4.25
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_LichBane",
+      "name": "リッチ ベイン",
+      "n": 927,
+      "avg": 4.17,
+      "holders": [
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null,
+        "n": 876,
+        "avg": 4.17
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_DeathsDefiance",
+      "name": "デス ディファイアンス",
+      "n": 894,
+      "avg": 4.43,
+      "holders": [
+       {
+        "id": "DA_Qiyana19",
+        "name": "キヤナ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 760,
+        "avg": 4.45
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 70,
+        "avg": 4.1
+       }
+      ]
+     }
+    ],
+    "augs": [
+     {
+      "id": "DA_19_RenegadeCrown",
+      "name": "反逆者のクラウン",
+      "rarity": "Prismatic",
+      "tier": "B",
+      "desc": "「反逆者の紋章」を1個、「ハンド オブ ジャスティス」を1個、キヤナを1体獲得する。"
+     },
+     {
+      "id": "DA_Renegade19_HighRolling",
+      "name": "ギャンブラー",
+      "rarity": "Gold",
+      "tier": "A",
+      "desc": "「反逆者」が敵をキルすると一定確率で戦利品がドロップする。クリティカル率に応じて出現率が上がる。戦利品の価値にもクリティカル判定があり、より多くの戦利品を獲得できる。キヤナを1体獲"
+     }
+    ],
+    "mtAugs": [
+     {
+      "id": "DA_Renegade19_HighRolling",
+      "name": "ギャンブラー",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "「反逆者」が敵をキルすると一定確率で戦利品がドロップする。クリティカル率に応じて出現率が上がる。戦利品の価値にもクリティカル判定があり、より多くの戦利品を獲得できる。キヤナを1体獲"
+     },
+     {
+      "id": "DA_Cloning",
+      "name": "クローン",
+      "rarity": "Prismatic",
+      "tier": "S",
+      "desc": "対人戦が終了するたびに、自分のボードにいるランダムなチャンピオンをもう1体獲得する。 異なるチャンピオンの数が体未満の場合、代わりにゴールドを獲得できる。"
+     }
+    ],
+    "plan": [
+     [
+      "ステージ2",
+      "キヤナ・ケネン・エコーに、イブリン・リリア・グラガスを混ぜて耐える。キヤナに物理アイテム(デスブレード・ナイト エッジ・ハンド オブ ジャスティス)、エコーにタンク用を先に作る。"
+     ],
+     [
+      "3-1〜",
+      "3-2でLv6にして止め、50ゴールドを超えた分でロール。キヤナ・サミーラ・ナサスを★3に。ステージ3で大負けしているのに利子を守って回さないのはやめる。サミーラは「クラシック」「反逆者」「トリックショット」の駒にアイテム2個で解放。"
+     ],
+     [
+      "4-5〜",
+      "Lv7、5-6でLv8。ドレイヴン・ブラウム・グレイブスを足す。"
+     ]
+    ],
+    "quit": "キヤナが★3にならない時は、ロールを止めてLv8に上げ、グレイブスに物理アイテムを移す。",
+    "cond": "",
+    "forms": [],
+    "fork": null,
+    "label": "反逆者型",
+    "boardStat": {
+     "n": 67,
+     "avg": 4.07
+    },
+    "typeOf": "430037"
+   }
+  },
+  {
    "retired": "2026-12-08",
    "asOf": "12/5〜12/8(約3日)",
    "comp": {
@@ -4665,6 +6179,4757 @@
     "cond": "",
     "forms": [],
     "fork": null
+   }
+  },
+  {
+   "retired": "2026-12-05",
+   "asOf": "12/1～12/4(約3日、プラチナ以上)",
+   "comp": {
+    "id": "430001",
+    "title": "K/DA アーリ(アルーン)",
+    "carry": {
+     "id": "DA_19_Ahri",
+     "name": "アーリ",
+     "cost": 4,
+     "unlock": "",
+     "unlockLv": null
+    },
+    "style": "fast8",
+    "styleLabel": "Lv8を急ぐ",
+    "stats": {
+     "n": 6521,
+     "avg": 4.32,
+     "top4": 54.2,
+     "win": 11.8
+    },
+    "pick": 7.3,
+    "statsGold": {
+     "n": 34972,
+     "avg": 4.07,
+     "top4": 59.0,
+     "win": 14.3
+    },
+    "board": [
+     {
+      "id": "DA_19_Ahri",
+      "name": "アーリ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     },
+     {
+      "id": "DA_Alune19",
+      "name": "アルーン",
+      "cost": 4,
+      "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+      "unlockLv": 7,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     },
+     {
+      "id": "DA_Garen19",
+      "name": "ガレン",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       }
+      ]
+     },
+     {
+      "id": "DA_KSante19",
+      "name": "カ・サンテ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Leona19",
+      "name": "レオナ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ]
+     },
+     {
+      "id": "DA_Malzahar19",
+      "name": "マルザハール",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Viego19",
+      "name": "ヴィエゴ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Yone19",
+      "name": "ヨネ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_Choreographer19",
+      "name": "コレオグラファー",
+      "n": 3,
+      "bp": 3
+     },
+     {
+      "id": "DA_Heartsteel19",
+      "name": "Heartsteel",
+      "n": 3,
+      "bp": 3
+     },
+     {
+      "id": "DA_Manager19",
+      "name": "マネージャー",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Prodigy19",
+      "name": "プロディジー",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Bodyguard19",
+      "name": "ボディーガード",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Mosher19",
+      "name": "スレイヤー",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_19_Ahri",
+       "name": "アーリ",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ],
+      "avg": 3.52,
+      "rec": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 3452,
+        "avg": 3.85,
+        "delta": -0.05,
+        "pick": 15
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 2804,
+        "avg": 3.83,
+        "delta": -0.07,
+        "pick": 13
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ",
+        "n": 1483,
+        "avg": 3.67,
+        "delta": -0.23,
+        "pick": 15
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 820,
+        "avg": 3.91,
+        "delta": 0.02,
+        "pick": 18
+       },
+       {
+        "id": "DA_NashorsTooth",
+        "name": "ナッシャー トゥース",
+        "n": 649,
+        "avg": 3.85,
+        "delta": -0.05,
+        "pick": 16
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 603,
+        "avg": 3.89,
+        "delta": -0.01,
+        "pick": 12
+       },
+       {
+        "id": "DA_ArchangelsStaff",
+        "name": "アークエンジェル スタッフ",
+        "n": 420,
+        "avg": 3.9,
+        "delta": 0.0,
+        "pick": 11
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ",
+        "n": 261,
+        "avg": 4.7,
+        "delta": 0.8,
+        "pick": 3
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Garen19",
+       "name": "ガレン",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       }
+      ],
+      "avg": 3.21,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 3160,
+        "avg": 3.9,
+        "delta": 0.02,
+        "pick": 15
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 2749,
+        "avg": 3.58,
+        "delta": -0.3,
+        "pick": 21
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 739,
+        "avg": 3.83,
+        "delta": -0.05,
+        "pick": 9
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 601,
+        "avg": 3.84,
+        "delta": -0.04,
+        "pick": 11
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 387,
+        "avg": 4.05,
+        "delta": 0.18,
+        "pick": 9
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 313,
+        "avg": 4.01,
+        "delta": 0.13,
+        "pick": 8
+       },
+       {
+        "id": "DA_SteadfastHeart",
+        "name": "揺るがぬ心",
+        "n": 245,
+        "avg": 3.88,
+        "delta": 0.01,
+        "pick": 8
+       },
+       {
+        "id": "DA_DragonsClaw",
+        "name": "ドラゴン クロウ",
+        "n": 232,
+        "avg": 3.78,
+        "delta": -0.09,
+        "pick": 8
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Alune19",
+       "name": "アルーン",
+       "cost": 4,
+       "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ],
+      "avg": 3.31,
+      "rec": [
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 1794,
+        "avg": 3.86,
+        "delta": 0.01,
+        "pick": 8
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン",
+        "n": 1685,
+        "avg": 3.62,
+        "delta": -0.24,
+        "pick": 20
+       },
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 1472,
+        "avg": 3.98,
+        "delta": 0.12,
+        "pick": 7
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ",
+        "n": 1208,
+        "avg": 3.72,
+        "delta": -0.13,
+        "pick": 16
+       },
+       {
+        "id": "DA_RedBuff",
+        "name": "レッドバフ",
+        "n": 742,
+        "avg": 3.85,
+        "delta": -0.01,
+        "pick": 16
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 549,
+        "avg": 3.73,
+        "delta": -0.12,
+        "pick": 10
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ",
+        "n": 543,
+        "avg": 3.92,
+        "delta": 0.06,
+        "pick": 6
+       },
+       {
+        "id": "DA_AdaptiveHelm",
+        "name": "アダプティブ ヘルム",
+        "n": 380,
+        "avg": 3.55,
+        "delta": -0.31,
+        "pick": 9
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Leona19",
+       "name": "レオナ",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ],
+      "avg": 3.64,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 1248,
+        "avg": 4.01,
+        "delta": 0.14,
+        "pick": 6
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 596,
+        "avg": 3.81,
+        "delta": -0.07,
+        "pick": 8
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 491,
+        "avg": 3.75,
+        "delta": -0.12,
+        "pick": 9
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 424,
+        "avg": 3.59,
+        "delta": -0.28,
+        "pick": 10
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 389,
+        "avg": 3.45,
+        "delta": -0.42,
+        "pick": 10
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 288,
+        "avg": 3.7,
+        "delta": -0.17,
+        "pick": 9
+       },
+       {
+        "id": "DA_DragonsClaw",
+        "name": "ドラゴン クロウ",
+        "n": 283,
+        "avg": 3.75,
+        "delta": -0.13,
+        "pick": 9
+       },
+       {
+        "id": "DA_SteadfastHeart",
+        "name": "揺るがぬ心",
+        "n": 279,
+        "avg": 3.87,
+        "delta": 0.0,
+        "pick": 10
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "ムダニ デカイ ロッド",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_SparringGloves",
+      "name": "スパーリング グローブ",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "女神の涙",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_ChainVest",
+      "name": "チェイン ベスト",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_NegatronCloak",
+      "name": "ネガトロン クローク",
+      "n": 1
+     }
+    ],
+    "placement": {
+     "DA_19_Ahri": 7,
+     "DA_Malzahar19": 6,
+     "DA_Garen19": 26,
+     "DA_Alune19": 5,
+     "DA_KSante19": 24,
+     "DA_Leona19": 25,
+     "DA_Yone19": 4,
+     "DA_Viego19": 3
+    },
+    "plannerCode": "023e93ee40141141241843943e000000TFTSet19",
+    "progressItems": [
+     {
+      "holder": {
+       "id": "DA_Neeko19",
+       "name": "ニーコ",
+       "cost": 1,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_19_Ahri",
+       "name": "アーリ",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Gragas19",
+       "name": "グラガス",
+       "cost": 2,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Garen19",
+       "name": "ガレン",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Neeko19",
+       "name": "ニーコ",
+       "cost": 1,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Alune19",
+       "name": "アルーン",
+       "cost": 4,
+       "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     }
+    ],
+    "variants": [
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yone19",
+        "name": "ヨネ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_DrMundo19"
+      ],
+      "drop": [
+       "DA_Viego19"
+      ],
+      "avg": 5.36,
+      "n": 382
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Nidalee19",
+        "name": "ニダリー",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yone19",
+        "name": "ヨネ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Nidalee19"
+      ],
+      "drop": [
+       "DA_Viego19"
+      ],
+      "avg": 4.96,
+      "n": 244
+     },
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Nidalee19",
+        "name": "ニダリー",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yone19",
+        "name": "ヨネ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_DrMundo19",
+       "DA_Nidalee19"
+      ],
+      "drop": [
+       "DA_Viego19"
+      ],
+      "avg": 2.6,
+      "n": 922
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Ekko19",
+      "name": "エコー",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Ezreal19",
+      "name": "エズリアル",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Gragas19",
+      "name": "グラガス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_KSante19",
+      "name": "カ・サンテ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Lillia19",
+      "name": "リリア",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Neeko19",
+      "name": "ニーコ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "",
+    "levels": [
+     [
+      4,
+      "2-2"
+     ],
+     [
+      5,
+      "2-5"
+     ],
+     [
+      6,
+      "3-2"
+     ],
+     [
+      7,
+      "3-6"
+     ],
+     [
+      8,
+      "4-2"
+     ],
+     [
+      9,
+      "6-1"
+     ]
+    ],
+    "rollLevel": "8",
+    "emblems": [
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "avg": 3.53,
+      "n": 1289
+     },
+     {
+      "id": "DA_Choreographer19_Emblem",
+      "name": "コレオグラファーの紋章",
+      "avg": 3.61,
+      "n": 1076
+     },
+     {
+      "id": "DA_KDA19_Emblem",
+      "name": "K/DAの紋章",
+      "avg": 3.81,
+      "n": 860
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 27,
+      "avg": 3.97,
+      "win": 44,
+      "n": 203,
+      "units": [
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "5",
+      "share": 30,
+      "avg": 3.89,
+      "win": 55,
+      "n": 160,
+      "units": [
+       {
+        "id": "DA_Ezreal19",
+        "name": "エズリアル",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kennen19",
+        "name": "ケネン",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "6",
+      "share": 32,
+      "avg": 4.14,
+      "win": 51,
+      "n": 134,
+      "units": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ezreal19",
+        "name": "エズリアル",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "7",
+      "share": 17,
+      "avg": 4.74,
+      "win": 58,
+      "n": 78,
+      "units": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Viego19",
+        "name": "ヴィエゴ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     }
+    ],
+    "finalLv": 8,
+    "finalAvgBoard": 4.62,
+    "overallAvg": 3.95,
+    "emblemUse": [
+     {
+      "id": "TFT_Emblem_CHANGEME",
+      "name": "プロディジーの紋章",
+      "n": 1711,
+      "avg": 3.75,
+      "holders": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 193,
+        "avg": 4.04
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 54,
+        "avg": 3.83
+       }
+      ]
+     },
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "n": 1289,
+      "avg": 3.53,
+      "holders": [
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 73,
+        "avg": 3.64
+       },
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 67,
+        "avg": 3.45
+       }
+      ]
+     },
+     {
+      "id": "DA_Choreographer19_Emblem",
+      "name": "コレオグラファーの紋章",
+      "n": 1076,
+      "avg": 3.61,
+      "holders": [
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 90,
+        "avg": 3.53
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 52,
+        "avg": 3.1
+       }
+      ]
+     },
+     {
+      "id": "DA_KDA19_Emblem",
+      "name": "K/DAの紋章",
+      "n": 860,
+      "avg": 3.81,
+      "holders": [
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 68,
+        "avg": 4.24
+       },
+       {
+        "id": "DA_Yone19",
+        "name": "ヨネ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 25,
+        "avg": 3.8
+       }
+      ]
+     },
+     {
+      "id": "DA_Heartsteel19_Emblem",
+      "name": "Heartsteelの紋章",
+      "n": 715,
+      "avg": 3.94,
+      "holders": [
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 56,
+        "avg": 3.52
+       },
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 35,
+        "avg": 4.26
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "モーグル メイル",
+      "n": 485,
+      "avg": 3.71,
+      "holders": [
+       {
+        "id": "DA_Garen19",
+        "name": "ガレン",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 76,
+        "avg": 3.66
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 34,
+        "avg": 4.32
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_Dawncore",
+      "name": "ドーンコア",
+      "n": 257,
+      "avg": 3.8,
+      "holders": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 58,
+        "avg": 3.45
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 9,
+        "avg": 4.78
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_Manazane",
+      "name": "マナザネ",
+      "n": 221,
+      "avg": 3.69,
+      "holders": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 44,
+        "avg": 3.61
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 14,
+        "avg": 4.5
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_BlightingJewel",
+      "name": "枯死の宝石",
+      "n": 194,
+      "avg": 3.52,
+      "holders": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 18,
+        "avg": 2.78
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 14,
+        "avg": 4.21
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_LichBane",
+      "name": "リッチ ベイン",
+      "n": 154,
+      "avg": 3.82,
+      "holders": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 35,
+        "avg": 3.49
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 5,
+        "avg": 4.4
+       }
+      ]
+     }
+    ],
+    "augs": [
+     {
+      "id": "DA_Augment19_Manager_StakeholderMeeting",
+      "name": "ステークホルダー管理",
+      "rarity": "Gold",
+      "tier": "A",
+      "desc": "「マネージャー」のマスが2つ増える。「マネージャー」のマスに配置された「マネージャー」は、最大体力が増加し、さらにマスのボーナスが増加する。ラウンドでレオナ1体と「プロディジー」チ"
+     }
+    ],
+    "plan": "序盤はK/DA(イブリン・グラガス・リリア・ニーコ)やエズリアルで耐える。Lv7でアルーン解放(Heartsteelかプロディジーを4種類: カ・サンテ・ヨネ・マルザハールなど)。4-2でLv8にしてロールし、アーリ★2。前衛はガレン・レオナ・カ・サンテ。アルーンにも魔法アイテム。",
+    "quit": "アルーンが解放できない時は、スウェイン・ガリオ・メルを入れてメルにも魔法アイテムを持たせる(MetaTFTでは別の構成で平均4.47)。19.1b(12/3)でアーリは弱くなった。",
+    "cond": "",
+    "forms": [],
+    "fork": null,
+    "auto": false,
+    "mtAugs": []
+   }
+  },
+  {
+   "retired": "2026-12-05",
+   "asOf": "12/1～12/4(約3日、プラチナ以上)",
+   "comp": {
+    "id": "430011",
+    "title": "プロディジー マルザハール",
+    "carry": {
+     "id": "DA_Malzahar19",
+     "name": "マルザハール",
+     "cost": 3,
+     "unlock": "",
+     "unlockLv": null
+    },
+    "style": "reroll7",
+    "styleLabel": "リロール(Lv7)",
+    "stats": {
+     "n": 1878,
+     "avg": 4.41,
+     "top4": 51.9,
+     "win": 13.0
+    },
+    "pick": 2.1,
+    "statsGold": {
+     "n": 19113,
+     "avg": 4.41,
+     "top4": 51.6,
+     "win": 11.4
+    },
+    "board": [
+     {
+      "id": "DA_Alune19",
+      "name": "アルーン",
+      "cost": 4,
+      "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+      "unlockLv": 7,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ]
+     },
+     {
+      "id": "DA_BaronNashor19",
+      "name": "バロンナッシャー",
+      "cost": 7,
+      "unlock": "「バロン」アンサンブルのメンバー5人を全員集める。 / 味方の最も強いマルザハールで60000のダメージを与える。",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Braum19",
+      "name": "ブラウム",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ]
+     },
+     {
+      "id": "DA_Ekko19",
+      "name": "エコー",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Lux19",
+      "name": "ラックス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Malzahar19",
+      "name": "マルザハール",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_HextechGunblade",
+        "name": "ヘクステック ガンブレード"
+       },
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ]
+     },
+     {
+      "id": "DA_Neeko19",
+      "name": "ニーコ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_Prodigy19",
+      "name": "プロディジー",
+      "n": 5,
+      "bp": 5
+     },
+     {
+      "id": "DA_Juggernaut19",
+      "name": "ジャガーノート",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_Malzahar19",
+       "name": "マルザハール",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_HextechGunblade",
+        "name": "ヘクステック ガンブレード"
+       },
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ],
+      "avg": 3.7,
+      "rec": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 1594,
+        "avg": 3.99,
+        "delta": -0.1,
+        "pick": 6
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 885,
+        "avg": 3.87,
+        "delta": -0.23,
+        "pick": 6
+       },
+       {
+        "id": "DA_HextechGunblade",
+        "name": "ヘクステック ガンブレード",
+        "n": 768,
+        "avg": 3.9,
+        "delta": -0.2,
+        "pick": 4
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ",
+        "n": 716,
+        "avg": 3.73,
+        "delta": -0.37,
+        "pick": 6
+       },
+       {
+        "id": "DA_ArchangelsStaff",
+        "name": "アークエンジェル スタッフ",
+        "n": 435,
+        "avg": 3.94,
+        "delta": -0.15,
+        "pick": 5
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 336,
+        "avg": 4.01,
+        "delta": -0.08,
+        "pick": 4
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 186,
+        "avg": 4.74,
+        "delta": 0.65,
+        "pick": 1
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 163,
+        "avg": 3.89,
+        "delta": -0.21,
+        "pick": 2
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Ekko19",
+       "name": "エコー",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ],
+      "avg": 3.51,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 967,
+        "avg": 4.07,
+        "delta": -0.03,
+        "pick": 3
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 452,
+        "avg": 3.86,
+        "delta": -0.23,
+        "pick": 3
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 384,
+        "avg": 4.16,
+        "delta": 0.07,
+        "pick": 3
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 342,
+        "avg": 3.61,
+        "delta": -0.49,
+        "pick": 4
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 239,
+        "avg": 3.72,
+        "delta": -0.37,
+        "pick": 3
+       },
+       {
+        "id": "DA_DragonsClaw",
+        "name": "ドラゴン クロウ",
+        "n": 168,
+        "avg": 3.73,
+        "delta": -0.36,
+        "pick": 3
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 125,
+        "avg": 4.25,
+        "delta": 0.15,
+        "pick": 3
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 114,
+        "avg": 3.59,
+        "delta": -0.51,
+        "pick": 1
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Alune19",
+       "name": "アルーン",
+       "cost": 4,
+       "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ],
+      "avg": 3.38,
+      "rec": [
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ",
+        "n": 563,
+        "avg": 3.69,
+        "delta": -0.28,
+        "pick": 4
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 520,
+        "avg": 3.84,
+        "delta": -0.13,
+        "pick": 4
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン",
+        "n": 513,
+        "avg": 3.58,
+        "delta": -0.39,
+        "pick": 5
+       },
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 300,
+        "avg": 3.82,
+        "delta": -0.16,
+        "pick": 1
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 242,
+        "avg": 3.77,
+        "delta": -0.2,
+        "pick": 4
+       },
+       {
+        "id": "DA_RedBuff",
+        "name": "レッドバフ",
+        "n": 242,
+        "avg": 3.67,
+        "delta": -0.3,
+        "pick": 5
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 206,
+        "avg": 4.21,
+        "delta": 0.24,
+        "pick": 2
+       },
+       {
+        "id": "DA_HextechGunblade",
+        "name": "ヘクステック ガンブレード",
+        "n": 175,
+        "avg": 3.46,
+        "delta": -0.52,
+        "pick": 1
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Braum19",
+       "name": "ブラウム",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ],
+      "avg": 3.84,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 327,
+        "avg": 3.89,
+        "delta": -0.19,
+        "pick": 1
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 160,
+        "avg": 3.92,
+        "delta": -0.16,
+        "pick": 1
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 154,
+        "avg": 3.66,
+        "delta": -0.42,
+        "pick": 1
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 113,
+        "avg": 3.52,
+        "delta": -0.56,
+        "pick": 2
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 112,
+        "avg": 3.67,
+        "delta": -0.41,
+        "pick": 1
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "ムダニ デカイ ロッド",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_SparringGloves",
+      "name": "スパーリング グローブ",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_ChainVest",
+      "name": "チェイン ベスト",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_NegatronCloak",
+      "name": "ネガトロン クローク",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "女神の涙",
+      "n": 1
+     }
+    ],
+    "placement": {
+     "DA_Malzahar19": 1,
+     "DA_Ekko19": 25,
+     "DA_Lux19": 3,
+     "DA_Neeko19": 4,
+     "DA_Braum19": 26,
+     "DA_Alune19": 6,
+     "DA_BaronNashor19": 11
+    },
+    "plannerCode": "023ee3f53f63fc41741841c000000000TFTSet19",
+    "progressItems": [
+     {
+      "holder": {
+       "id": "DA_Malzahar19",
+       "name": "マルザハール",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Malzahar19",
+       "name": "マルザハール",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_HextechGunblade",
+        "name": "ヘクステック ガンブレード"
+       },
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Ekko19",
+       "name": "エコー",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Ekko19",
+       "name": "エコー",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Lux19",
+       "name": "ラックス",
+       "cost": 2,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Alune19",
+       "name": "アルーン",
+       "cost": 4,
+       "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ]
+     }
+    ],
+    "variants": [
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Braum19",
+        "name": "ブラウム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lux19",
+        "name": "ラックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Amumu19",
+       "DA_Leona19"
+      ],
+      "drop": [
+       "DA_BaronNashor19"
+      ],
+      "avg": 3.19,
+      "n": 997
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Braum19",
+        "name": "ブラウム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lux19",
+        "name": "ラックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Amumu19",
+       "DA_DrMundo19"
+      ],
+      "drop": [
+       "DA_BaronNashor19"
+      ],
+      "avg": 3.48,
+      "n": 643
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Braum19",
+        "name": "ブラウム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lux19",
+        "name": "ラックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_DrMundo19",
+       "DA_Leona19"
+      ],
+      "drop": [
+       "DA_BaronNashor19"
+      ],
+      "avg": 3.44,
+      "n": 261
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Amumu19",
+      "name": "アムム",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Braum19",
+      "name": "ブラウム",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Ekko19",
+      "name": "エコー",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Lux19",
+      "name": "ラックス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Malzahar19",
+      "name": "マルザハール",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Neeko19",
+      "name": "ニーコ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "",
+    "levels": [
+     [
+      4,
+      "2-2"
+     ],
+     [
+      5,
+      "3-1"
+     ],
+     [
+      6,
+      "3-2"
+     ],
+     [
+      7,
+      "3-6"
+     ],
+     [
+      8,
+      "5-6"
+     ],
+     [
+      9,
+      "7-1"
+     ]
+    ],
+    "rollLevel": "7",
+    "emblems": [
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "avg": 3.57,
+      "n": 788
+     },
+     {
+      "id": "DA_IllBeats19_Emblem",
+      "name": "ILLBEATSの紋章",
+      "avg": 3.63,
+      "n": 610
+     },
+     {
+      "id": "DA_Juggernaut19_Emblem",
+      "name": "ジャガーノートの紋章",
+      "avg": 3.6,
+      "n": 491
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 23,
+      "avg": 3.37,
+      "win": 56,
+      "n": 372,
+      "units": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lux19",
+        "name": "ラックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "5",
+      "share": 46,
+      "avg": 3.79,
+      "win": 65,
+      "n": 1001,
+      "units": [
+       {
+        "id": "DA_Braum19",
+        "name": "ブラウム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lux19",
+        "name": "ラックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 8,
+       "avg": 3.04,
+       "win": 75,
+       "n": 164,
+       "units": [
+        {
+         "id": "DA_Annie19",
+         "name": "アニー",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Ekko19",
+         "name": "エコー",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Lux19",
+         "name": "ラックス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Malzahar19",
+         "name": "マルザハール",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Neeko19",
+         "name": "ニーコ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "6",
+      "share": 51,
+      "avg": 3.73,
+      "win": 62,
+      "n": 1029,
+      "units": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Braum19",
+        "name": "ブラウム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lux19",
+        "name": "ラックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 10,
+       "avg": 3.38,
+       "win": 63,
+       "n": 211,
+       "units": [
+        {
+         "id": "DA_Braum19",
+         "name": "ブラウム",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Ekko19",
+         "name": "エコー",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gragas19",
+         "name": "グラガス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Lux19",
+         "name": "ラックス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Malzahar19",
+         "name": "マルザハール",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Neeko19",
+         "name": "ニーコ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "7",
+      "share": 64,
+      "avg": 3.65,
+      "win": 66,
+      "n": 16531,
+      "units": [
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Braum19",
+        "name": "ブラウム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lux19",
+        "name": "ラックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 11,
+       "avg": 3.46,
+       "win": 66,
+       "n": 2940,
+       "units": [
+        {
+         "id": "DA_Alune19",
+         "name": "アルーン",
+         "cost": 4,
+         "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+         "unlockLv": 7
+        },
+        {
+         "id": "DA_Braum19",
+         "name": "ブラウム",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Ekko19",
+         "name": "エコー",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Leona19",
+         "name": "レオナ",
+         "cost": 4,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Lux19",
+         "name": "ラックス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Malzahar19",
+         "name": "マルザハール",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Neeko19",
+         "name": "ニーコ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     }
+    ],
+    "finalLv": 8,
+    "finalAvgBoard": 2.75,
+    "overallAvg": 4.1,
+    "emblemUse": [
+     {
+      "id": "TFT_Emblem_CHANGEME",
+      "name": "プロディジーの紋章",
+      "n": 4805,
+      "avg": 3.6,
+      "holders": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 188,
+        "avg": 3.38
+       },
+       {
+        "id": "DA_BaronNashor19",
+        "name": "バロンナッシャー",
+        "cost": 7,
+        "unlock": "「バロン」アンサンブルのメンバー5人を全員集める。 / 味方の最も強いマルザハールで60000のダメージを与える。",
+        "unlockLv": null,
+        "n": 59,
+        "avg": 2.12
+       }
+      ]
+     },
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "n": 788,
+      "avg": 3.57,
+      "holders": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 23,
+        "avg": 2.96
+       },
+       {
+        "id": "DA_Braum19",
+        "name": "ブラウム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 11,
+        "avg": 3.64
+       }
+      ]
+     },
+     {
+      "id": "DA_IllBeats19_Emblem",
+      "name": "ILLBEATSの紋章",
+      "n": 610,
+      "avg": 3.63,
+      "holders": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 19,
+        "avg": 4.37
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 11,
+        "avg": 4.18
+       }
+      ]
+     },
+     {
+      "id": "DA_Juggernaut19_Emblem",
+      "name": "ジャガーノートの紋章",
+      "n": 491,
+      "avg": 3.6,
+      "holders": [
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 14,
+        "avg": 3.21
+       },
+       {
+        "id": "DA_BaronNashor19",
+        "name": "バロンナッシャー",
+        "cost": 7,
+        "unlock": "「バロン」アンサンブルのメンバー5人を全員集める。 / 味方の最も強いマルザハールで60000のダメージを与える。",
+        "unlockLv": null,
+        "n": 8,
+        "avg": 2.25
+       }
+      ]
+     },
+     {
+      "id": "DA_Heartsteel19_Emblem",
+      "name": "Heartsteelの紋章",
+      "n": 416,
+      "avg": 3.98,
+      "holders": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 12,
+        "avg": 3.67
+       },
+       {
+        "id": "DA_Braum19",
+        "name": "ブラウム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 5,
+        "avg": 4.8
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "モーグル メイル",
+      "n": 993,
+      "avg": 3.9,
+      "holders": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 36,
+        "avg": 3.75
+       },
+       {
+        "id": "DA_Amumu19",
+        "name": "アムム",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 28,
+        "avg": 3.57
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_BlightingJewel",
+      "name": "枯死の宝石",
+      "n": 391,
+      "avg": 4.32,
+      "holders": [
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 29,
+        "avg": 4.72
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 2,
+        "avg": 3.5
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_Dawncore",
+      "name": "ドーンコア",
+      "n": 380,
+      "avg": 4.36,
+      "holders": [
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 12,
+        "avg": 4
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 7,
+        "avg": 3.57
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_Manazane",
+      "name": "マナザネ",
+      "n": 327,
+      "avg": 4.16,
+      "holders": [
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 10,
+        "avg": 4.6
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 7,
+        "avg": 4
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_EternalPact",
+      "name": "不滅の協定",
+      "n": 296,
+      "avg": 3.86,
+      "holders": [
+       {
+        "id": "DA_Malzahar19",
+        "name": "マルザハール",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 16,
+        "avg": 3.62
+       },
+       {
+        "id": "DA_Alune19",
+        "name": "アルーン",
+        "cost": 4,
+        "unlock": "4体の異なる「Heartsteel」または「プロディジー」のチャンピオン。",
+        "unlockLv": 7,
+        "n": 5,
+        "avg": 4.6
+       }
+      ]
+     }
+    ],
+    "augs": [],
+    "plan": "Lv7で止めてロールし、エコー・マルザハールを★3。序盤はエコー・ラックス・マルザハール・ニーコ(プロディジー)とブラウム。プロディジーかHeartsteelを4種類でアルーン解放(Lv7以上)。バロンナッシャーは、バロンの仲間5体を集めるか、マルザハールで60000ダメージを与えると解放。",
+    "quit": "マルザハールが★3にならない時は、ロールを止めてLv8へ上げ、アルーンとバロンで固める。",
+    "cond": "",
+    "forms": [],
+    "fork": null,
+    "auto": false,
+    "mtAugs": []
+   }
+  },
+  {
+   "retired": "2026-12-05",
+   "asOf": "12/1～12/4(約3日、プラチナ以上)",
+   "comp": {
+    "id": "430009",
+    "title": "ビーチポップ タリヤ",
+    "carry": {
+     "id": "DA_Taliyah19",
+     "name": "タリヤ",
+     "cost": 5,
+     "unlock": "戦闘開始時、各コストのチャンピオンを1体ずつ「ビーチポップ」のマスに配置する。",
+     "unlockLv": null
+    },
+    "style": "fast9",
+    "styleLabel": "Lv9を急ぐ",
+    "stats": {
+     "n": 3181,
+     "avg": 4.51,
+     "top4": 51.3,
+     "win": 7.9
+    },
+    "pick": 3.6,
+    "statsGold": {
+     "n": 23222,
+     "avg": 4.37,
+     "top4": 53.7,
+     "win": 9.8
+    },
+    "board": [
+     {
+      "id": "DA_Graves19",
+      "name": "グレイブス",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ]
+     },
+     {
+      "id": "DA_Illaoi19",
+      "name": "イラオイ",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Renekton19",
+      "name": "レネクトン",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Syndra19",
+      "name": "シンドラ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     },
+     {
+      "id": "DA_Taliyah19",
+      "name": "タリヤ",
+      "cost": 5,
+      "unlock": "戦闘開始時、各コストのチャンピオンを1体ずつ「ビーチポップ」のマスに配置する。",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     },
+     {
+      "id": "DA_Taric19",
+      "name": "タリック",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Yuumi19",
+      "name": "ユーミ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_Oceansong19_Emblem",
+        "name": "ビーチポップの紋章"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Zac19",
+      "name": "ザック",
+      "cost": 4,
+      "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+      "unlockLv": 7,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ]
+     },
+     {
+      "id": "DA_Zoe19",
+      "name": "ゾーイ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_Illbeats19",
+      "name": "ILLBEATS",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Frontman19",
+      "name": "フロントマン",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Encore19",
+      "name": "アンコール",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Juggernaut19",
+      "name": "ジャガーノート",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_Zac19",
+       "name": "ザック",
+       "cost": 4,
+       "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ],
+      "avg": 3.48,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 1952,
+        "avg": 3.92,
+        "delta": 0.03,
+        "pick": 7
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 1081,
+        "avg": 3.8,
+        "delta": -0.09,
+        "pick": 6
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 801,
+        "avg": 3.85,
+        "delta": -0.04,
+        "pick": 7
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 552,
+        "avg": 4.05,
+        "delta": 0.16,
+        "pick": 9
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 331,
+        "avg": 3.79,
+        "delta": -0.1,
+        "pick": 4
+       },
+       {
+        "id": "DA_DragonsClaw",
+        "name": "ドラゴン クロウ",
+        "n": 316,
+        "avg": 3.78,
+        "delta": -0.11,
+        "pick": 6
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 276,
+        "avg": 3.92,
+        "delta": 0.03,
+        "pick": 6
+       },
+       {
+        "id": "DA_SteadfastHeart",
+        "name": "揺るがぬ心",
+        "n": 198,
+        "avg": 3.76,
+        "delta": -0.13,
+        "pick": 6
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Taliyah19",
+       "name": "タリヤ",
+       "cost": 5,
+       "unlock": "戦闘開始時、各コストのチャンピオンを1体ずつ「ビーチポップ」のマスに配置する。",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ],
+      "avg": 3.35,
+      "rec": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 1242,
+        "avg": 3.65,
+        "delta": -0.04,
+        "pick": 6
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 1032,
+        "avg": 3.76,
+        "delta": 0.07,
+        "pick": 6
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ",
+        "n": 715,
+        "avg": 3.39,
+        "delta": -0.3,
+        "pick": 6
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 391,
+        "avg": 3.44,
+        "delta": -0.24,
+        "pick": 5
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ",
+        "n": 347,
+        "avg": 3.88,
+        "delta": 0.19,
+        "pick": 3
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン",
+        "n": 306,
+        "avg": 4.19,
+        "delta": 0.5,
+        "pick": 4
+       },
+       {
+        "id": "DA_ArchangelsStaff",
+        "name": "アークエンジェル スタッフ",
+        "n": 240,
+        "avg": 3.1,
+        "delta": -0.58,
+        "pick": 4
+       },
+       {
+        "id": "DA_NashorsTooth",
+        "name": "ナッシャー トゥース",
+        "n": 217,
+        "avg": 3.56,
+        "delta": -0.13,
+        "pick": 5
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Yuumi19",
+       "name": "ユーミ",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_Oceansong19_Emblem",
+        "name": "ビーチポップの紋章"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ],
+      "avg": 3.02,
+      "rec": [
+       {
+        "id": "DA_Oceansong19_Emblem",
+        "name": "ビーチポップの紋章",
+        "n": 706,
+        "avg": 3.97,
+        "delta": 0.1,
+        "pick": 5
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ",
+        "n": 562,
+        "avg": 3.45,
+        "delta": -0.42,
+        "pick": 5
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン",
+        "n": 426,
+        "avg": 3.68,
+        "delta": -0.19,
+        "pick": 5
+       },
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 274,
+        "avg": 4.41,
+        "delta": 0.53,
+        "pick": 1
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 167,
+        "avg": 4.02,
+        "delta": 0.14,
+        "pick": 1
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ",
+        "n": 136,
+        "avg": 4.04,
+        "delta": 0.16,
+        "pick": 1
+       },
+       {
+        "id": "DA_RedBuff",
+        "name": "レッドバフ",
+        "n": 125,
+        "avg": 3.59,
+        "delta": -0.28,
+        "pick": 3
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 124,
+        "avg": 3.98,
+        "delta": 0.11,
+        "pick": 2
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Graves19",
+       "name": "グレイブス",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ],
+      "avg": 4.03,
+      "rec": [
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 859,
+        "avg": 3.86,
+        "delta": -0.02,
+        "pick": 8
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 789,
+        "avg": 3.9,
+        "delta": 0.02,
+        "pick": 7
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー",
+        "n": 582,
+        "avg": 4.03,
+        "delta": 0.16,
+        "pick": 6
+       },
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター",
+        "n": 565,
+        "avg": 3.84,
+        "delta": -0.04,
+        "pick": 5
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ",
+        "n": 480,
+        "avg": 3.85,
+        "delta": -0.03,
+        "pick": 6
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い",
+        "n": 426,
+        "avg": 3.88,
+        "delta": 0.0,
+        "pick": 6
+       },
+       {
+        "id": "DA_Quicksilver",
+        "name": "クイックシルバー",
+        "n": 382,
+        "avg": 4.26,
+        "delta": 0.38,
+        "pick": 8
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 318,
+        "avg": 3.96,
+        "delta": 0.08,
+        "pick": 5
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "ムダニ デカイ ロッド",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "女神の涙",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_ChainVest",
+      "name": "チェイン ベスト",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_NegatronCloak",
+      "name": "ネガトロン クローク",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_SparringGloves",
+      "name": "スパーリング グローブ",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 1
+     }
+    ],
+    "placement": {
+     "DA_Zac19": 25,
+     "DA_Taliyah19": 1,
+     "DA_Yuumi19": 2,
+     "DA_Graves19": 10,
+     "DA_Syndra19": 8,
+     "DA_Renekton19": 16,
+     "DA_Illaoi19": 18,
+     "DA_Taric19": 24,
+     "DA_Zoe19": 3
+    },
+    "plannerCode": "0244940542442e42f430441442445000TFTSet19",
+    "progressItems": [
+     {
+      "holder": {
+       "id": "DA_Renekton19",
+       "name": "レネクトン",
+       "cost": 2,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Zac19",
+       "name": "ザック",
+       "cost": 4,
+       "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Syndra19",
+       "name": "シンドラ",
+       "cost": 3,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Taliyah19",
+       "name": "タリヤ",
+       "cost": 5,
+       "unlock": "戦闘開始時、各コストのチャンピオンを1体ずつ「ビーチポップ」のマスに配置する。",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Zoe19",
+       "name": "ゾーイ",
+       "cost": 1,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Yuumi19",
+       "name": "ユーミ",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_Oceansong19_Emblem",
+        "name": "ビーチポップの紋章"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ]
+     }
+    ],
+    "variants": [
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Illaoi19",
+        "name": "イラオイ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Syndra19",
+        "name": "シンドラ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taliyah19",
+        "name": "タリヤ",
+        "cost": 5,
+        "unlock": "戦闘開始時、各コストのチャンピオンを1体ずつ「ビーチポップ」のマスに配置する。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yuumi19",
+        "name": "ユーミ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7
+       }
+      ],
+      "add": [
+       "DA_Pyke19"
+      ],
+      "drop": [
+       "DA_Zoe19"
+      ],
+      "avg": 3.07,
+      "n": 1799
+     },
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Illaoi19",
+        "name": "イラオイ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Rell19",
+        "name": "レル",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taliyah19",
+        "name": "タリヤ",
+        "cost": 5,
+        "unlock": "戦闘開始時、各コストのチャンピオンを1体ずつ「ビーチポップ」のマスに配置する。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yuumi19",
+        "name": "ユーミ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7
+       }
+      ],
+      "add": [
+       "DA_Pyke19",
+       "DA_Rell19"
+      ],
+      "drop": [
+       "DA_Syndra19",
+       "DA_Zoe19"
+      ],
+      "avg": 3.3,
+      "n": 227
+     },
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Ashe19",
+        "name": "アッシュ",
+        "cost": 2,
+        "unlock": "アイテムを2個装備した「ビーチポップ」チャンピオン1体。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Illaoi19",
+        "name": "イラオイ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Syndra19",
+        "name": "シンドラ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taliyah19",
+        "name": "タリヤ",
+        "cost": 5,
+        "unlock": "戦闘開始時、各コストのチャンピオンを1体ずつ「ビーチポップ」のマスに配置する。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yuumi19",
+        "name": "ユーミ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7
+       }
+      ],
+      "add": [
+       "DA_Ashe19"
+      ],
+      "drop": [
+       "DA_Zoe19"
+      ],
+      "avg": 3.58,
+      "n": 211
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Ashe19",
+      "name": "アッシュ",
+      "cost": 2,
+      "unlock": "アイテムを2個装備した「ビーチポップ」チャンピオン1体。",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Illaoi19",
+      "name": "イラオイ",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Renekton19",
+      "name": "レネクトン",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Syndra19",
+      "name": "シンドラ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Taric19",
+      "name": "タリック",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Zoe19",
+      "name": "ゾーイ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "",
+    "levels": [
+     [
+      5,
+      "2-5"
+     ],
+     [
+      6,
+      "3-2"
+     ],
+     [
+      7,
+      "3-6"
+     ],
+     [
+      8,
+      "4-3"
+     ],
+     [
+      9,
+      "5-2"
+     ],
+     [
+      10,
+      "7-2"
+     ]
+    ],
+    "rollLevel": "9",
+    "emblems": [
+     {
+      "id": "DA_Oceansong19_Emblem",
+      "name": "ビーチポップの紋章",
+      "avg": 3.66,
+      "n": 13473
+     },
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "avg": 3.53,
+      "n": 1792
+     },
+     {
+      "id": "DA_IllBeats19_Emblem",
+      "name": "ILLBEATSの紋章",
+      "avg": 3.38,
+      "n": 987
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 36,
+      "avg": 3.57,
+      "win": 57,
+      "n": 936,
+      "units": [
+       {
+        "id": "DA_Illaoi19",
+        "name": "イラオイ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zoe19",
+        "name": "ゾーイ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 13,
+       "avg": 3.43,
+       "win": 67,
+       "n": 344,
+       "units": [
+        {
+         "id": "DA_Renekton19",
+         "name": "レネクトン",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Sett19",
+         "name": "セト",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Taric19",
+         "name": "タリック",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Zoe19",
+         "name": "ゾーイ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "5",
+      "share": 47,
+      "avg": 3.57,
+      "win": 71,
+      "n": 1562,
+      "units": [
+       {
+        "id": "DA_Ashe19",
+        "name": "アッシュ",
+        "cost": 2,
+        "unlock": "アイテムを2個装備した「ビーチポップ」チャンピオン1体。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Syndra19",
+        "name": "シンドラ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zoe19",
+        "name": "ゾーイ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 15,
+       "avg": 3.51,
+       "win": 65,
+       "n": 514,
+       "units": [
+        {
+         "id": "DA_Illaoi19",
+         "name": "イラオイ",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Renekton19",
+         "name": "レネクトン",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Syndra19",
+         "name": "シンドラ",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Taric19",
+         "name": "タリック",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Zoe19",
+         "name": "ゾーイ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "6",
+      "share": 59,
+      "avg": 3.74,
+      "win": 63,
+      "n": 1778,
+      "units": [
+       {
+        "id": "DA_Ashe19",
+        "name": "アッシュ",
+        "cost": 2,
+        "unlock": "アイテムを2個装備した「ビーチポップ」チャンピオン1体。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Illaoi19",
+        "name": "イラオイ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Syndra19",
+        "name": "シンドラ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zoe19",
+        "name": "ゾーイ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 17,
+       "avg": 3.07,
+       "win": 80,
+       "n": 501,
+       "units": [
+        {
+         "id": "DA_Ashe19",
+         "name": "アッシュ",
+         "cost": 2,
+         "unlock": "アイテムを2個装備した「ビーチポップ」チャンピオン1体。",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Renekton19",
+         "name": "レネクトン",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Swain19",
+         "name": "スウェイン",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Syndra19",
+         "name": "シンドラ",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Taric19",
+         "name": "タリック",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Zoe19",
+         "name": "ゾーイ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "7",
+      "share": 45,
+      "avg": 3.6,
+      "win": 67,
+      "n": 1699,
+      "units": [
+       {
+        "id": "DA_Ashe19",
+        "name": "アッシュ",
+        "cost": 2,
+        "unlock": "アイテムを2個装備した「ビーチポップ」チャンピオン1体。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Illaoi19",
+        "name": "イラオイ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Syndra19",
+        "name": "シンドラ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Zoe19",
+        "name": "ゾーイ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 14,
+       "avg": 3.38,
+       "win": 71,
+       "n": 521,
+       "units": [
+        {
+         "id": "DA_Graves19",
+         "name": "グレイブス",
+         "cost": 4,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Illaoi19",
+         "name": "イラオイ",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Renekton19",
+         "name": "レネクトン",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Syndra19",
+         "name": "シンドラ",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Taric19",
+         "name": "タリック",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Zac19",
+         "name": "ザック",
+         "cost": 4,
+         "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+         "unlockLv": 7
+        },
+        {
+         "id": "DA_Zoe19",
+         "name": "ゾーイ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     }
+    ],
+    "finalLv": 9,
+    "finalAvgBoard": 3.73,
+    "overallAvg": 3.93,
+    "emblemUse": [
+     {
+      "id": "DA_Oceansong19_Emblem",
+      "name": "ビーチポップの紋章",
+      "n": 13473,
+      "avg": 3.66,
+      "holders": [
+       {
+        "id": "DA_Yuumi19",
+        "name": "ユーミ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 706,
+        "avg": 3.97
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7,
+        "n": 154,
+        "avg": 4.22
+       }
+      ]
+     },
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "n": 1792,
+      "avg": 3.53,
+      "holders": [
+       {
+        "id": "DA_Taliyah19",
+        "name": "タリヤ",
+        "cost": 5,
+        "unlock": "戦闘開始時、各コストのチャンピオンを1体ずつ「ビーチポップ」のマスに配置する。",
+        "unlockLv": null,
+        "n": 79,
+        "avg": 3.71
+       },
+       {
+        "id": "DA_Yuumi19",
+        "name": "ユーミ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 24,
+        "avg": 3.54
+       }
+      ]
+     },
+     {
+      "id": "DA_IllBeats19_Emblem",
+      "name": "ILLBEATSの紋章",
+      "n": 987,
+      "avg": 3.38,
+      "holders": [
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7,
+        "n": 19,
+        "avg": 4.16
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 16,
+        "avg": 3.38
+       }
+      ]
+     },
+     {
+      "id": "DA_Frontman19_Emblem",
+      "name": "フロントマンの紋章",
+      "n": 979,
+      "avg": 3.18,
+      "holders": [
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7,
+        "n": 41,
+        "avg": 3.12
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 13,
+        "avg": 3.69
+       }
+      ]
+     },
+     {
+      "id": "DA_Juggernaut19_Emblem",
+      "name": "ジャガーノートの紋章",
+      "n": 959,
+      "avg": 3.36,
+      "holders": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 31,
+        "avg": 3.55
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 29,
+        "avg": 3.59
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "モーグル メイル",
+      "n": 753,
+      "avg": 3.55,
+      "holders": [
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7,
+        "n": 51,
+        "avg": 3.41
+       },
+       {
+        "id": "DA_Illaoi19",
+        "name": "イラオイ",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2,
+        "avg": 2.5
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_GoldCollector",
+      "name": "ゴールド コレクター",
+      "n": 595,
+      "avg": 3.78,
+      "holders": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 48,
+        "avg": 4
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7,
+        "n": 3,
+        "avg": 4.67
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_InfinityForce",
+      "name": "インフィニティ フォース",
+      "n": 307,
+      "avg": 3.88,
+      "holders": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 13,
+        "avg": 3.69
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7,
+        "n": 4,
+        "avg": 2.5
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_Dawncore",
+      "name": "ドーンコア",
+      "n": 291,
+      "avg": 3.76,
+      "holders": [
+       {
+        "id": "DA_Taliyah19",
+        "name": "タリヤ",
+        "cost": 5,
+        "unlock": "戦闘開始時、各コストのチャンピオンを1体ずつ「ビーチポップ」のマスに配置する。",
+        "unlockLv": null,
+        "n": 13,
+        "avg": 3.69
+       },
+       {
+        "id": "DA_Syndra19",
+        "name": "シンドラ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2,
+        "avg": 4.5
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_HellfireHatchet",
+      "name": "獄炎のハチェット",
+      "n": 269,
+      "avg": 3.35,
+      "holders": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 33,
+        "avg": 3.12
+       },
+       {
+        "id": "DA_Renekton19",
+        "name": "レネクトン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2,
+        "avg": 3
+       }
+      ]
+     }
+    ],
+    "augs": [
+     {
+      "id": "DA_19_OceanSongCrown",
+      "name": "ビーチポップのクラウン",
+      "rarity": "Prismatic",
+      "tier": "A",
+      "desc": "「ビーチポップの紋章」を1個、「ブルーバフ」を1個、シンドラを1体獲得する。"
+     },
+     {
+      "id": "DA_19_OceanSongCirclet",
+      "name": "ビーチポップのサークレット",
+      "rarity": "Prismatic",
+      "tier": "B",
+      "desc": "「ビーチポップの紋章」を1個、「スパーリング グローブ」を1個、シンドラを1体獲得する。"
+     }
+    ],
+    "plan": "序盤はレネクトン・タリック・ゾーイ・イラオイ、アッシュ・シンドラ(ビーチポップ)。Lv7でザック解放(ビーチポップかジャガーノートを5種類)。4-3でLv8、5-2でLv9。タリヤは、戦闘開始時に各コストの駒を1体ずつ「ビーチポップ」のマスに置くと解放。主力はタリヤとグレイブス、ユーミにビーチポップの紋章。",
+    "quit": "タリヤが解放できない時は、グレイブスに物理アイテムを集め、ザック・タリックを残してジャガーノート ヴェインへ。",
+    "cond": "",
+    "forms": [],
+    "fork": null,
+    "auto": false,
+    "mtAugs": []
    }
   }
  ]

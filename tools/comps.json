@@ -4,5 +4,9 @@
   "_patch_note": "MetaTFT resolved_patch (patch + b_patch_version). On a new patch the daily job stops (exit 2) until the comps and the patch notes on the page are checked by hand.",
   "cluster": "430",
   "ids": ["430008", "430015", "430010", "430002", "430000", "430037", "430012", "430044",
-          "430053", "430022", "430027", "430024", "430026"]
+          "430053", "430022", "430027", "430024", "430026"],
+  "_carry_note": "The comp's main damage unit, picked by hand (the top item holder is often a tank): its icon in lists, and the unit fetch.py asks emblem boards for.",
+  "carry": {"430008": "DA_Kayle19", "430015": "DA_Ashe19", "430010": "DA_Jax19", "430002": "DA_Vayne19", "430000": "DA_Jhin19", "430037": "DA_Qiyana19",
+            "430012": "DA_Ziggs19", "430044": "DA_Aurora19",
+            "430053": "DA_Zeri19", "430022": "DA_Xayah19", "430027": "DA_Neeko19", "430024": "DA_19_Ahri", "430026": "DA_Draven19"}
 }

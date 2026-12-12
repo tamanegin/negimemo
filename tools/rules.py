@@ -35,3 +35,9 @@ def load_pick(mt_dir, hand_ids):
     em = {r['cluster']: r for r in L('comps_stats_emerald.json')['results']}
     gold = {r['cluster']: r for r in L('comps_stats_gold.json')['results']}
     return pick(em, L('comps_data.json')['results']['data']['cluster_details'], gold, hand_ids)
+
+
+def used_items(det, items, tag, k=5):
+    """The k most used items with this tag ('Emblem' / 'Artifact') in a comp's details: the rows a comp page shows."""
+    rows = [x for x in det['itemNames'] if tag in (items.get(x['itemNames'], {}).get('tags') or []) and x.get('units')]
+    return sorted(rows, key=lambda x: -x['count'])[:k]
