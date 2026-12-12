@@ -87,7 +87,8 @@ img.tr{background:#2b2550;padding:3px}
 .rank .row.cond{border-left:3px solid #c0703c}
 .rank.sel .row:not(.hit,.near){opacity:.5}
 .rank .row.near{border-color:var(--ln);background:#131f33}
-.rank .sc{font-size:20px;color:var(--gold);text-align:right;min-width:24px}
+.rank .sc small{font-size:11px;color:var(--dim);margin-left:2px}
+.rank .sc{line-height:1;white-space:nowrap;font-size:20px;color:var(--gold);text-align:right;min-width:24px}
 .rank .rt{min-width:0}.rank .nm,.rank .rt .sub{display:block}.rank .nm{font-weight:700}
 .rank .sub{font-size:12px;color:var(--dim)}
 .hint{font-size:12.5px;color:var(--dim);margin-top:6px}
@@ -323,7 +324,7 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
 <main>
 <section id="flow">
   <div class="flow">
-    <div class="panel lane"><div class="step">① ステージ2(1-2〜2-1)</div><div class="h2">素材と駒で方向を見る<small>多い物・持っている駒を押す</small></div><div class="l1"><div id="fl1"></div><div id="fl1u"></div></div></div>
+    <div class="panel lane"><div class="step">① ステージ2(1-2〜2-1)</div><div class="h2">素材と駒で方向を見る<small>アイテムが優先・駒は参考</small></div><div class="l1"><div id="fl1"></div><div id="fl1u"></div></div></div>
     <div class="panel lane"><div class="step">② 2-1 / 3-2 オーグメント</div><div class="h2">型を決める<small>リロールか、レベルか</small></div><div id="lg2"></div><div id="fl2"></div></div>
     <div class="panel lane"><div class="step">③ 3-2まで 駒と紋章</div><div class="h2">行き先を確定<small>構成に迷ったら見る</small></div><div id="fl3"></div></div>
     <div class="panel"><div class="h2">合う構成<small>金=一番合う・明るい行も候補</small><button class="btn" id="reset" style="margin-left:auto;min-height:34px;padding:4px 12px">リセット(Esc)</button></div><div class="rank" id="rank"></div>
@@ -390,7 +391,10 @@ metaEl.innerHTML=`MetaTFT ${esc(m.rank)} <span class="num">${m.boards.toLocaleSt
 /* ---------- ① flow ---------- */
 const sel=new Set();
 const chip=(key,iconId,label,comps,cls='ic',iconOnly=false)=>`<button class="chip" data-k="${esc(key)}" data-c="${comps.join(',')}" aria-pressed="false"${iconOnly?` title="${esc(label)}" aria-label="${esc(label)}" style="padding:3px"`:''}>${iconId?ic(iconId,cls+' sm'):''}${iconOnly?'':esc(label)}</button>`;
-const compsUsing=cid=>C.filter(c=>c.components.slice(0,3).some(x=>x.id===cid)).map(c=>c.id);
+// a component fits a comp if it is one of its 3 most needed, or goes into the main unit's own items
+const partsOf=Object.fromEntries(Object.entries(D.recipes).map(([k,v])=>[v.id,k.split('|')]));
+const carryParts=c=>c.builds.filter(b=>b.unit.id===carry(c).id).flatMap(b=>b.items.flatMap(i=>partsOf[i.id]||[]));
+const compsUsing=cid=>C.filter(c=>c.components.slice(0,3).some(x=>x.id===cid)||carryParts(c).includes(cid)).map(c=>c.id);
 const CP=Object.fromEntries(D.components.map(x=>[x.id,x]));
 const g1=[
   ['弓が多い(攻撃速度)',['DA_Component_RecurveBow'],'攻撃速度の連射役。ヴェイン、ケイル、カイ＝サ、ジグス'],
@@ -471,19 +475,21 @@ document.getElementById('fl3').innerHTML=`
 document.getElementById('rank').insertAdjacentHTML('beforebegin',`<div class="grp cgrp"><div class="lab" title="1位率は高いが試合数が少ない構成。条件に当てはまったら押す">条件がそろえば1位を狙える<small> 当てはまったら押す</small></div>${C.filter(c=>c.cond).sort((a,b)=>b.stats.win-a.stats.win).map(c=>`<button class="chip cond" data-k="cd:${c.id}" data-c="${c.id}" aria-pressed="false">${ic(carry(c).id,'ic sm')}<span><b>${esc(c.title)}</b> <em>1位${c.stats.win}%</em><br><small>${esc(c.cond)}</small></span></button>`).join('')}</div>`);
 const rank=document.getElementById('rank');
 function drawRank(){
-  const score=Object.fromEntries(C.map(c=>[c.id,0]));
-  document.querySelectorAll('.chip[aria-pressed=true]').forEach(b=>b.dataset.c.split(',').filter(Boolean).forEach(id=>{if(id in score)score[id]++}));
-  const order=[...C].sort((a,b)=>score[b.id]-score[a.id]||a.stats.avg-b.stats.avg);
+  // items, augments, emblems, HP decide the match; units only break ties, because early units are often sold on the way to a comp (user, 2026-12-12)
+  const score=Object.fromEntries(C.map(c=>[c.id,0])),units=Object.fromEntries(C.map(c=>[c.id,new Set()]));
+  document.querySelectorAll('.chip[aria-pressed=true]').forEach(b=>{const [,kind,key]=b.dataset.k.match(/^(\w+):(.*)$/),isUnit=['eu','one','st','u'].includes(kind);
+    b.dataset.c.split(',').forEach(id=>{if(id in score)isUnit?units[id].add(key):score[id]++})});
+  const order=[...C].sort((a,b)=>score[b.id]-score[a.id]||units[b.id].size-units[a.id].size||a.stats.avg-b.stats.avg);
   const any=sel.size>0;const best=Math.max(...Object.values(score));
-  rank.classList.toggle('sel',any&&best>0);
+  rank.classList.toggle('sel',best>0); // units alone never dim a comp
   // best matches get the gold frame; one press fewer, or the first 6 that match anything, stay lit too (user, 2026-12-12: the best alone was too narrow)
-  const mark=(c,i)=>{const s=score[c.id];return !any||s<1?'':s===best?' hit':s>=best-1||i<6?' near':''};
-  rank.innerHTML=order.map((c,i)=>`<button type="button" class="row${mark(c,i)}${c.cond?' cond':''}" data-open="${esc(c.id)}" title="押すとこの構成のページを開く${c.cond?'・条件付き':''}">${unit(carry(c),false)}<span class="rt"><span class="nm">${esc(c.title)} <span class="tag t-${esc(c.style)}">${esc(c.styleLabel)}</span></span><span class="sub">平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${c.stats.win}%</span>・トップ4 <span class="num">${c.stats.top4}%</span> <span title="集める素材">${c.components.slice(0,3).map(x=>ic(x.id,'ic sm')).join('')}</span></span></span><span class="sc num">${any?score[c.id]:''}</span></button>`).join('');
+  const mark=(c,i)=>{const s=score[c.id];return best<1?(units[c.id].size?' near':''):s<1?'':s===best?' hit':s>=best-1||i<6?' near':''};
+  rank.innerHTML=order.map((c,i)=>`<button type="button" class="row${mark(c,i)}${c.cond?' cond':''}" data-open="${esc(c.id)}" title="押すとこの構成のページを開く${c.cond?'・条件付き':''}">${unit(carry(c),false)}<span class="rt"><span class="nm">${esc(c.title)} <span class="tag t-${esc(c.style)}">${esc(c.styleLabel)}</span></span><span class="sub">平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${c.stats.win}%</span>・トップ4 <span class="num">${c.stats.top4}%</span> <span title="集める素材">${c.components.slice(0,3).map(x=>ic(x.id,'ic sm')).join('')}</span></span></span><span class="sc num">${any?score[c.id]:''}${units[c.id].size?`<small>+駒${units[c.id].size}</small>`:''}</span></button>`).join('');
 }
 document.getElementById('flow').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);on?sel.add(b.dataset.k):sel.delete(b.dataset.k);drawRank()});
 function reset(){sel.clear();document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed','false'));drawRank()}
 document.getElementById('reset').addEventListener('click',reset);
-document.getElementById('hpnote').innerHTML='行を押すと構成ページ。並び順: 押した数 → 平均順位。平均4.5より良ければ強い部類(エメラルド以上)。左が橙の行は条件付き。右のアイコンは集める素材。';
+document.getElementById('hpnote').innerHTML='並び順: アイテム・オーグメント等の数 → 駒の数 → 平均順位。駒だけでは絞らない。平均4.5より良ければ強い部類。左が橙の行は条件付き。右のアイコンは集める素材。';
 drawRank();
 
 /* ---------- ② comps: one page per comp ---------- */
