@@ -324,7 +324,7 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
   <div class="flow">
     <div class="panel lane"><div class="step">① ステージ2(1-2〜2-1)</div><div class="h2">素材と駒で方向を見る<small>多い物・持っている駒を押す</small></div><div class="l1"><div id="fl1"></div><div id="fl1u"></div></div></div>
     <div class="panel lane"><div class="step">② 2-1 / 3-2 オーグメント</div><div class="h2">型を決める<small>リロールか、レベルか</small></div><div id="lg2"></div><div id="fl2"></div></div>
-    <div class="panel lane"><div class="step">③ 3-2まで 駒と紋章</div><div class="h2">行き先を確定<small>3-2までに構成を決める</small></div><div id="fl3"></div></div>
+    <div class="panel lane"><div class="step">③ 3-2まで 駒と紋章</div><div class="h2">行き先を確定<small>構成に迷ったら見る</small></div><div id="fl3"></div></div>
     <div class="panel"><div class="h2">合う構成<small>押した数で光る・行を押すと構成ページ</small><button class="btn" id="reset" style="margin-left:auto;min-height:34px;padding:4px 12px">リセット(Esc)</button></div><div class="rank" id="rank"></div>
       <div class="hint" id="hpnote"></div></div>
   </div>
@@ -455,11 +455,12 @@ document.getElementById('fl2').innerHTML=`
  <div class="grp"><div class="lab" title="ヒーローオーグメント: 取るとその駒が1体もらえて主力になる。そのLvでリロールし、駒を★3にする。平均順位はMetaTFTのその専用構成(ゴールド以上)">ヒーロー(その駒が主力)<small class="small"> Lv・平均(ゴールド以上)・★3にする駒</small></div><div class="hero">${[...D.heroes].sort(byRank(h=>h)).map(h=>`<div>${heroChip(h)}<span class="small">Lv${h.lv} <b class="num">${h.gold.avg.toFixed(2)}</b></span>${h.units.slice(1).map(u=>`<span data-u="${esc(u.id)}" class="k${u.cost}" aria-label="${esc(u.name)}">${ic(u.id,'ic xs')}</span>`).join('')}</div>`).join('')}</div></div>
 `;
 const emb={},embName={};C.forEach(c=>c.emblems.forEach(e=>{(emb[e.id]??=[]).push(c.id);embName[e.id]=e.name}));
-const keyUnits=[];const seen=new Set();
-C.forEach(c=>{const pick=[carry(c),...c.board.filter(u=>u.star3)];pick.forEach(u=>{if(u&&!seen.has(u.id)){seen.add(u.id);keyUnits.push(u)}})});
-const unitComps=uid=>C.filter(c=>carry(c)?.id===uid||c.board.some(u=>u.id===uid&&u.star3)).map(c=>c.id);
+// 4-5 cost damage units that hold items on a comp's final board; units that need an unlock have their own group below (user, 2026-12-12)
+const mains=c=>c.builds.map(b=>b.unit).filter(u=>u.cost>=4&&!u.unlock&&!D.units[u.id].role.includes('タンク'));
+const keyUnits=[...new Map(C.flatMap(mains).map(u=>[u.id,u])).values()].sort((a,b)=>a.cost-b.cost);
+const unitComps=uid=>C.filter(c=>mains(c).some(u=>u.id===uid)).map(c=>c.id);
 document.getElementById('fl3').innerHTML=`
- <div class="grp"><div class="lab">揃いがいい主力</div><div class="chips">${keyUnits.map(u=>chip('u:'+u.id,u.id,u.name,unitComps(u.id))).join('')}</div></div>
+ <div class="grp"><div class="lab">揃いがいい主力<small> コスト4・5(解放なし)</small></div><div class="chips">${keyUnits.map(u=>chip('u:'+u.id,u.id,u.name,unitComps(u.id))).join('')}</div></div>
  <div class="grp"><div class="lab">紋章が出るオーグメント</div><div class="chips">${augChips(fa.emblem,[])}</div><div class="to">→ 出た紋章を下の「持っている紋章」で押す</div></div>
  <div class="grp"><div class="lab">持っている紋章<small class="small">(その構成の特性で、よく使われる物)</small></div><div class="chips">${Object.entries(emb).map(([id,cs])=>chip('e:'+id,id,embName[id],cs,'ic',true)).join('')}</div></div>
  <div class="grp"><div class="lab">HPと連勝・連敗</div><div class="chips">${chip('h:win','','連勝・HP70以上',styleOf(['fast9']))}${chip('h:mid','','HP40〜70',styleOf(['fast8']))}${chip('h:low','','連敗・HP40以下',styleOf(['fast8']))}</div>
