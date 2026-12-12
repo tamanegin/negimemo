@@ -18,50 +18,50 @@
 --c1:#9aa0a6;--c2:#3fbf6a;--c3:#3d8bff;--c4:#b45cff;--c5:#f2b630;--c7:#ff5fa2}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 15px/1.4 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
 .num{font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.01em}
-header{display:flex;align-items:center;gap:18px;padding:10px 18px;background:linear-gradient(90deg,#1b1636,#0e0c1b 60%);border-bottom:2px solid transparent;border-image:linear-gradient(90deg,#ff5fa2,#e8c46a,#5fd3d0,#b45cff) 1;flex-wrap:wrap}
+header{display:flex;align-items:center;gap:18px;padding:5px 18px;background:linear-gradient(90deg,#1b1636,#0e0c1b 60%);border-bottom:2px solid transparent;border-image:linear-gradient(90deg,#ff5fa2,#e8c46a,#5fd3d0,#b45cff) 1;flex-wrap:wrap}
 h1{font-size:20px;margin:0;font-weight:700;white-space:nowrap}
 h1 b{color:var(--gold)}
-.meta{color:var(--dim);font-size:13px}
+.meta{color:var(--dim);font-size:13.5px}
 .meta .warn{color:var(--gold)}
 nav{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
-nav button,.btn{background:var(--pn);color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:8px 14px;font:inherit;font-weight:500;cursor:pointer;min-height:40px}
+nav button,.btn{background:var(--pn);color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:8px 14px;font:inherit;font-weight:500;cursor:pointer;min-height:36px}
 nav button[aria-selected=true]{background:var(--gold);color:#1a1405;border-color:var(--gold);font-weight:700}
 nav button kbd{font-family:"Barlow Condensed";opacity:.6;margin-right:6px}
 button:focus-visible,.chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 main{padding:8px 18px}
 section[hidden]{display:none}
 .h2{font-size:17px;font-weight:700;margin:0 0 8px;display:flex;gap:10px;align-items:baseline}
-.h2 small{font-size:13px;color:var(--dim);font-weight:400}
+.h2 small{font-size:13.5px;color:var(--dim);font-weight:400}
 .panel{background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:12px}
 img.ic{width:30px;height:30px;border-radius:6px;vertical-align:middle;background:#000;flex:none}
 img.sm{width:22px;height:22px;border-radius:4px}
 img.tr{background:#2b2550;padding:3px}
-.u{position:relative;display:inline-flex;flex-direction:column;align-items:center;width:44px;font-size:11px;line-height:1.15;text-align:center}
+.u{position:relative;display:inline-flex;flex-direction:column;align-items:center;width:44px;font-size:12.5px;line-height:1.15;text-align:center}
 .u img{width:36px;height:36px;border-radius:7px;border:2px solid var(--cc,#666);background:#000}
-.u .s3{position:absolute;top:1px;left:50%;transform:translateX(-50%);color:var(--gold);font-size:10px;line-height:1;text-shadow:0 0 2px #000,0 0 3px #000;white-space:nowrap} /* inside the icon frame, not over the name above */
-.u .lk{position:absolute;top:20px;right:0;background:#ff5a3c;color:#fff;border-radius:4px;font-size:11px;font-weight:700;padding:0 3px;box-shadow:0 0 0 1px #fff8}
-.u span{margin-top:1px;max-width:46px;overflow:hidden;font-size:10px;line-height:1.2;letter-spacing:-.04em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;word-break:break-all;min-height:24px}
+.u .s3{position:absolute;top:1px;left:50%;transform:translateX(-50%);color:var(--gold);font-size:12px;line-height:1;text-shadow:0 0 2px #000,0 0 3px #000;white-space:nowrap} /* inside the icon frame, not over the name above */
+.u .lk{position:absolute;top:20px;right:0;background:#ff5a3c;color:#fff;border-radius:4px;font-size:12.5px;font-weight:700;padding:0 3px;box-shadow:0 0 0 1px #fff8}
+.u span{margin-top:1px;max-width:46px;overflow:hidden;font-size:12px;line-height:1.2;letter-spacing:-.03em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;word-break:break-all;min-height:24px}
 .k1{--cc:var(--c1)}.k2{--cc:var(--c2)}.k3{--cc:var(--c3)}.k4{--cc:var(--c4)}.k5{--cc:var(--c5)}.k7{--cc:var(--c7)}
-.tag{display:inline-block;border-radius:6px;padding:1px 8px;font-size:12px;font-weight:700;white-space:nowrap}
+.tag{display:inline-block;border-radius:6px;padding:1px 8px;font-size:13px;font-weight:700;white-space:nowrap}
 .t-reroll5,.t-reroll6,.t-reroll7{background:#16384a;color:#7fd8ff}.t-fast8{background:#3a2a10;color:var(--gold)}.t-fast9{background:#3b1530;color:#ff9fcb}
 /* flow */
 .flow{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1.15fr) minmax(0,1fr) minmax(0,.95fr);gap:12px;align-items:start}
 .l1{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:12px}
 .chip.uchip{min-height:0;display:inline-block;position:relative;background:none;border:1px solid transparent;border-radius:8px;padding:2px 1px 0;cursor:pointer;color:var(--ink);font:inherit}
 .chip.uchip[aria-pressed=true]{border-color:var(--gold);background:#3a3014}
-.uchip .x{position:absolute;top:-4px;right:-2px;font:700 11px/1.2 "Barlow Condensed";background:var(--gold);color:#1a1405;border-radius:4px;padding:0 3px}
+.uchip .x{position:absolute;top:-4px;right:-2px;font:700 13px/1.2 "Barlow Condensed";background:var(--gold);color:#1a1405;border-radius:4px;padding:0 3px}
 .ulist{display:flex;flex-wrap:wrap;gap:2px}
-#fl1u .u{width:44px}#fl1u .u img{width:34px;height:34px}.cores{display:grid;grid-template-columns:1fr 1fr;gap:0 6px}.cores .small{font-size:11px;line-height:1.2}
-.lane .step{font-size:12px;color:var(--gold);font-weight:700}
+#fl1u .u,#fl1c .u{width:50px}#fl1u .u span,#fl1c .u span{max-width:52px}#fl1u .u img,#fl1c .u img{width:36px;height:36px}.cores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 6px}.cores .small{font-size:12.5px;line-height:1.2}
+.lane .h2,.rank{margin-bottom:4px}.lane .step{white-space:nowrap;font-size:13px;color:var(--gold);font-weight:700}
 .grp{border-top:1px solid var(--ln);padding:6px 0}
 .grp:first-of-type{border-top:0}
 .grp .lab{font-weight:700;font-size:14px;margin-bottom:4px}
-.grp .to{font-size:13px;color:var(--dim)}
+.grp .to{font-size:13.5px;color:var(--dim)}
 .grp .to b{color:var(--ink);font-weight:500}
 .chips{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}
-.chip{display:inline-flex;align-items:center;gap:4px;background:var(--pn2);border:1px solid var(--ln);border-radius:8px;padding:2px 6px 2px 3px;font:inherit;font-size:12.5px;color:var(--ink);cursor:pointer;min-height:28px}
+.chip{display:inline-flex;align-items:center;gap:4px;background:var(--pn2);border:1px solid var(--ln);border-radius:8px;padding:2px 6px 2px 3px;font:inherit;font-size:13.5px;color:var(--ink);cursor:pointer;min-height:28px}
 /* augment rarity: silver = flat steel square, gold = gold ring, prismatic = rainbow ring + glow */
 :root{--rainbow:conic-gradient(from 0deg,#ff5fa2,#ffb45f,#fff36b,#5fd38d,#5fd3f0,#7d8bff,#d07dff,#ff5fa2)}
 .ab{position:relative;display:inline-block;flex:none;padding:2px;vertical-align:middle;isolation:isolate;line-height:0}
@@ -77,9 +77,9 @@ img.tr{background:#2b2550;padding:3px}
 .chip.ra-Silver{background:#1d222b;border-color:#4d5666;color:#c9d0da}
 .chip.ra-Gold{background:#2f2710;border-color:#8a6a1e}
 .chip.ra-Prismatic{border:1px solid transparent;background:linear-gradient(90deg,#2f1838,#162a3e) padding-box,linear-gradient(90deg,#ff5fa2,#ffd166,#5fd38d,#5fd3f0,#b27dff) border-box}
-.gr{display:inline-block;font:700 12px/1.25 "Barlow Condensed",sans-serif;border-radius:4px;padding:0 4px;margin-left:2px;color:#111}
+.gr{display:inline-block;font:700 14px/1.25 "Barlow Condensed",sans-serif;border-radius:4px;padding:0 4px;margin-left:2px;color:#111}
 .g-S{background:#ff6b7d}.g-A{background:#f0c04a}.g-B{background:#5fd38d}.g-C,.g-D,.g-\-{background:#6f6a8a;color:#eee}
-.legend{display:inline-flex;gap:8px;align-items:center;font-size:12px;color:var(--dim);flex-wrap:wrap}
+.legend{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:var(--dim);flex-wrap:wrap}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:3px}
 .chip[aria-pressed=true]{border-color:var(--gold);background:#3a3014;box-shadow:0 0 0 1px var(--gold) inset}
 .rank .row{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:8px;align-items:center;padding:4px 8px;border-radius:9px;border:1px solid transparent;transition:opacity .15s}
@@ -87,53 +87,53 @@ img.tr{background:#2b2550;padding:3px}
 .rank .row.cond{border-left:3px solid #c0703c}
 .rank.sel .row:not(.hit,.near){opacity:.5}
 .rank .row.near{border-color:var(--ln);background:#131f33}
-.rank .sc small{font-size:11px;color:var(--dim);margin-left:2px}
+.rank .sc small{font-size:12.5px;color:var(--dim);margin-left:2px}
 .rank .sc{line-height:1;white-space:nowrap;font-size:20px;color:var(--gold);text-align:right;min-width:24px}
 .rank .rt{min-width:0}.rank .nm,.rank .rt .sub{display:block}.rank .nm{font-weight:700}
-.rank .sub{font-size:12px;color:var(--dim)}
-.hint{font-size:12.5px;color:var(--dim);margin-top:6px}
+.rank .sub{font-size:13px;color:var(--dim)}
+.hint{font-size:13.5px;color:var(--dim);margin-top:6px}
 .hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 8px}.hero>div{display:flex;align-items:center;gap:4px}.hero .chip{margin:0}.hero .small{white-space:nowrap}
 /* comps */
-.cp{display:grid;grid-template-columns:220px minmax(0,1fr);gap:12px;align-items:start}
+.cp{display:grid;grid-template-columns:250px minmax(0,1fr);gap:12px;align-items:start}
 .clist{display:flex;flex-direction:column;gap:5px}
 .clist button{display:grid;grid-template-columns:40px minmax(0,1fr);gap:2px 8px;align-items:center;text-align:left;background:var(--pn);color:var(--ink);border:1px solid var(--ln);border-radius:10px;padding:5px 8px;font:inherit;cursor:pointer}
 .clist button .u{grid-row:span 2}
 .clist button b{font-size:14px;line-height:1.2}
-.clist button small{font-size:11.5px;color:var(--dim)}
+.clist button small{font-size:13px;color:var(--dim)}
 .clist button[aria-current=true]{border-color:var(--gold);background:#2b2412;box-shadow:0 0 0 1px var(--gold) inset}
 .clist .hint{margin:4px 2px 0}
-.clist{height:calc(var(--vh,100vh) - 115px)} /* keep the page at one screen; the comp list and the off-meta list each scroll inside */.clist>*{flex:none}.clist>.cbtns{flex:3 1 0;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:5px;padding-right:3px;scrollbar-width:thin}.cbtns>*{flex:none}.clist>.off{flex:2 1 0;min-height:60px;display:flex;flex-direction:column}.atag{border:1px solid var(--ln);border-radius:4px;padding:0 3px;font-size:10.5px}.off .olist{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
+.clist{height:var(--mh,calc(100vh - 115px))} /* keep the page at one screen; the comp list and the off-meta list each scroll inside */.clist>*{flex:none}.clist>.cbtns{flex:3 1 0;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:5px;padding-right:3px;scrollbar-width:thin}.cbtns>*{flex:none}.clist>.off{flex:2 1 0;min-height:60px;display:flex;flex-direction:column}.atag{border:1px solid var(--ln);border-radius:4px;padding:0 3px;font-size:12px}.off .olist{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
 .off{margin-top:8px;border-top:1px dashed var(--ln);padding-top:5px}
-.otab{display:flex;gap:4px}.clist .ot{display:block;flex:1;background:none;border:1px solid var(--ln);border-radius:6px;color:var(--dim);font-size:12.5px;font-weight:700;padding:2px 4px;text-align:center}.clist .ot[aria-selected=true]{color:var(--gold);border-color:var(--gold)}.ot small{font-weight:400}
-.clist .rrow{width:100%;margin-top:5px;padding:3px 6px}.clist .rrow b{font-size:13px}.rtag{border:1px solid #8a6a3a;color:#e0b070;border-radius:6px;padding:1px 6px;font-size:12px;white-space:nowrap;flex:none}
-.off .orow{margin-top:5px;font-size:12px;line-height:1.2}.off .os{color:var(--dim);font-size:11px;white-space:nowrap;letter-spacing:-.02em}
+.otab{display:flex;gap:4px}.clist .ot{display:block;flex:1;background:none;border:1px solid var(--ln);border-radius:6px;color:var(--dim);font-size:13.5px;font-weight:700;padding:2px 4px;text-align:center}.clist .ot[aria-selected=true]{color:var(--gold);border-color:var(--gold)}.ot small{font-weight:400}
+.clist .rrow{width:100%;margin-top:5px;padding:3px 6px}.clist .rrow b{font-size:13.5px}.rtag{border:1px solid #8a6a3a;color:#e0b070;border-radius:6px;padding:1px 6px;font-size:13px;white-space:nowrap;flex:none}
+.off .orow{margin-top:5px;font-size:13px;line-height:1.2}.off .os{color:var(--dim);font-size:12.5px;white-space:nowrap;letter-spacing:-.02em}
 .off .ob{display:flex;flex-wrap:wrap;gap:1px}.off .u{width:24px}.off .u img{width:22px;height:22px;border-width:1.5px;border-radius:4px}.off .u .s3,.off .u .lk{display:none}
-.page{display:flex;flex-direction:column;gap:10px}
+.page{display:flex;flex-direction:column;gap:6px}
 .phead{display:flex;align-items:center;gap:14px} /* one line: a long automatic comp name is cut, full name on hover */.phead>*{flex:none}
 .phead h2{margin:0;font-size:24px;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .phead .stats{grid-template-columns:repeat(4,auto);gap:0 18px}
-.pcols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.3fr) minmax(0,.85fr);gap:12px;align-items:start}
-.pcols .panel{display:flex;flex-direction:column;gap:6px}
-.sub{font-size:13px;font-weight:700;color:var(--gold);margin-top:4px}
+.pcols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.45fr) minmax(0,.8fr);gap:12px;align-items:start}
+.pcols .panel{display:flex;flex-direction:column;gap:3px;padding:8px 12px}
+.sub{font-size:13.5px;font-weight:700;color:var(--gold);margin-top:1px}
 .sub small{font-weight:400;color:var(--dim)}
-.big .u{width:54px}.big .u img{width:46px;height:46px}.big .u span{max-width:56px;font-size:11px}
+.big .u{width:62px}.big .u img{width:46px;height:46px}.big .u span{max-width:64px;letter-spacing:-.06em;font-size:12.5px}
 .big .u .lk{top:28px}
 .row2{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .lvl{font:700 15px "Barlow Condensed";color:var(--gold);width:34px;flex:none}
-.ub{display:inline-flex;flex-direction:column;align-items:center;width:56px}
-.unm{font-size:10.5px;line-height:1.1;width:56px;height:26px;display:flex;align-items:flex-end;justify-content:center;text-align:center;overflow:hidden;letter-spacing:-.05em;margin-bottom:2px}
+.ub{display:inline-flex;flex-direction:column;align-items:center;width:62px}
+.unm{font-size:12px;line-height:1.1;width:62px;height:26px;display:flex;align-items:flex-end;justify-content:center;text-align:center;overflow:hidden;letter-spacing:-.05em;margin-bottom:2px}
 .toprow{display:flex;gap:10px;align-items:stretch;margin-top:-4px}
 .toprow .lvstrip{margin-top:0;flex:0 0 auto;flex-wrap:nowrap;gap:3px}
 .toprow .lvstrip i{display:none}
-.toprow .lvc{font-size:13px;padding:1px 5px}
-.unlbar.sm{margin-top:1px;flex:none;padding:1px 6px;border-width:1.5px}.unlbar.sm .unlc{padding:0 4px}.unlbar.sm .ic{width:18px;height:18px}.unlbar.sm .unlh{font-size:12px}
+.toprow .lvc{font-size:13.5px;padding:1px 5px}
+.unlbar.sm{margin-top:1px;flex:none;padding:1px 6px;border-width:1.5px}.unlbar.sm .unlc{padding:0 4px}.unlbar.sm .ic{width:18px;height:18px}.unlbar.sm .unlh{font-size:13px}
 .unlbar{flex:1;display:flex;align-items:center;gap:3px 4px;flex-wrap:wrap;border:2px solid #ff6b4a;background:rgba(255,90,60,.12);border-radius:8px;padding:3px 6px}
-.unlh{display:flex;align-items:center;font-weight:700;color:#ff8a6e;font-size:13px;writing-mode:horizontal-tb}
-.unlc{display:flex;gap:3px;align-items:center;flex:1 1 170px;max-width:640px;font-size:11.5px;line-height:1.15;background:rgba(0,0,0,.25);border-radius:6px;padding:2px 4px}
+.unlh{display:flex;align-items:center;font-weight:700;color:#ff8a6e;font-size:13.5px;writing-mode:horizontal-tb}
+.unlc{display:flex;gap:3px;align-items:center;flex:1 1 170px;max-width:640px;font-size:13px;line-height:1.15;background:rgba(0,0,0,.25);border-radius:6px;padding:2px 4px}
 .toprow>.unlbar .unlc{max-width:none} /* width follows text length (flex-grow set inline) so long conditions take fewer lines */
-.unlc b{font-size:12.5px;color:#ffd2c4;white-space:nowrap}.unlc b,.unlc em{flex:none} /* global min-width:0 would let the name shrink under the text */.unlc em{font-style:normal;color:var(--gold);font-weight:700}
-.lvstrip{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;margin-top:-4px}
-.lvstrip small{color:var(--dim);font-size:11.5px;margin-right:4px}
+.unlc b{font-size:13.5px;color:#ffd2c4;white-space:nowrap}.unlc b,.unlc em{flex:none} /* global min-width:0 would let the name shrink under the text */.unlc em{font-style:normal;color:var(--gold);font-weight:700}
+.lvstrip{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13.5px;margin-top:-4px}
+.lvstrip small{color:var(--dim);font-size:13px;margin-right:4px}
 .lvstrip i{color:var(--dim);font-style:normal}
 .lvc{display:inline-flex;align-items:baseline;gap:4px;background:var(--pn2);border:1px solid var(--ln);border-radius:6px;padding:1px 7px;font:600 14px "Barlow Condensed"}
 .lvc b{color:var(--ink)}
@@ -145,86 +145,86 @@ img.xs{width:16px;height:16px;border-radius:3px}
 .ri img{width:28px;height:28px;border:2px solid transparent;border-radius:6px}
 .ri.core img{border-color:var(--gold)}
 .ri.good i{color:var(--good)}.ri.bad i{color:var(--bad)}
-.ri i{font:600 11px "Barlow Condensed";color:var(--dim);font-style:normal;margin-top:1px}
+.ri i{font:600 13px "Barlow Condensed";color:var(--dim);font-style:normal;margin-top:1px}
 .hexb{display:flex;flex-direction:column;gap:2px;padding:4px 0 2px}
 .hexr{display:flex;gap:3px}.hexr.sh{margin-left:23px}
 .hx{width:42px;height:46px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:rgba(190,150,255,.16);display:flex;align-items:center;justify-content:center;position:relative}
 .hx.on{background:var(--cc,#666)}
 .hx img{width:38px;height:42px;object-fit:cover;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
-.hx .s3{position:absolute;bottom:2px;left:0;right:0;text-align:center;font-size:9px;color:var(--gold);text-shadow:0 0 3px #000}
-.hexlab{display:flex;justify-content:space-between;font-size:11px;color:var(--dim);width:320px}
+.hx .s3{position:absolute;bottom:2px;left:0;right:0;text-align:center;font-size:11.5px;color:var(--gold);text-shadow:0 0 3px #000}
+.hexlab{display:flex;justify-content:space-between;font-size:12.5px;color:var(--dim);width:320px}
 .copy{margin-left:auto;display:inline-flex;align-items:center;gap:8px}
-.copy code{font:600 12px "Barlow Condensed",monospace;color:var(--dim);background:rgba(0,0,0,.35);border:1px solid var(--ln);border-radius:6px;padding:4px 6px;user-select:all;max-width:270px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.copy .ok{color:var(--good);font-size:12px;min-width:84px}
+.copy code{font:600 14px "Barlow Condensed",monospace;color:var(--dim);background:rgba(0,0,0,.35);border:1px solid var(--ln);border-radius:6px;padding:4px 6px;user-select:all;max-width:270px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.copy .ok{color:var(--good);font-size:13px;min-width:84px}
 .erow{display:flex;gap:4px;align-items:flex-start;border-top:1px solid var(--ln);padding-top:3px}
 .erow .lvl{padding-top:9px}
-.erow .u{width:42px}.erow .u img{width:30px;height:30px}
-.erow .u span,.prow .u span{-webkit-line-clamp:1;min-height:0;font-size:9px;max-width:none;width:52px;margin:1px -5px 0;letter-spacing:-.08em}
+.erow .u{width:54px}.erow .u img{width:30px;height:30px}
+.erow .u span,.prow .u span{-webkit-line-clamp:1;min-height:0;font-size:11.5px;max-width:none;width:60px;margin:1px -3px 0;letter-spacing:-.09em}
 .eb{display:flex;flex-direction:column;gap:2px;flex:1}
 .erow .row2{flex-wrap:nowrap}
 .etr{display:flex;flex-wrap:wrap;align-content:center;gap:0 4px;max-width:104px;min-width:0;flex:0 1 auto;margin-left:2px}
-.etr span{display:inline-flex;align-items:center;gap:1px;font:600 12px "Barlow Condensed"}
+.etr span{display:inline-flex;align-items:center;gap:1px;font:600 14px "Barlow Condensed"}
 .etr .ic{width:16px;height:16px;padding:1px}
-#tip{position:fixed;z-index:50;max-width:340px;background:rgba(7,14,26,.97);border:1px solid #8c6f34;border-radius:6px;padding:8px 10px;font-size:12.5px;line-height:1.45;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.6);display:none}
+#tip{position:fixed;z-index:50;max-width:400px;background:rgba(7,14,26,.97);border:1px solid #8c6f34;border-radius:6px;padding:8px 10px;font-size:13.5px;line-height:1.45;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.6);display:none}
 #tip .th{display:flex;gap:8px;align-items:center;margin-bottom:4px}#tip .th img{width:40px;height:40px;border-radius:4px}
 #tip .th b{font-size:15px}#tip .tc{font:700 13px "Barlow Condensed";color:var(--gold)}
 #tip .tt{display:flex;flex-wrap:wrap;gap:2px 8px;margin:2px 0}#tip .tt span{display:inline-flex;align-items:center;gap:2px}
 #tip .board{padding-top:3px}#tip .board .u{width:34px}#tip .board .u img{width:30px;height:30px}#tip .board .u.new img{box-shadow:0 0 0 2px var(--good)}.use[data-p]{cursor:help}
-.sul .uchip b{display:block;font-size:12px;line-height:1.1;color:var(--good);text-align:center}
-#tip .sb{display:grid;grid-template-columns:40px minmax(0,1fr);gap:6px;align-items:center;margin-top:3px}#tip .sl{font-size:12px;line-height:1.15;color:var(--dim)}#tip .sl b,#tip .sl small{display:block}#tip .sl b{font-size:15px;color:var(--good)}#tip .sb .board{gap:0;padding:0}#tip .sb .u{width:52px}#tip .sb .u span{font-size:10px;max-width:52px;-webkit-line-clamp:1;min-height:0;margin:0}
-#tip .ts{color:var(--dim);font-size:11.5px}#tip .ta{margin-top:4px;border-top:1px solid var(--ln);padding-top:4px;white-space:pre-line}
+.sul .uchip b{display:block;font-size:13px;line-height:1.1;color:var(--good);text-align:center}
+#tip .sb{display:grid;grid-template-columns:44px minmax(0,1fr);gap:6px;align-items:center;margin-top:3px}#tip .sl{font-size:13px;line-height:1.15;color:var(--dim)}#tip .sl b,#tip .sl small{display:block}#tip .sl b{font-size:15px;color:var(--good)}#tip .sb .board{gap:0;padding:0}#tip .sb .u{width:62px}#tip .sb .u span{font-size:12px;max-width:62px;-webkit-line-clamp:1;min-height:0;margin:0}
+#tip .ts{color:var(--dim);font-size:13px}#tip .ta{margin-top:4px;border-top:1px solid var(--ln);padding-top:4px;white-space:pre-line}
 /* 21 artifacts in 2 rows of the narrow ① column */.chips.arts{gap:1px}.chips.arts .chip{padding:1px!important;min-height:0}.chips.arts img{width:18px;height:18px}
 #tip .pc{margin-top:5px;font-weight:700;color:var(--gold)}#tip .pc .ts{font-weight:400}#tip .ta b{color:var(--gold)}#tip .tu{margin-top:4px;color:#ffb3a1}#tip .tx{margin-top:4px;color:var(--dim)}
-.etag{font-size:11px;color:var(--dim);width:42px;flex:none}
+.etag{font-size:12.5px;color:var(--dim);width:auto;min-width:56px;white-space:nowrap;flex:none}
 .etag.st{color:var(--good);font-weight:700}
 .strong .u.new img{box-shadow:0 0 0 2px var(--good)}
 .est{margin-left:auto;text-align:right;line-height:1.1}
 .est b{font-size:17px;color:var(--gold);display:block}
-.est small{font-size:10.5px;color:var(--dim);white-space:nowrap}
+.est small{font-size:12px;color:var(--dim);white-space:nowrap}
 .prow{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
-.prow .arr{font-size:11.5px;color:var(--dim)}
+.prow .arr{font-size:13px;color:var(--dim)}
 .varr{border-top:1px solid var(--ln);padding-top:6px}
 .varr .u.new img{box-shadow:0 0 0 2px var(--gold)}
-.diff{font-size:12.5px}
+.diff{font-size:13.5px}
 .diff .add,#tip .add{color:var(--good)}.diff .drop,#tip .drop{color:var(--bad)}
-.use{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:6px;align-items:center;font-size:12.5px;border-top:1px solid var(--ln);padding-top:4px}
+.use{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:6px;align-items:center;font-size:13.5px;border-top:1px solid var(--ln);padding-top:4px}
 .use:first-of-type{border-top:0}
 .use .hs{display:flex;gap:10px;flex-wrap:wrap}
 .use .hs span{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
-.stats{display:grid;grid-template-columns:repeat(4,auto);gap:2px 12px;font-size:12px;color:var(--dim);justify-content:start}
+.stats{display:grid;grid-template-columns:repeat(4,auto);gap:2px 12px;font-size:13px;color:var(--dim);justify-content:start}
 .stats .num{font-size:22px;color:var(--ink);line-height:1}
 .stats .avg{color:var(--gold)}
 .board{display:flex;flex-wrap:wrap;gap:4px 1px;padding-top:6px}
-.trs{display:flex;flex-wrap:wrap;gap:3px 8px;font-size:12px;color:var(--dim)}
+.trs{display:flex;flex-wrap:wrap;gap:3px 8px;font-size:13px;color:var(--dim)}
 .trs span{display:inline-flex;align-items:center;gap:3px}
-.bl{display:flex;align-items:center;gap:4px;font-size:12.5px}
+.bl{display:flex;align-items:center;gap:4px;font-size:13.5px}
 .bl .who{min-width:96px;flex:none;white-space:nowrap}
-.rank .row{width:100%;text-align:left;background:none;color:inherit;font:inherit;cursor:pointer;grid-template-columns:34px minmax(0,1fr) auto;padding:2px 6px;gap:6px}
+.rank .row{width:100%;text-align:left;background:none;color:inherit;font:inherit;cursor:pointer;grid-template-columns:34px minmax(0,1fr) auto;padding:1px 6px;gap:6px}
 .rank .u{width:34px}.rank .u img{width:32px;height:32px}.rank .nm{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rank .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11.5px;margin-top:0;font-weight:400} /* not the comp page's .sub heading */.rank .sub .ic.sm{width:16px;height:16px}
+.rank .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;margin-top:0;font-weight:400} /* not the comp page's .sub heading */.rank .sub .ic.sm{width:16px;height:16px}
 .parts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:4px 0}.parts .chip{justify-content:center;position:relative}.parts .chip img{width:30px;height:30px}
-.parts .chip[data-n="2"]::after{content:'×2';position:absolute;top:-5px;right:-3px;font:700 12px/1.3 "Barlow Condensed";background:var(--gold);color:#1a1405;border-radius:4px;padding:0 3px}
-.made{height:232px;overflow:auto;border-top:1px solid var(--ln);padding-top:4px}.makes{display:flex;gap:8px;align-items:center;padding:2px 0}.makes>span+span{display:flex;flex-wrap:wrap;gap:2px;align-items:center}
-.lean{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:4px 0}.lean .chip{flex-direction:column;gap:0;padding:4px;line-height:1.3}.lean small{font-size:11px;color:var(--dim)}
-.chip.cond{display:flex;align-items:center;gap:6px;width:100%;text-align:left;margin:2px 0;padding:2px 6px;line-height:1.2;min-height:0}
-.cgrp{margin-bottom:6px}.cgrp .lab small{color:var(--dim);font-weight:400;font-size:11px}
+.parts .chip[data-n="2"]::after{content:'×2';position:absolute;top:-5px;right:-3px;font:700 14px/1.3 "Barlow Condensed";background:var(--gold);color:#1a1405;border-radius:4px;padding:0 3px}
+.made{height:165px;overflow:auto;border-top:1px solid var(--ln);padding-top:4px}.makes{display:flex;gap:8px;align-items:center;padding:2px 0}.makes>span+span{display:flex;flex-wrap:wrap;gap:2px;align-items:center}
+.lean{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:4px 0}.lean .chip{flex-direction:column;gap:0;padding:4px;line-height:1.3}.lean small{font-size:12.5px;color:var(--dim)}
+.chip.cond{display:flex;align-items:center;gap:6px;width:100%;text-align:left;margin:2px 0;padding:2px 6px;line-height:1.2;min-height:0}.chip.cond>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cgrp{margin-bottom:6px}.cgrp .lab small{color:var(--dim);font-weight:400;font-size:12.5px}
 .rank .nm,.rank .sub{line-height:1.25}
-.chip.cond em{font-style:normal;color:var(--gold);font:600 13px "Barlow Condensed"}.chip.cond small{color:var(--dim);font-size:11px}
-.cndp{flex:0 0 auto;display:flex;align-items:center;max-width:250px;line-height:1.25;background:#5a2a18;color:#ffd9b8;border:1px solid #c0703c;border-radius:5px;padding:1px 8px;font-size:13px;font-weight:700}
-.small{font-size:12px;color:var(--dim);line-height:1.4}
+.chip.cond em{font-style:normal;color:var(--gold);font:600 13px "Barlow Condensed"}.chip.cond small{color:var(--dim);font-size:12.5px}
+.cndp{flex:0 0 auto;display:flex;align-items:center;max-width:250px;line-height:1.25;background:#5a2a18;color:#ffd9b8;border:1px solid #c0703c;border-radius:5px;padding:1px 8px;font-size:13.5px;font-weight:700}
+.small{font-size:13px;color:var(--dim);line-height:1.4}
 .pl+.pl{margin-top:2px}.pl b,.akey{color:var(--ink);font-weight:700}.pl b{margin-right:6px}
 .small b{color:var(--ink);font-weight:500}
 .one{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .forms{display:inline-flex;gap:0}.fbtn{min-height:30px;padding:3px 12px;font-size:13.5px}.forms .fbtn:first-child{border-radius:6px 0 0 6px}.forms .fbtn:last-child{border-radius:0 6px 6px 0;margin-left:-1px}
 .fbtn[aria-pressed=true]{background:var(--gold);color:#1a1405;border-color:var(--gold);font-weight:700}
-table.fork{font-size:11.5px;line-height:1.25}table.fork td,table.fork th{padding:2px 4px}table.fork td:first-child{color:var(--dim);width:34%}
+table.fork{font-size:13px;line-height:1.25}table.fork td,table.fork th{padding:2px 4px}table.fork td:first-child{color:var(--dim);width:34%}
 table.fork th.on{color:var(--gold);font-weight:700}table.fork td.on{color:var(--ink);background:rgba(233,196,124,.12)}table.fork td:not(.on):not(:first-child){color:var(--dim)}
 /* items */
 .ig{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:3px}
 .ig>*{font:inherit;color:inherit;padding:0;min-width:0;background:var(--pn);border:1px solid var(--ln);border-radius:7px;display:flex;align-items:center;justify-content:center;aspect-ratio:1.6;position:relative}
 .ig .hd{background:var(--pn2)}
 .ig .use{border-color:var(--gold);background:#2e2611}
-.ig .use::after{content:attr(data-n);position:absolute;right:3px;bottom:1px;font:700 12px "Barlow Condensed";color:var(--gold)}
+.ig .use::after{content:attr(data-n);position:absolute;right:3px;bottom:1px;font:700 14px "Barlow Condensed";color:var(--gold)}
 .ig .hot{outline:2px solid #5fd3d0}
 .ig button{cursor:pointer}.ig img{width:34px;height:34px;border-radius:6px}
 .itemside{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:14px}
@@ -232,17 +232,17 @@ table.fork th.on{color:var(--gold);font-weight:700}table.fork td.on{color:var(--
 /* levels */
 .tl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 14px;align-items:center}
 .track{position:relative;height:46px;border-radius:8px;background:repeating-linear-gradient(90deg,var(--pn2) 0 calc(100%/4 - 2px),var(--bg) 0 calc(100%/4))}
-.mk{position:absolute;top:4px;transform:translateX(-50%);text-align:center;font-size:11px;color:var(--dim);white-space:nowrap}
+.mk{position:absolute;top:4px;transform:translateX(-50%);text-align:center;font-size:12.5px;color:var(--dim);white-space:nowrap}
 .mk b{display:block;font:700 17px "Barlow Condensed";color:var(--ink);background:var(--ln);border-radius:5px;padding:0 5px}
 .mk.roll b{background:var(--gold);color:#1a1405}
 .axis{display:flex;justify-content:space-between;font:600 13px "Barlow Condensed";color:var(--dim)}
 .cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 ul.tight{margin:4px 0;padding-left:1.1em}
 ul.tight li{margin:3px 0}
-table{border-collapse:collapse;width:100%;font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
 td,th{border-bottom:1px solid var(--ln);padding:4px 6px;text-align:left;vertical-align:top}
 th{color:var(--dim);font-weight:500}
-footer{padding:6px 18px 12px;color:var(--dim);font-size:12px}
+footer{padding:2px 18px 4px;color:var(--dim);font-size:13px}
 footer a{color:var(--dim)}
 @media(max-width:1300px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.pcols{grid-template-columns:repeat(2,minmax(0,1fr))}.itemside{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.flow,.cp,.pcols,.cols3,.ng{grid-template-columns:minmax(0,1fr)}.ng{height:auto}.nbd{height:600px;flex:none}.tl{grid-template-columns:minmax(0,1fr)}nav{margin-left:0}}
@@ -251,13 +251,13 @@ body{background-color:var(--bg);background-image:linear-gradient(var(--ov,rgba(0
 header{background:var(--hd,linear-gradient(90deg,#1b1636,#0e0c1b 60%))}
 .panel,.clist button,.ig>*{backdrop-filter:blur(var(--blur,0px));-webkit-backdrop-filter:blur(var(--blur,0px))}
 .h2,.phead h2,.sub,h1{font-family:var(--hf,inherit)}
-body[data-theme=game]{--bg:#07101c;--pn:rgba(9,20,34,.90);--pn2:rgba(18,34,54,.88);--ln:#5c4a24;--gold:#e9c47c;--ink:#f1ead8;--dim:#a9a28f;--bgimg:url(bg/game.jpg);--ov:rgba(2,8,16,.45);--blur:3px;
+body[data-theme=game]{--bg:#07101c;--pn:rgba(9,20,34,.90);--pn2:rgba(18,34,54,.88);--ln:#5c4a24;--gold:#e9c47c;--ink:#f1ead8;--dim:#d0c9b6;--bgimg:url(bg/game.jpg);--ov:rgba(2,8,16,.45);--blur:3px;
  --hd:linear-gradient(180deg,rgba(20,34,52,.95),rgba(7,16,28,.9))}
 body[data-theme=game] header{border-bottom:1px solid transparent;border-image:linear-gradient(90deg,transparent,#c9a25a,#fff0c0,#c9a25a,transparent) 1}
 body[data-theme=game] .panel{border:1px solid #8c6f34;box-shadow:inset 0 0 0 3px rgba(9,20,34,.9),inset 0 0 0 4px rgba(201,162,90,.35),0 6px 20px rgba(0,0,0,.5);border-radius:4px}
 body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426;border-radius:3px}
 /* ねぎお式: the owner's own sheet, edited in the page and kept in this browser */
-.ng{display:grid;grid-template-columns:300px minmax(0,1fr) 360px;gap:12px;height:calc(var(--vh,100vh) - 115px)} /* header + main padding; measure.py fails if this no longer fits */
+.ng{display:grid;grid-template-columns:300px minmax(0,1fr) 360px;gap:12px;height:var(--mh,calc(100vh - 115px))} /* header + main padding; measure.py fails if this no longer fits */
 .ng>.panel{display:flex;flex-direction:column;min-height:0}
 .ng .scroll{overflow:auto;min-height:0;flex:1}
 .ng input[type=text],.ng select,.ng textarea{width:100%;background:var(--pn2);color:var(--ink);border:1px solid var(--ln);border-radius:6px;padding:6px 8px;font:inherit;font-size:14px}
@@ -269,11 +269,11 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
 .nl button{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 8px;align-items:center;width:100%;text-align:left;background:var(--pn);color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:4px 8px;margin-bottom:5px;font:inherit;cursor:pointer}
 .nl button[aria-current=true]{border-color:var(--gold);background:#2b2412}
 .nl .nm{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.nl .sm{font-size:12px;color:var(--dim)}
+.nl .sm{font-size:13px;color:var(--dim)}
 .nhd{display:flex;gap:6px;align-items:center}
 .nhd input[type=text]{flex:1;font-size:17px;font-weight:700}
-.ntb{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:6px 0;min-height:28px;font-size:12.5px;color:var(--dim)}
-.ntb .btn{min-height:26px;padding:2px 9px;font-size:12.5px}
+.ntb{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin:6px 0;min-height:28px;font-size:13.5px;color:var(--dim)}
+.ntb .btn{min-height:26px;padding:2px 9px;font-size:13.5px}
 .ntb b{color:var(--ink);margin-right:4px}
 /* the free board: positions are % of the board, so a guide looks the same at any window size */
 .nbd{position:relative;flex:1;min-height:0;overflow:hidden;border:1px solid var(--ln);border-radius:8px;background:#0b0f16 radial-gradient(#ffffff12 1px,transparent 1px) 0 0/24px 24px;touch-action:none}
@@ -282,8 +282,8 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
 .bi:focus-visible,.bi.on{outline:2px solid var(--gold)}
 .bi img{display:block;width:var(--z);height:var(--z);border-radius:6px;background:#000;pointer-events:none}
 .bi.u img{border:2px solid var(--cc,#666)}
-.bi .nm2{display:block;text-align:center;font-size:11px;width:calc(var(--z) + 16px);margin:1px -8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 0 3px #000;pointer-events:none}
-.bi .st{position:absolute;top:-9px;left:0;right:0;text-align:center;color:var(--gold);font-size:12px;line-height:1;font-style:normal;text-shadow:0 0 2px #000,0 0 3px #000;pointer-events:none}
+.bi .nm2{display:block;text-align:center;font-size:12.5px;width:calc(var(--z) + 16px);margin:1px -8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 0 3px #000;pointer-events:none}
+.bi .st{position:absolute;top:-9px;left:0;right:0;text-align:center;color:var(--gold);font-size:13px;line-height:1;font-style:normal;text-shadow:0 0 2px #000,0 0 3px #000;pointer-events:none}
 .z1{--z:34px}.z2{--z:50px}.z3{--z:72px}
 .bi.u{width:auto}.bi .lk{top:calc(var(--z) - 12px);right:-6px;pointer-events:none} /* the 解 (needs unlocking) badge sits on the icon's corner at every size */
 .bx{display:flex;flex-direction:column;background:#000a;border:1px dashed #ffffff30}
@@ -293,23 +293,23 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
 .bx.z1{font-size:14px}.bx.z2{font-size:19px;font-weight:700}.bx.z3{font-size:30px;font-weight:700}
 .bx.c1{color:var(--gold)}.bx.c2{color:#ff7a6a}.bx.c3{color:#7fd0ff}
 .bx .rz{position:absolute;right:0;bottom:0;width:14px;height:14px;cursor:nwse-resize;background:linear-gradient(135deg,transparent 50%,#ffffff70 50%);border-radius:0 0 6px 0}
-.npl{display:flex;flex-direction:column;gap:3px;font-size:13px;font-weight:700;color:var(--gold);height:170px;flex:none;margin-top:8px}
+.npl{display:flex;flex-direction:column;gap:3px;font-size:13.5px;font-weight:700;color:var(--gold);height:170px;flex:none;margin-top:8px}
 .npl textarea{flex:1;min-height:0}
 .pt{display:flex;gap:4px;margin-bottom:6px}
-.pt button{flex:1;padding:4px 2px;font-size:13px}
+.pt button{flex:1;padding:4px 2px;font-size:13.5px}
 .pt button[aria-selected=true]{border-color:var(--gold);background:#3a3014}
 .pk{display:flex;flex-wrap:wrap;gap:2px;align-content:flex-start;margin-top:6px}
 .pk button{background:none;border:1px solid transparent;border-radius:6px;padding:1px;cursor:pointer;color:inherit;font:inherit}
 .pk button:hover,.pk button:focus-visible{border-color:var(--gold)}
 .pk .u{width:40px}.pk .u img{width:30px;height:30px}.pk .u span{min-height:0;-webkit-line-clamp:1}
-.pk .it{display:inline-flex;flex-direction:column;align-items:center;width:46px;font-size:10px;line-height:1.15}
+.pk .it{display:inline-flex;flex-direction:column;align-items:center;width:46px;font-size:12px;line-height:1.15}
 .pk .it img{width:32px;height:32px;border-radius:5px}
 .pk .it span{max-width:46px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.pk .gh{width:100%;font-size:12px;color:var(--gold);font-weight:700;margin:6px 0 1px}
+.pk .gh{width:100%;font-size:13px;color:var(--gold);font-weight:700;margin:6px 0 1px}
 .pk .tx{width:100%;text-align:left;border:1px solid var(--ln);padding:8px 10px;margin-bottom:4px;background:var(--pn)}
-.ng .live{font-size:13px;color:var(--dim);margin-top:4px}
+.ng .live{font-size:13.5px;color:var(--dim);margin-top:4px}
 .ng .empty{color:var(--dim);font-size:14px;padding:30px 10px;text-align:center}
-.ng .saved{font-size:12px;color:var(--good);min-height:1em}
+.ng .saved{font-size:13px;color:var(--good);min-height:1em}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -329,11 +329,10 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
 <main>
 <section id="flow">
   <div class="flow">
-    <div class="panel lane"><div class="step">① ステージ2(1-2〜2-1)</div><div class="h2">引けたアイテムから行きやすい構成を見る<small>駒は参考</small></div><div class="l1"><div id="fl1"></div><div id="fl1u"></div></div></div>
-    <div class="panel lane"><div class="step">② 2-1 / 3-2 オーグメント</div><div class="h2">型を決める<small>リロールか、レベルか</small></div><div id="lg2"></div><div id="fl2"></div></div>
-    <div class="panel lane"><div class="step">③ 3-2まで 駒と紋章</div><div class="h2">行き先を確定<small>構成に迷ったら見る</small></div><div id="fl3"></div></div>
-    <div class="panel"><div class="h2">合う構成<small>金=一番合う・明るい行も候補</small><button class="btn" id="reset" style="margin-left:auto;min-height:34px;padding:4px 12px">リセット(Esc)</button></div><div class="rank" id="rank"></div>
-      <div class="hint" id="hpnote"></div></div>
+    <div class="panel lane"><div class="h2"><span class="step">① ステージ2(1-2〜2-1)</span>引けたアイテムから行きやすい構成を見る<small>駒は参考</small></div><div class="l1"><div id="fl1"></div><div id="fl1u"></div></div><div id="fl1c"></div></div>
+    <div class="panel lane"><div class="h2"><span class="step">② 2-1 / 3-2 オーグメント</span>型を決める<small>リロールか、レベルか</small></div><div id="lg2"></div><div id="fl2"></div></div>
+    <div class="panel lane"><div class="h2"><span class="step">③ 3-2まで 駒と紋章</span>行き先を確定<small>迷ったら見る</small></div><div id="fl3"></div></div>
+    <div class="panel"><div class="h2" style="align-items:center" id="hpnote">合う構成<small>金 = 一番合う</small><button class="btn" id="reset" style="margin-left:auto;min-height:28px;padding:1px 10px">リセット(Esc)</button></div><div class="rank" id="rank"></div></div>
   </div>
 </section>
 <section id="comps" hidden><div class="cp"><div class="clist" id="clist"></div><div class="page" id="cpage"></div></div></section>
@@ -394,11 +393,15 @@ const metaEl=document.getElementById('meta');metaEl.title=`${m.set}・統計: Me
 metaEl.innerHTML=`MetaTFT ${esc(m.rank)} <span class="num">${m.boards.toLocaleString()}</span>盤面・${esc(m.fetched.slice(5).replace('-','/'))}取得 <span class="warn">・暫定</span>`;
 
 /* ---------- ① flow ---------- */
-// The pages are laid out for 1080px of height. A browser's tabs and address bar take some of it, so shrink everything to the window.
-// ZOOM is needed wherever mouse positions (window px) are written back as CSS lengths. Narrow windows use the stacked layout and scroll.
-let ZOOM=1;
-const fitWindow=()=>{ZOOM=innerWidth>1300?Math.max(.6,Math.min(1,innerHeight/1080)):1;document.body.style.zoom=ZOOM;document.body.style.setProperty('--vh',innerHeight/ZOOM+'px')};
-fitWindow();addEventListener('resize',fitWindow);
+// Fill the window without page scroll: each page gets the largest zoom that fits (a browser's tabs and address bar take some height).
+// Only <main> is zoomed, so the header and the hover card keep their size. Narrow windows use the stacked layout and scroll.
+const MAIN=document.querySelector('main');
+function fitPage(){const de=document.documentElement,free=()=>innerHeight-document.querySelector('header').offsetHeight-document.querySelector('footer').offsetHeight;
+ const set=z=>{MAIN.style.zoom=z;MAIN.style.setProperty('--mh',Math.floor(free()/z-17)+'px');return de.scrollHeight<=innerHeight&&de.scrollWidth<=innerWidth};
+ if(innerWidth<=1300){MAIN.style.zoom='';MAIN.style.removeProperty('--mh');return}
+ let lo=.6,hi=location.hash==='#negio'?1:1.2;if(set(hi))return; // the owner's board keeps its scale: its pieces are sized in px
+ for(let i=0;i<7;i++){const z=(lo+hi)/2;set(z)?lo=z:hi=z}set(lo)}
+addEventListener('resize',fitPage);document.fonts.ready.then(fitPage);
 const sel=new Set();
 const itemIc=(it,cls='ic')=>`<span title="${esc(it.name)}">${ic(it.id,cls)}</span>`;
 // comps by the main unit's damage type; every comp is in exactly one list (check.py)
@@ -451,9 +454,9 @@ function earlyUnits(){
   const row=(l,b)=>`<div class="sb"><span class="sl">Lv${l}${b.win?`<b class="num">${b.win}%</b>`:'<small>目安</small>'}</span><div class="board">${b.units.map(v=>unit(v).replace('class="u ',v.id===u.id?'class="u new ':'class="u ')).join('')}</div></div>`;
   PROG['s:'+u.id]=`<b>${esc(u.name)}を使った強い盤面</b>${['3','4','5'].map(l=>u.boards[l].length?u.boards[l].map(b=>row(l,b)).join(''):`<div class="sb"><span class="sl">Lv${l}</span><div class="ts">${l==='3'&&u.cost>2?'コスト3なので、Lv3ではまだ引けない':'データが少ない'}</div></div>`).join('')}<div class="ta"><b>${esc(u.name)}がいる盤面のラウンド勝率</b></div><div class="pc">Lv4 ${u.win[4]}% <span class="ts">(全体 ${es.mean[4]}%)</span>　Lv5 ${u.win[5]}% <span class="ts">(全体 ${es.mean[5]}%)</span></div>${on.length?`<div class="ts">序盤に使う構成: ${tt(on)}</div>`:''}<div class="ts">${end.length?`最後まで残る構成: ${tt(end)}`:'最後の盤面には残らない。強い間だけ使って入れ替える'}</div><div class="tx">%は盤面のラウンド勝率。各構成でよく使われるLv4・5の盤面の集計。Lv3のデータは無く、Lv4の強い盤面に共通する3体を目安に出した</div>`});
  const strong=es?`<div class="grp"><div class="lab" title="Lv4〜5(ステージ2〜3-2ごろ)でラウンドに勝ちやすい駒。数字はその駒がいるLv5の盤面のラウンド勝率。最後の盤面に残るかは関係なく選んでいる">序盤に強い駒<small> Lv5の勝率・後で抜いてよい</small></div><div class="ulist sul">${es.units.map(u=>`<button class="chip uchip" data-k="st:${esc(u.id)}" data-c="${u.comps.filter(id=>id in byId).join(',')}" data-p="s:${esc(u.id)}" aria-pressed="false">${unit(u)}<b class="num">${u.win[5]}%</b></button>`).join('')}</div></div>`:'';
+ document.getElementById('fl1c').innerHTML=`<div class="grp"><div class="lab" title="序盤にこの駒を引いたら、その構成に進みやすい。ほかの構成の序盤には入らず、最後の盤面まで使う駒(1構成3体まで)。各構成のLv4〜5で一番多い盤面から。${C.filter(c=>c.earlyNote).map(c=>esc(carry(c).name)).join('と')}は序盤の形が決まっていないので入れていない">引いたらこの構成へ<small> 最後まで使う駒</small></div><div class="cores">${byComp.map(c=>`<div><div class="small" style="margin-top:3px">${esc(c.title)}</div><div class="ulist">${core.filter(x=>x.cs[0]===c.id).map(uchip).join('')}</div></div>`).join('')}</div></div>`;
  return strong+`<div class="grp"><div class="lab" title="2つ以上の構成の序盤に入るコスト2〜3の駒。×は構成の数">進行しやすい駒<small> 2つ以上の構成の序盤に入る</small></div><div class="ulist">${flex.map(uchip).join('')}</div></div>
- <div class="grp"><div class="lab" title="押すと、序盤にその駒を使う構成が光る。カーソルを合わせると、行き先の構成とLv4〜6の盤面が出る">コスト1が早く★2になったら<small> カーソルで進行</small></div><div class="ulist">${ones.map(({u,cs})=>`<button class="chip uchip" data-k="one:${esc(u.id)}" data-c="${cs.join(',')}" data-p="p:${esc(u.id)}" aria-pressed="false">${unit(u)}</button>`).join('')}</div></div>
- <div class="grp"><div class="lab" title="序盤にこの駒を引いたら、その構成に進みやすい。ほかの構成の序盤には入らず、最後の盤面まで使う駒(1構成3体まで)。各構成のLv4〜5で一番多い盤面から。${C.filter(c=>c.earlyNote).map(c=>esc(carry(c).name)).join('と')}は序盤の形が決まっていないので入れていない">引いたらこの構成へ<small> 最後まで使う駒</small></div><div class="cores">${byComp.map(c=>`<div><div class="small" style="margin-top:3px">${esc(c.title)}</div><div class="ulist">${core.filter(x=>x.cs[0]===c.id).map(uchip).join('')}</div></div>`).join('')}</div></div>`;
+ <div class="grp"><div class="lab" title="押すと、序盤にその駒を使う構成が光る。カーソルを合わせると、行き先の構成とLv4〜6の盤面が出る">コスト1が早く★2になったら<small> カーソルで進行</small></div><div class="ulist">${ones.map(({u,cs})=>`<button class="chip uchip" data-k="one:${esc(u.id)}" data-c="${cs.join(',')}" data-p="p:${esc(u.id)}" aria-pressed="false">${unit(u)}</button>`).join('')}</div></div>`;
 }
 document.getElementById('fl1u').innerHTML=earlyUnits();
 const styleOf=s=>C.filter(c=>s.includes(c.style)).map(c=>c.id);
@@ -491,10 +494,10 @@ document.getElementById('fl3').innerHTML=`
  <div class="grp"><div class="lab">紋章が出るオーグメント</div><div class="chips">${augChips(fa.emblem,[])}</div><div class="to">→ 出た紋章を下の「持っている紋章」で押す</div></div>
  <div class="grp"><div class="lab">持っている紋章<small class="small">(その構成の特性で、よく使われる物)</small></div><div class="chips">${Object.entries(emb).map(([id,cs])=>chip('e:'+id,id,embName[id],cs,'ic',true)).join('')}</div></div>
  <div class="grp"><div class="lab">HPと連勝・連敗</div><div class="chips">${chip('h:win','','連勝・HP70以上',styleOf(['fast9']))}${chip('h:mid','','HP40〜70',styleOf(['fast8']))}${chip('h:low','','連敗・HP40以下',styleOf(['fast8']))}</div>
- <div class="to">連勝中はLv9のゼリ・ザヤも狙える。HPが少なければ、4-1(Lv7)か4-2(Lv8)でロールして盤面を作る。リロールに行くかは3-2までに「同じ駒のペア+リロール系オーグメント」で決め、HPが減ってからは移らない。</div></div>
+ <div class="to">連勝中: Lv9のゼリ・ザヤも狙える。<br>HPが少ない: 4-1(Lv7)か4-2(Lv8)でロール。<br>リロールに行くかは3-2までに決める。</div></div>
  <div class="grp"><div class="lab">解放(解)が必要な主力</div><div class="to">駒にカーソルを合わせると解放の条件が出る</div><div class="ulist">${C.flatMap(c=>c.board.filter(u=>u.unlock&&(u.id===carry(c)?.id||u.cost>=4))).filter((u,i,a)=>a.findIndex(v=>v.id===u.id)===i).map(u=>unit(u)).join('')}</div></div>`;
 // conditional comps: high 1st-place rate when their condition lines up (cond is hand-written in make_data.py)
-document.getElementById('rank').insertAdjacentHTML('beforebegin',`<div class="grp cgrp"><div class="lab" title="1位率は高いが試合数が少ない構成。条件に当てはまったら押す">条件がそろえば1位を狙える<small> 当てはまったら押す</small></div>${C.filter(c=>c.cond).sort((a,b)=>b.stats.win-a.stats.win).map(c=>`<button class="chip cond" data-k="cd:${c.id}" data-c="${c.id}" aria-pressed="false">${ic(carry(c).id,'ic sm')}<span><b>${esc(c.title)}</b> <em>1位${c.stats.win}%</em><br><small>${esc(c.cond)}</small></span></button>`).join('')}</div>`);
+document.getElementById('rank').insertAdjacentHTML('beforebegin',`<div class="grp cgrp"><div class="lab" title="1位率は高いが試合数が少ない構成。条件に当てはまったら押す">条件がそろえば1位を狙える<small> 当てはまったら押す</small></div>${C.filter(c=>c.cond).sort((a,b)=>b.stats.win-a.stats.win).map(c=>`<button class="chip cond" data-k="cd:${c.id}" data-c="${c.id}" aria-pressed="false" title="${esc(c.cond)}">${ic(carry(c).id,'ic sm')}<span><b>${esc(c.title)}</b> <em>1位${c.stats.win}%</em><br><small>${esc(c.cond)}</small></span></button>`).join('')}</div>`);
 const rank=document.getElementById('rank');
 function drawRank(){
   // items, augments, emblems, HP decide the match; units only break ties, because early units are often sold on the way to a comp (user, 2026-12-12)
@@ -516,7 +519,7 @@ document.getElementById('flow').addEventListener('click',e=>{const b=e.target.cl
  b.setAttribute('aria-pressed',on);on?sel.add(b.dataset.k):sel.delete(b.dataset.k);drawMade();drawRank()});
 function reset(){sel.clear();document.querySelectorAll('.chip').forEach(b=>{b.setAttribute('aria-pressed','false');delete b.dataset.n});drawMade();drawRank()}
 document.getElementById('reset').addEventListener('click',reset);
-document.getElementById('hpnote').innerHTML='並び順: アイテム・オーグメント等の数(主力のアイテムが作れれば+1) → 駒の数 → 平均順位。駒だけでは絞らない。左が橙の行は条件付き。右のアイコンは集める素材。';
+document.getElementById('hpnote').title='金の枠が一番合う構成、明るい行も候補。並び順: アイテム・オーグメントの数 → 駒の数 → 平均順位。左が橙の行は条件付き。';
 drawMade();drawRank();
 
 /* ---------- ② comps: one page per comp ---------- */
@@ -602,7 +605,7 @@ clist.innerHTML='<div class="cbtns">'+CS.map((c,i)=>`<button data-id="${c.id}"${
  <div class="olist" data-ol="r" hidden>${RT.map(c=>`<button type="button" class="rrow" data-id="${esc(c.id)}">${unit(carry(c),false)}<b>${esc(c.title)}</b><small>${esc(c.retired)}に外した・当時の平均 <span class="num">${c.stats.avg.toFixed(2)}</span></small></button>`).join('')||'<div class="small">まだ無い。選び直しで外れた構成がここに残る。</div>'}</div></div>`;
 const setOv=k=>{clist.querySelectorAll('[data-ov]').forEach(b=>b.setAttribute('aria-selected',b.dataset.ov===k));clist.querySelectorAll('[data-ol]').forEach(l=>l.hidden=l.dataset.ol!==k)};
 let cur=CS[0].id;try{const v=localStorage.getItem('tft-comp');if(byId[v])cur=v}catch(e){}
-function openComp(id){hideTip();cur=id;if(id[0]==='r')setOv('r');cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-current',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest'})});try{localStorage.setItem('tft-comp',id)}catch(e){}}
+function openComp(id){hideTip();cur=id;if(id[0]==='r')setOv('r');cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-current',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest'})});try{localStorage.setItem('tft-comp',id)}catch(e){}fitPage()}
 async function copyText(t){
  try{await navigator.clipboard.writeText(t);return true}catch(e){}
  const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
@@ -637,7 +640,7 @@ const groups=[['reroll5','リロール(Lv5〜6)'],['reroll6','リロール(Lv6)'
 document.getElementById('tl').innerHTML=`<div></div><div class="axis"><span>ステージ2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>`+groups.map(([s,l])=>{
  const cs=C.filter(c=>c.style===s);const lv={};cs.forEach(c=>c.levels.forEach(([L,at])=>(lv[L]??=[]).push(stg(at))));
  const roll=Math.round(cs.reduce((a,c)=>a+Number(c.rollLevel),0)/cs.length);
- const mk=Object.entries(lv).filter(([L])=>L<10).map(([L,a])=>{const x=a.reduce((p,q)=>p+q,0)/a.length;const st=Math.floor(x)+2,r=Math.round((x%1)*7)+1;return `<div class="mk${Number(L)===roll?' roll':''}" style="left:${Math.min(98,x/4*100)}%"><b>Lv${L}</b>${st}-${r}</div>`}).join('');
+ const mk=Object.entries(lv).filter(([L])=>L<10).map(([L,a])=>{const x=a.reduce((p,q)=>p+q,0)/a.length;if(x<0)return'';/* stage 1: left of the axis */const st=Math.floor(x)+2,r=Math.round((x%1)*7)+1;return `<div class="mk${Number(L)===roll?' roll':''}" style="left:${Math.max(2,Math.min(98,x/4*100))}%"><b>Lv${L}</b>${st}-${r}</div>`}).join('');
  return `<div><span class="tag t-${s}">${esc(l)}</span><div class="small">${cs.map(c=>esc(c.title)).join('、')}</div></div><div class="track">${mk}</div>`}).join('');
 document.getElementById('econ').innerHTML=`
  <div class="panel"><div class="h2">ゴールドの基本</div><ul class="tight small">
@@ -670,7 +673,7 @@ document.getElementById('foot').innerHTML=`出典: <a href="https://www.metatft.
 
 /* ---------- tabs ---------- */
 const tabs=[...document.querySelectorAll('#tabs button')];
-function show(t){hideTip();tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==t);try{localStorage.setItem('tft-tab',t)}catch(e){}if(location.hash!=='#'+t)history.replaceState(null,'','#'+t)}
+function show(t){hideTip();tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==t);try{localStorage.setItem('tft-tab',t)}catch(e){}if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);fitPage()}
 tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));
 document.addEventListener('keydown',e=>{if(e.target.closest?.('input,textarea,select')||e.ctrlKey||e.metaKey||e.altKey)return;const i='123456'.indexOf(e.key);if(i>=0)show(tabs[i].dataset.t);if(e.key==='Escape')reset();
  if(!document.getElementById('comps').hidden&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();const k=CS.findIndex(c=>c.id===cur);openComp(CS[k<0?0:(k+(e.key==='ArrowDown'?1:CS.length-1))%CS.length].id)}});
@@ -831,7 +834,7 @@ const NG=(()=>{
 ${esc(d.desc)}</div>
   ${el.dataset.ul?`<div class="tu">解放: ${esc(el.dataset.ul)}</div>`:''}${host?`<div class="tx">${esc(host.dataset.x)}</div>`:''}<div class="tx">数値は ★1/★2/★3</div>`};
  const place=(x,y)=>{const r=tip.getBoundingClientRect();x+=14;y+=14;
-  if(x+r.width>innerWidth-6)x-=r.width+28;if(y+r.height>innerHeight-6)y=Math.max(6,innerHeight-r.height-6);tip.style.left=x/ZOOM+'px';tip.style.top=y/ZOOM+'px'};
+  if(x+r.width>innerWidth-6)x-=r.width+28;if(y+r.height>innerHeight-6)y=Math.max(6,innerHeight-r.height-6);tip.style.left=x+'px';tip.style.top=y+'px'};
  const open=(el,x,y)=>{if(el===on)return;on=el;const h=!el?'':el.dataset.p?PROG[el.dataset.p]||'':card(el);
   if(!h){tip.style.display='none';return}tip.innerHTML=h;tip.style.display='block';place(x,y)};
  hideTip=()=>{tip.style.display='none';on=null};
