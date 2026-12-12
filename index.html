@@ -102,7 +102,7 @@ img.tr{background:#2b2550;padding:3px}
 .clist button small{font-size:11.5px;color:var(--dim)}
 .clist button[aria-current=true]{border-color:var(--gold);background:#2b2412;box-shadow:0 0 0 1px var(--gold) inset}
 .clist .hint{margin:4px 2px 0}
-.clist{height:calc(100vh - 115px)} /* keep the page at one screen; the comp list and the off-meta list each scroll inside */.clist>*{flex:none}.clist>.cbtns{flex:3 1 0;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:5px;padding-right:3px;scrollbar-width:thin}.cbtns>*{flex:none}.clist>.off{flex:2 1 0;min-height:60px;display:flex;flex-direction:column}.atag{border:1px solid var(--ln);border-radius:4px;padding:0 3px;font-size:10.5px}.off .olist{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
+.clist{height:calc(var(--vh,100vh) - 115px)} /* keep the page at one screen; the comp list and the off-meta list each scroll inside */.clist>*{flex:none}.clist>.cbtns{flex:3 1 0;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:5px;padding-right:3px;scrollbar-width:thin}.cbtns>*{flex:none}.clist>.off{flex:2 1 0;min-height:60px;display:flex;flex-direction:column}.atag{border:1px solid var(--ln);border-radius:4px;padding:0 3px;font-size:10.5px}.off .olist{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
 .off{margin-top:8px;border-top:1px dashed var(--ln);padding-top:5px}
 .otab{display:flex;gap:4px}.clist .ot{display:block;flex:1;background:none;border:1px solid var(--ln);border-radius:6px;color:var(--dim);font-size:12.5px;font-weight:700;padding:2px 4px;text-align:center}.clist .ot[aria-selected=true]{color:var(--gold);border-color:var(--gold)}.ot small{font-weight:400}
 .clist .rrow{width:100%;margin-top:5px;padding:3px 6px}.clist .rrow b{font-size:13px}.rtag{border:1px solid #8a6a3a;color:#e0b070;border-radius:6px;padding:1px 6px;font-size:12px;white-space:nowrap;flex:none}
@@ -257,7 +257,7 @@ body[data-theme=game] header{border-bottom:1px solid transparent;border-image:li
 body[data-theme=game] .panel{border:1px solid #8c6f34;box-shadow:inset 0 0 0 3px rgba(9,20,34,.9),inset 0 0 0 4px rgba(201,162,90,.35),0 6px 20px rgba(0,0,0,.5);border-radius:4px}
 body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426;border-radius:3px}
 /* ねぎお式: the owner's own sheet, edited in the page and kept in this browser */
-.ng{display:grid;grid-template-columns:300px minmax(0,1fr) 360px;gap:12px;height:calc(100vh - 113px)} /* header + main padding; measure.py fails if this no longer fits */
+.ng{display:grid;grid-template-columns:300px minmax(0,1fr) 360px;gap:12px;height:calc(var(--vh,100vh) - 115px)} /* header + main padding; measure.py fails if this no longer fits */
 .ng>.panel{display:flex;flex-direction:column;min-height:0}
 .ng .scroll{overflow:auto;min-height:0;flex:1}
 .ng input[type=text],.ng select,.ng textarea{width:100%;background:var(--pn2);color:var(--ink);border:1px solid var(--ln);border-radius:6px;padding:6px 8px;font:inherit;font-size:14px}
@@ -394,6 +394,11 @@ const metaEl=document.getElementById('meta');metaEl.title=`${m.set}・統計: Me
 metaEl.innerHTML=`MetaTFT ${esc(m.rank)} <span class="num">${m.boards.toLocaleString()}</span>盤面・${esc(m.fetched.slice(5).replace('-','/'))}取得 <span class="warn">・暫定</span>`;
 
 /* ---------- ① flow ---------- */
+// The pages are laid out for 1080px of height. A browser's tabs and address bar take some of it, so shrink everything to the window.
+// ZOOM is needed wherever mouse positions (window px) are written back as CSS lengths. Narrow windows use the stacked layout and scroll.
+let ZOOM=1;
+const fitWindow=()=>{ZOOM=innerWidth>1300?Math.max(.6,Math.min(1,innerHeight/1080)):1;document.body.style.zoom=ZOOM;document.body.style.setProperty('--vh',innerHeight/ZOOM+'px')};
+fitWindow();addEventListener('resize',fitWindow);
 const sel=new Set();
 const itemIc=(it,cls='ic')=>`<span title="${esc(it.name)}">${ic(it.id,cls)}</span>`;
 // comps by the main unit's damage type; every comp is in exactly one list (check.py)
@@ -826,7 +831,7 @@ const NG=(()=>{
 ${esc(d.desc)}</div>
   ${el.dataset.ul?`<div class="tu">解放: ${esc(el.dataset.ul)}</div>`:''}${host?`<div class="tx">${esc(host.dataset.x)}</div>`:''}<div class="tx">数値は ★1/★2/★3</div>`};
  const place=(x,y)=>{const r=tip.getBoundingClientRect();x+=14;y+=14;
-  if(x+r.width>innerWidth-6)x-=r.width+28;if(y+r.height>innerHeight-6)y=Math.max(6,innerHeight-r.height-6);tip.style.left=x+'px';tip.style.top=y+'px'};
+  if(x+r.width>innerWidth-6)x-=r.width+28;if(y+r.height>innerHeight-6)y=Math.max(6,innerHeight-r.height-6);tip.style.left=x/ZOOM+'px';tip.style.top=y/ZOOM+'px'};
  const open=(el,x,y)=>{if(el===on)return;on=el;const h=!el?'':el.dataset.p?PROG[el.dataset.p]||'':card(el);
   if(!h){tip.style.display='none';return}tip.innerHTML=h;tip.style.display='block';place(x,y)};
  hideTip=()=>{tip.style.display='none';on=null};
