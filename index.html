@@ -85,7 +85,8 @@ img.tr{background:#2b2550;padding:3px}
 .rank .row{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:8px;align-items:center;padding:4px 8px;border-radius:9px;border:1px solid transparent;transition:opacity .15s}
 .rank .row.hit{border-color:var(--gold);background:#2b2412}
 .rank .row.cond{border-left:3px solid #c0703c}
-.rank.sel .row:not(.hit){opacity:.35}
+.rank.sel .row:not(.hit,.near){opacity:.5}
+.rank .row.near{border-color:var(--ln);background:#131f33}
 .rank .sc{font-size:20px;color:var(--gold);text-align:right;min-width:24px}
 .rank .rt{min-width:0}.rank .nm,.rank .rt .sub{display:block}.rank .nm{font-weight:700}
 .rank .sub{font-size:12px;color:var(--dim)}
@@ -325,7 +326,7 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
     <div class="panel lane"><div class="step">① ステージ2(1-2〜2-1)</div><div class="h2">素材と駒で方向を見る<small>多い物・持っている駒を押す</small></div><div class="l1"><div id="fl1"></div><div id="fl1u"></div></div></div>
     <div class="panel lane"><div class="step">② 2-1 / 3-2 オーグメント</div><div class="h2">型を決める<small>リロールか、レベルか</small></div><div id="lg2"></div><div id="fl2"></div></div>
     <div class="panel lane"><div class="step">③ 3-2まで 駒と紋章</div><div class="h2">行き先を確定<small>構成に迷ったら見る</small></div><div id="fl3"></div></div>
-    <div class="panel"><div class="h2">合う構成<small>押した数で光る・行を押すと構成ページ</small><button class="btn" id="reset" style="margin-left:auto;min-height:34px;padding:4px 12px">リセット(Esc)</button></div><div class="rank" id="rank"></div>
+    <div class="panel"><div class="h2">合う構成<small>金=一番合う・明るい行も候補</small><button class="btn" id="reset" style="margin-left:auto;min-height:34px;padding:4px 12px">リセット(Esc)</button></div><div class="rank" id="rank"></div>
       <div class="hint" id="hpnote"></div></div>
   </div>
 </section>
@@ -475,12 +476,14 @@ function drawRank(){
   const order=[...C].sort((a,b)=>score[b.id]-score[a.id]||a.stats.avg-b.stats.avg);
   const any=sel.size>0;const best=Math.max(...Object.values(score));
   rank.classList.toggle('sel',any&&best>0);
-  rank.innerHTML=order.map(c=>`<button type="button" class="row${any&&score[c.id]===best&&best>0?' hit':''}${c.cond?' cond':''}" data-open="${esc(c.id)}" title="押すとこの構成のページを開く${c.cond?'・条件付き':''}">${unit(carry(c),false)}<span class="rt"><span class="nm">${esc(c.title)} <span class="tag t-${esc(c.style)}">${esc(c.styleLabel)}</span></span><span class="sub">平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${c.stats.win}%</span>・トップ4 <span class="num">${c.stats.top4}%</span> <span title="集める素材">${c.components.slice(0,3).map(x=>ic(x.id,'ic sm')).join('')}</span></span></span><span class="sc num">${any?score[c.id]:''}</span></button>`).join('');
+  // best matches get the gold frame; one press fewer, or the first 6 that match anything, stay lit too (user, 2026-12-12: the best alone was too narrow)
+  const mark=(c,i)=>{const s=score[c.id];return !any||s<1?'':s===best?' hit':s>=best-1||i<6?' near':''};
+  rank.innerHTML=order.map((c,i)=>`<button type="button" class="row${mark(c,i)}${c.cond?' cond':''}" data-open="${esc(c.id)}" title="押すとこの構成のページを開く${c.cond?'・条件付き':''}">${unit(carry(c),false)}<span class="rt"><span class="nm">${esc(c.title)} <span class="tag t-${esc(c.style)}">${esc(c.styleLabel)}</span></span><span class="sub">平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${c.stats.win}%</span>・トップ4 <span class="num">${c.stats.top4}%</span> <span title="集める素材">${c.components.slice(0,3).map(x=>ic(x.id,'ic sm')).join('')}</span></span></span><span class="sc num">${any?score[c.id]:''}</span></button>`).join('');
 }
 document.getElementById('flow').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);on?sel.add(b.dataset.k):sel.delete(b.dataset.k);drawRank()});
 function reset(){sel.clear();document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed','false'));drawRank()}
 document.getElementById('reset').addEventListener('click',reset);
-document.getElementById('hpnote').innerHTML='並び順: 押した数 → 平均順位。平均4.5より良ければ強い部類(エメラルド以上)。左が橙の行は条件付き。右のアイコンは集める素材。';
+document.getElementById('hpnote').innerHTML='行を押すと構成ページ。並び順: 押した数 → 平均順位。平均4.5より良ければ強い部類(エメラルド以上)。左が橙の行は条件付き。右のアイコンは集める素材。';
 drawRank();
 
 /* ---------- ② comps: one page per comp ---------- */
