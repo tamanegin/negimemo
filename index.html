@@ -201,6 +201,10 @@ img.xs{width:16px;height:16px;border-radius:3px}
 .rank .row{width:100%;text-align:left;background:none;color:inherit;font:inherit;cursor:pointer;grid-template-columns:34px minmax(0,1fr) auto;padding:2px 6px;gap:6px}
 .rank .u{width:34px}.rank .u img{width:32px;height:32px}.rank .nm{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rank .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11.5px;margin-top:0;font-weight:400} /* not the comp page's .sub heading */.rank .sub .ic.sm{width:16px;height:16px}
+.parts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:4px 0}.parts .chip{justify-content:center;position:relative}.parts .chip img{width:30px;height:30px}
+.parts .chip[data-n="2"]::after{content:'×2';position:absolute;top:-5px;right:-3px;font:700 12px/1.3 "Barlow Condensed";background:var(--gold);color:#1a1405;border-radius:4px;padding:0 3px}
+.made{height:232px;overflow:auto;border-top:1px solid var(--ln);padding-top:4px}.makes{display:flex;gap:8px;align-items:center;padding:2px 0}.makes>span+span{display:flex;flex-wrap:wrap;gap:2px;align-items:center}
+.lean{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:4px 0}.lean .chip{flex-direction:column;gap:0;padding:4px;line-height:1.3}.lean small{font-size:11px;color:var(--dim)}
 .chip.cond{display:flex;align-items:center;gap:6px;width:100%;text-align:left;margin:2px 0;padding:2px 6px;line-height:1.2;min-height:0}
 .cgrp{margin-bottom:6px}.cgrp .lab small{color:var(--dim);font-weight:400;font-size:11px}
 .rank .nm,.rank .sub{line-height:1.25}
@@ -324,7 +328,7 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
 <main>
 <section id="flow">
   <div class="flow">
-    <div class="panel lane"><div class="step">① ステージ2(1-2〜2-1)</div><div class="h2">素材と駒で方向を見る<small>アイテムが優先・駒は参考</small></div><div class="l1"><div id="fl1"></div><div id="fl1u"></div></div></div>
+    <div class="panel lane"><div class="step">① ステージ2(1-2〜2-1)</div><div class="h2">引けたアイテムから行きやすい構成を見る<small>駒は参考</small></div><div class="l1"><div id="fl1"></div><div id="fl1u"></div></div></div>
     <div class="panel lane"><div class="step">② 2-1 / 3-2 オーグメント</div><div class="h2">型を決める<small>リロールか、レベルか</small></div><div id="lg2"></div><div id="fl2"></div></div>
     <div class="panel lane"><div class="step">③ 3-2まで 駒と紋章</div><div class="h2">行き先を確定<small>構成に迷ったら見る</small></div><div id="fl3"></div></div>
     <div class="panel"><div class="h2">合う構成<small>金=一番合う・明るい行も候補</small><button class="btn" id="reset" style="margin-left:auto;min-height:34px;padding:4px 12px">リセット(Esc)</button></div><div class="rank" id="rank"></div>
@@ -390,20 +394,30 @@ metaEl.innerHTML=`MetaTFT ${esc(m.rank)} <span class="num">${m.boards.toLocaleSt
 
 /* ---------- ① flow ---------- */
 const sel=new Set();
+const itemIc=(it,cls='ic')=>`<span title="${esc(it.name)}">${ic(it.id,cls)}</span>`;
+// comps by the main unit's damage type; every comp is in exactly one list (check.py)
+const LEAN={ad:['430000','430002','430015','430053','430010','430022','430026','430037'],ap:['430024','430027','430012','430044','430008']};
+// "both": another damage unit on the board uses the other type, so either kind of item finds a holder
+LEAN.both=C.filter(c=>{const other=LEAN.ad.includes(c.id)?'魔力':'攻撃力';return c.builds.some(b=>{const r=D.units[b.unit.id].role;return b.unit.id!==c.carry.id&&r.startsWith(other)&&!r.includes('タンク')})}).map(c=>c.id);
 const chip=(key,iconId,label,comps,cls='ic',iconOnly=false)=>`<button class="chip" data-k="${esc(key)}" data-c="${comps.join(',')}" aria-pressed="false"${iconOnly?` title="${esc(label)}" aria-label="${esc(label)}" style="padding:3px"`:''}>${iconId?ic(iconId,cls+' sm'):''}${iconOnly?'':esc(label)}</button>`;
 // a component fits a comp if it is one of its 3 most needed, or goes into the main unit's own items
 const partsOf=Object.fromEntries(Object.entries(D.recipes).map(([k,v])=>[v.id,k.split('|')]));
 const carryParts=c=>c.builds.filter(b=>b.unit.id===carry(c).id).flatMap(b=>b.items.flatMap(i=>partsOf[i.id]||[]));
 const compsUsing=cid=>C.filter(c=>c.components.slice(0,3).some(x=>x.id===cid)||carryParts(c).includes(cid)).map(c=>c.id);
 const CP=Object.fromEntries(D.components.map(x=>[x.id,x]));
-const g1=[
-  ['弓が多い(攻撃速度)',['DA_Component_RecurveBow'],'攻撃速度の連射役。ヴェイン、ケイル、カイ＝サ、ジグス'],
-  ['剣・手袋が多い',['DA_Component_BFSword','DA_Component_SparringGloves'],'物理のクリティカル(ジン、ゼリ、ザヤ、アッシュ、キヤナ、ドレイヴン)。手袋はジュエルにもなる(ニーコ、アーリ、ケイル)'],
-  ['ロッド・涙が多い',['DA_Component_NeedlesslyLargeRod','DA_Component_TearOfTheGoddess'],'魔法。アーリ、ニーコ、ジグス、オーロラ、メル'],
-  ['ベルト・ベスト・マント',['DA_Component_GiantsBelt','DA_Component_ChainVest','DA_Component_NegatronCloak'],'前衛用。どの構成でも使う。①は他の素材で決める'],
-];
-document.getElementById('fl1').innerHTML=g1.map(([lab,ids,to])=>`<div class="grp"><div class="lab">${esc(lab)}</div><div class="chips">${ids.map(id=>chip('c:'+id,id,CP[id].name,compsUsing(id),'ic',true)).join('')}</div><div class="to">→ ${esc(to)}</div></div>`).join('')
- +`<div class="grp"><div class="lab">へら・フライパン</div><div class="to">紋章になる。③の「紋章」へ。迷ったら へら2つの${ic('DA_TacticiansCrown','ic sm')}(王冠)も強い。</div></div>`;
+// ① the components drawn so far: press once per copy (0, 1, 2). Below them, what they make and whose main unit wants it (user, 2026-12-12)
+const PARTS=['DA_Component_BFSword','DA_Component_RecurveBow','DA_Component_SparringGloves','DA_Component_NeedlesslyLargeRod','DA_Component_TearOfTheGoddess','DA_Component_ChainVest','DA_Component_NegatronCloak','DA_Component_GiantsBelt','DA_Component_Spatula','DA_Component_FryingPan'];
+// items a main unit plays well: its build, plus the recommended ones that cost at most a quarter place
+const goodItems=c=>new Set([...c.builds.filter(b=>b.unit.id===carry(c).id).flatMap(b=>[...b.items,...b.rec.filter(r=>r.delta<=.25)]).map(i=>i.id),...c.emblems.map(e=>e.id)]);
+const MAKES=Object.entries(D.recipes).map(([k,v])=>({parts:k.split('|'),it:v,cs:C.filter(c=>goodItems(c).has(v.id))}));
+document.getElementById('fl1').innerHTML=`<div class="grp"><div class="lab">引けたアイテムを選ぶ<small> 2個あれば2回押す</small></div><div class="parts">${PARTS.map(id=>chip('c:'+id,id,CP[id].name,compsUsing(id),'ic',true)).join('')}</div><div class="made" id="made"></div></div>`;
+const drawn=()=>Object.fromEntries([...document.querySelectorAll('.parts .chip')].map(b=>[b.dataset.k.slice(2),+(b.dataset.n||0)]));
+// items the drawn components can complete; with a single component, the items it goes into
+const makeable=n=>{const one=Object.values(n).reduce((a,b)=>a+b,0)===1;
+ return MAKES.filter(({parts:[a,b]})=>one?n[a]||n[b]:a===b?n[a]>1:n[a]&&n[b])};
+function drawMade(){const n=drawn(),k=Object.values(n).reduce((a,b)=>a+b,0),list=makeable(n).filter(m=>k>1||m.cs.length).sort((a,b)=>b.cs.length-a.cs.length);
+ document.getElementById('made').innerHTML=!k?'<div class="to">素材を押すと、作れるアイテムと、それを主力が使う構成が出る</div>'
+  :`<div class="small">${k>1?'今の素材で作れる':'あと1つで作れる'} → 主力が使う構成</div>`+list.map(m=>`<div class="makes">${itemIc(m.it,'ic sm')}<span>${m.cs.length?m.cs.map(c=>`<span data-u="${esc(carry(c).id)}" title="${esc(c.title)}">${ic(carry(c).id,'ic sm')}</span>`).join(''):'<small>前衛・サブ用</small>'}</span></div>`).join('')}
 // hover cards of the flow tab's 1-cost and artifact chips (read by the #tip script)
 const PROG={};
 function earlyUnits(){
@@ -446,7 +460,7 @@ const augChips=(arr,comps)=>[...arr].sort(byRank(a=>a)).map(a=>augChip(a,comps))
 const heroChip=h=>`<button class="chip ra-${esc(h.rarity)}" data-k="a:${esc(h.id)}" data-c="${h.near.join(',')}" aria-pressed="false" title="${esc(h.name)}・${RA[h.rarity]||''}・評価 ${esc(h.tier)}・Lv${h.lv}でリロールして★3: ${esc(h.units.map(u=>u.name).join('、'))}・ゴールド以上 平均${h.gold.avg.toFixed(2)}(${h.gold.n.toLocaleString()}試合)${h.near.length?'・押すと近い構成が光る':''}">${augIc(h)}${esc(h.units[0]?.name||h.name)}<i class="gr g-${esc(h.tier)}">${esc(h.tier)}</i></button>`;
 document.getElementById('lg2').innerHTML=legend;
 // item augments sit under ① materials: they decide the same thing (physical or magic)
-document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab">②で物理 / 魔法のアイテムが来る</div><div class="chips">${augChips(fa.ad,['430000','430002','430015','430053','430010','430022','430026','430037'])}${augChips(fa.ap,['430024','430027','430012','430044','430008'])}</div><div class="to">→ 剣系は物理の構成、杖・涙系は魔法の構成へ</div></div>`);
+document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab">②で物理 / 魔法のアイテムが来る</div><div class="chips">${augChips(fa.ad,LEAN.ad)}${augChips(fa.ap,LEAN.ap)}</div><div class="to">→ 剣系は物理の構成、杖・涙系は魔法の構成へ</div></div>`);
 // artifacts drawn early: the comps that use each one (each comp page's "アーティファクトの使用例"), best average with it first
 {const art={};C.forEach(c=>c.artifactUse.forEach(x=>(art[x.id]??={x,us:[]}).us.push({c,x})));
  const arts=Object.values(art).map(o=>({...o,us:o.us.sort((a,b)=>a.x.avg-b.x.avg)})).sort((a,b)=>a.us[0].x.avg-b.us[0].x.avg);
@@ -465,6 +479,7 @@ const mains=c=>c.builds.map(b=>b.unit).filter(u=>u.cost>=4&&!u.unlock&&!D.units[
 const keyUnits=[...new Map(C.flatMap(mains).map(u=>[u.id,u])).values()].sort((a,b)=>a.cost-b.cost);
 const unitComps=uid=>C.filter(c=>mains(c).some(u=>u.id===uid)).map(c=>c.id);
 document.getElementById('fl3').innerHTML=`
+ <div class="grp"><div class="lab">持っているアイテムはどちら寄り？<small> 1つ選ぶ</small></div><div class="lean">${[['ad','AD寄り','剣・弓・グローブ','主力が物理の構成'],['ap','AP寄り','ロッド・涙','主力が魔法の構成'],['both','どちらもいける','混ざっている','物理と魔法の両方に、アイテムを持つ攻撃役がいる構成']].map(([k,l,s,t])=>`<button class="chip" data-k="t:${k}" data-c="" aria-pressed="false" title="${t}: ${esc(LEAN[k].map(id=>byId[id].title).join('、'))}"><b>${l}</b><small>${s}</small></button>`).join('')}</div></div>
  <div class="grp"><div class="lab">揃いがいい主力<small> コスト4・5(解放なし)</small></div><div class="chips">${keyUnits.map(u=>chip('u:'+u.id,u.id,u.name,unitComps(u.id))).join('')}</div></div>
  <div class="grp"><div class="lab">紋章が出るオーグメント</div><div class="chips">${augChips(fa.emblem,[])}</div><div class="to">→ 出た紋章を下の「持っている紋章」で押す</div></div>
  <div class="grp"><div class="lab">持っている紋章<small class="small">(その構成の特性で、よく使われる物)</small></div><div class="chips">${Object.entries(emb).map(([id,cs])=>chip('e:'+id,id,embName[id],cs,'ic',true)).join('')}</div></div>
@@ -479,23 +494,27 @@ function drawRank(){
   const score=Object.fromEntries(C.map(c=>[c.id,0])),units=Object.fromEntries(C.map(c=>[c.id,new Set()]));
   document.querySelectorAll('.chip[aria-pressed=true]').forEach(b=>{const [,kind,key]=b.dataset.k.match(/^(\w+):(.*)$/),isUnit=['eu','one','st','u'].includes(kind);
     b.dataset.c.split(',').forEach(id=>{if(id in score)isUnit?units[id].add(key):score[id]++})});
-  const order=[...C].sort((a,b)=>score[b.id]-score[a.id]||units[b.id].size-units[a.id].size||a.stats.avg-b.stats.avg);
-  const any=sel.size>0;const best=Math.max(...Object.values(score));
-  rank.classList.toggle('sel',best>0); // units alone never dim a comp
+  makeable(drawn()).length&&Object.values(drawn()).reduce((a,b)=>a+b,0)>1&&new Set(makeable(drawn()).flatMap(m=>m.cs.map(c=>c.id))).forEach(id=>score[id]++); // +1: the drawn components complete an item for the main unit
+  const lean=document.querySelector('.lean .chip[aria-pressed=true]')?.dataset.k.slice(2),fits=c=>!lean||LEAN[lean].includes(c.id); // the chosen damage type is a filter, not a point
+  const order=[...C].sort((a,b)=>fits(b)-fits(a)||score[b.id]-score[a.id]||units[b.id].size-units[a.id].size||a.stats.avg-b.stats.avg);
+  const any=sel.size>0;const best=Math.max(...C.filter(fits).map(c=>score[c.id]));
+  rank.classList.toggle('sel',best>0||!!lean); // units alone never dim a comp
   // best matches get the gold frame; one press fewer, or the first 6 that match anything, stay lit too (user, 2026-12-12: the best alone was too narrow)
-  const mark=(c,i)=>{const s=score[c.id];return best<1?(units[c.id].size?' near':''):s<1?'':s===best?' hit':s>=best-1||i<6?' near':''};
+  const mark=(c,i)=>{const s=score[c.id];return !fits(c)?'':best<1?(lean||units[c.id].size?' near':''):s<1?'':s===best?' hit':s>=best-1||i<6?' near':''};
   rank.innerHTML=order.map((c,i)=>`<button type="button" class="row${mark(c,i)}${c.cond?' cond':''}" data-open="${esc(c.id)}" title="押すとこの構成のページを開く${c.cond?'・条件付き':''}">${unit(carry(c),false)}<span class="rt"><span class="nm">${esc(c.title)} <span class="tag t-${esc(c.style)}">${esc(c.styleLabel)}</span></span><span class="sub">平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${c.stats.win}%</span>・トップ4 <span class="num">${c.stats.top4}%</span> <span title="集める素材">${c.components.slice(0,3).map(x=>ic(x.id,'ic sm')).join('')}</span></span></span><span class="sc num">${any?score[c.id]:''}${units[c.id].size?`<small>+駒${units[c.id].size}</small>`:''}</span></button>`).join('');
 }
-document.getElementById('flow').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);on?sel.add(b.dataset.k):sel.delete(b.dataset.k);drawRank()});
-function reset(){sel.clear();document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed','false'));drawRank()}
+document.getElementById('flow').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;let on=b.getAttribute('aria-pressed')!=='true';
+ if(b.closest('.parts')){const n=(+(b.dataset.n||0)+1)%3;b.dataset.n=n;on=n>0}
+ if(b.closest('.lean'))b.parentNode.querySelectorAll('.chip').forEach(x=>{if(x!==b){x.setAttribute('aria-pressed','false');sel.delete(x.dataset.k)}});
+ b.setAttribute('aria-pressed',on);on?sel.add(b.dataset.k):sel.delete(b.dataset.k);drawMade();drawRank()});
+function reset(){sel.clear();document.querySelectorAll('.chip').forEach(b=>{b.setAttribute('aria-pressed','false');delete b.dataset.n});drawMade();drawRank()}
 document.getElementById('reset').addEventListener('click',reset);
-document.getElementById('hpnote').innerHTML='並び順: アイテム・オーグメント等の数 → 駒の数 → 平均順位。駒だけでは絞らない。平均4.5より良ければ強い部類。左が橙の行は条件付き。右のアイコンは集める素材。';
-drawRank();
+document.getElementById('hpnote').innerHTML='並び順: アイテム・オーグメント等の数(主力のアイテムが作れれば+1) → 駒の数 → 平均順位。駒だけでは絞らない。左が橙の行は条件付き。右のアイコンは集める素材。';
+drawMade();drawRank();
 
 /* ---------- ② comps: one page per comp ---------- */
 const st=(v,l,cls='')=>`<div><div class="num ${cls}">${v}</div>${l}</div>`;
 const CS=[...C,...D.autoComps].sort((a,b)=>a.stats.avg-b.stats.avg);
-const itemIc=(it,cls='ic')=>`<span title="${esc(it.name)}">${ic(it.id,cls)}</span>`;
 const uName=id=>C.flatMap(c=>[...c.board,...c.variants.flatMap(v=>v.units)]).find(u=>u.id===id)?.name||id;
 const useRows=(list,cid)=>list.length?list.map(x=>{const k=x.boards&&`em:${cid}:${x.id}`;if(k)PROG[k]=embCard(x);
  return `<div class="use"${k?` data-p="${esc(k)}" tabindex="0"`:''}>${k?ic(x.id):itemIc(x)}<div class="hs">${x.holders.map(h=>`<span>${ic(h.id,'ic sm')}${esc(h.name)} <b class="num">${h.avg.toFixed(2)}</b></span>`).join('')}</div><span class="small num">${x.n.toLocaleString()}</span></div>`}).join(''):'<div class="small">データが少ない</div>';

@@ -62,7 +62,7 @@ def main():
     for i in sorted(set(re.findall(r"'(4\d{5})'", html)) - known):
         bad.append(f'index.html names comp {i}, which is not on the sheet')
     # ...and the other way: a comp added in a re-pick must be put in the AD or AP list of the item augments (flow tab)
-    lists = dict(re.findall(r"augChips\(fa\.(ad|ap),\[([^\]]*)\]\)", html))
+    lists = dict(re.findall(r"\b(ad|ap):\[([^\]]*)\]", re.search(r"const LEAN=\{.*", html)[0] if 'const LEAN={' in html else ''))
     if set(lists) != {'ad', 'ap'}:
         bad.append('index.html: the AD / AP comp lists of the item augments were not found')
     else:
