@@ -14,7 +14,7 @@ RANKS = {  # file name -> rank filter of comps_stats
 }
 EMBLEM_RANK = 'PLATINUM,EMERALD,DIAMOND,MASTER,GRANDMASTER,CHALLENGER'  # one emblem in one comp is rare, so one rank lower than the stats
 DAYS = 3  # same window as STAT_DAYS in make_data.py
-HEADERS = {'User-Agent': 'negimemo-cheatsheet/1.0 (personal, about 110 requests a day)'}
+HEADERS = {'User-Agent': 'negimemo-cheatsheet/1.0 (personal, about 130 requests a day)'}
 
 
 def get(url):
@@ -41,6 +41,27 @@ def emblem_boards(carry, emblem):
         if n > b['top']: b['top'], b['traits'] = n, traits  # the trait levels most games of this board had
     rows = [{'units': u.split('&'), 'traits': b['traits'].split('&'), 'n': b['n'], 'avg': round(b['sum'] / b['n'], 2)} for u, b in boards.items()]
     return sorted(rows, key=lambda r: -r['n'])[:60]
+
+
+def special_items(carry, partner, items):
+    """Emblems and artifacts in final boards with both units (Platinum+): item -> games, average place, 1st-place %."""
+    d = json.loads(get(f'{API}/tft-explorer-api/items?formatnoarray=true&compact=true&queue=1100&patch=current&days={DAYS}'
+                       f'&rank={EMBLEM_RANK}&permit_filter_adjustment=false&unit_unique={carry}-1' + (f'&unit_unique={partner}-1' if partner else '')))
+    out = {}
+    for r in d['data']:
+        n, tags = sum(r['placement_count']), items.get(r['items'], {}).get('tags') or []
+        if n and ('Emblem' in tags or 'Artifact' in tags):
+            out[r['items']] = {'n': n, 'avg': round(sum((i + 1) * v for i, v in enumerate(r['placement_count'])) / n, 2),
+                               'win': round(r['placement_count'][0] / n * 100, 1)}
+    return out
+
+
+def partner_of(carry, board, rivals):
+    """The unit that tells this comp from the others with the same main unit. rivals: [(board, games)] of every other comp."""
+    same = [(b, n) for b, n in rivals if carry in b]
+    rest = [u for u in board if u != carry]
+    # shared by the fewest games of those comps; then by the fewest games overall
+    return min(rest, key=lambda u: (sum(n for b, n in same if u in b), sum(n for b, n in rivals if u in b)), default=None)
 
 
 def main():
@@ -81,19 +102,38 @@ def main():
     auto = rules.load_pick(new, conf['ids'])[0]  # comps added automatically (tools/rules.py)
     for i in conf['ids'] + auto:
         save(f'det/{i}.json', f'{API}/tft-comps-api/comp_details?comp={i}&cluster_id={cluster}')
+    carry_of = lambda i: conf['carry'].get(i) or next((x for x in cd['cluster_details'][i]['name_string'].split(', ') if x in units), None)
     # boards of each comp when it has an emblem (the emblem rows' hover card); optional too
     try:
         lookup = json.load(open(os.path.join(new, 'set19_ja.json'), encoding='utf-8'))
         units, items = {u['apiName'] for u in lookup['units']}, {i['apiName']: i for i in lookup['items']}
         emblems = {}
         for i in conf['ids'] + auto:
-            carry = conf['carry'].get(i) or next((x for x in cd['cluster_details'][i]['name_string'].split(', ') if x in units), None)
+            carry = carry_of(i)
             if not carry: continue
             det = json.load(open(os.path.join(new, 'det', f'{i}.json'), encoding='utf-8'))['results']
             emblems[i] = {x['itemNames']: emblem_boards(carry, x['itemNames']) for x in rules.used_items(det, items, 'Emblem')}
         json.dump(emblems, open(os.path.join(new, 'emblems.json'), 'w', encoding='utf-8'))
     except Exception as e:
         print('emblem boards not fetched:', e)
+
+    # emblems and artifacts per comp with their 1st-place rate, also for the comps taken off the sheet (tools/retired.json); optional too
+    try:
+        games = {r['cluster']: r.get('count', 0) for r in em_dump['results']}
+        boards = {i: {u for u in c['units_string'].split(', ') if u in units} for i, c in cd['cluster_details'].items()}
+        pool = {i: (carry_of(i), boards[i]) for i in conf['ids'] + auto}
+        for r in json.load(open(os.path.join(os.path.dirname(__file__), 'retired.json'), encoding='utf-8'))['comps']:
+            c = r['comp']
+            pool.setdefault(c['id'], (c['carry']['id'], {u['id'] for u in c['board']}))
+        special = {}
+        for i, (carry, board) in pool.items():
+            if not carry: continue
+            partner = partner_of(carry, board, [(b, games.get(k, 0)) for k, b in boards.items() if k != i.split('-')[0]] +
+                                 ([(boards[i.split('-')[0]], games.get(i.split('-')[0], 0))] if '-' in i and i.split('-')[0] in boards else []))
+            special[i] = {'units': [carry, partner], 'items': special_items(carry, partner, items)}
+        json.dump(special, open(os.path.join(new, 'special.json'), 'w', encoding='utf-8'))
+    except Exception as e:
+        print('emblem / artifact win rates not fetched:', e)
 
     old = os.path.join(base, 'mt')
     if os.path.exists(old):

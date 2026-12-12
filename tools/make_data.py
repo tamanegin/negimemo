@@ -363,6 +363,25 @@ def add_units(x):  # units on an archived page still get hover cards (TFT.units 
         for v in x: add_units(v)
 add_units(retired)
 
+# emblems and artifacts with a high 1st-place rate in each comp, also the comps off the sheet (fetch.py special_items)
+SPECIAL_MIN_N, SPECIAL_MIN_WIN = 200, 15
+special, special_items = {}, {}
+try:
+    sp = json.load(open(base + '/mt/special.json', encoding='utf-8'))
+except FileNotFoundError:  # optional in fetch.py: the flow tab then works from the usage lists alone
+    sp = {}
+for cid, x in sp.items():
+    rows = [[k, v['n'], v['win']] for k, v in x['items'].items() if k in I and v['n'] >= SPECIAL_MIN_N and v['win'] >= SPECIAL_MIN_WIN]
+    special[cid] = sorted(rows, key=lambda r: -r[2])
+    for k, *_ in rows: special_items[k] = I_(k)
+
+# Collab groups and where they land (tools/collab.py, run by hand once per patch)
+col = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'collab.json'), encoding='utf-8'))
+collab = {'date': col['date'], 'patch': col['patch'], 'overall': col['overall'],
+          'units': {u: U_(u) | {'early': col['early'].get(u)} for g in col['groups'] for u in g['units']},
+          'groups': [{'units': g['units'], 'land': [x | {'title': META.get(x['id'], {}).get('title') or off_title(cdet[x['id']]['name_string']),
+                                                        'board': [U_(u) for u in x['board']]} for x in g['land'] if x['id'] in cdet and 'HeroAugment' not in cdet[x['id']]['name_string']]} for g in col['groups']]}
+
 units_info, traits_info = {}, {}
 for kind, a in sorted(icons):
     if kind != 'champions' or a not in U: continue
@@ -392,7 +411,7 @@ data = {'meta': {'patch': json.load(open(os.path.join(os.path.dirname(os.path.ab
                  'rank': 'エメラルド以上', 'boards': main_total, 'boardsGold': gold['']['places'][0], 'days': days_label,
                  'rule': {'n': rules.MIN_N, 'avg': rules.MAX_AVG, 'win': rules.MIN_WIN, 'pick': rules.OFF_MAX_PICK}},
         'comps': comps, 'autoComps': auto_comps, 'components': components, 'recipes': recipes, 'use': use,
-        'flowAug': flowAug, 'earlyStrong': early_strong, 'heroes': heroes, 'offmeta': offmeta, 'retired': retired, 'expertS': expert.get('S', []), 'units': units_info, 'traits': traits_info}
+        'flowAug': flowAug, 'earlyStrong': early_strong, 'heroes': heroes, 'offmeta': offmeta, 'retired': retired, 'special': special, 'specialItems': special_items, 'collab': collab, 'expertS': expert.get('S', []), 'units': units_info, 'traits': traits_info}
 open(out_js, 'w', encoding='utf-8').write('window.TFT=' + json.dumps(data, ensure_ascii=False) + ';\n')
 open(out_icons, 'w', encoding='utf-8').write('\n'.join(f'{k} {v}' for k, v in sorted(icons)))
 print('comps', len(comps), '+ auto', len(auto_comps), 'icons', len(icons), 'recipes', len(recipes))

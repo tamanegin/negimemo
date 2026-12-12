@@ -87,6 +87,7 @@ img.tr{background:#2b2550;padding:3px}
 .rank .row.cond{border-left:3px solid #c0703c}
 .rank.sel .row:not(.hit,.near){opacity:.5}
 .rank .row.near{border-color:var(--ln);background:#131f33}
+.rank .wn{color:var(--good);font-size:15px}.xt{margin-left:4px;font-size:12px;font-weight:700;color:#e0b070;border:1px solid #8a6a3a;border-radius:5px;padding:0 4px}
 .rank .sc small{font-size:12.5px;color:var(--dim);margin-left:2px}
 .rank .sc{line-height:1;white-space:nowrap;font-size:20px;color:var(--gold);text-align:right;min-width:24px}
 .rank .rt{min-width:0}.rank .nm,.rank .rt .sub{display:block}.rank .nm{font-weight:700}
@@ -204,7 +205,7 @@ img.xs{width:16px;height:16px;border-radius:3px}
 .rank .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;margin-top:0;font-weight:400} /* not the comp page's .sub heading */.rank .sub .ic.sm{width:16px;height:16px}
 .parts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:4px 0}.parts .chip{justify-content:center;position:relative}.parts .chip img{width:30px;height:30px}
 .parts .chip[data-n="2"]::after{content:'×2';position:absolute;top:-5px;right:-3px;font:700 14px/1.3 "Barlow Condensed";background:var(--gold);color:#1a1405;border-radius:4px;padding:0 3px}
-.made{height:165px;overflow:auto;border-top:1px solid var(--ln);padding-top:4px}.makes{display:flex;gap:8px;align-items:center;padding:2px 0}.makes>span+span{display:flex;flex-wrap:wrap;gap:2px;align-items:center}
+.made{height:138px;overflow:auto;border-top:1px solid var(--ln);padding-top:4px}.makes{display:flex;gap:8px;align-items:center;padding:2px 0}.makes>span+span{display:flex;flex-wrap:wrap;gap:2px;align-items:center}
 .lean{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:4px 0}.lean .chip{flex-direction:column;gap:0;padding:4px;line-height:1.3}.lean small{font-size:12.5px;color:var(--dim)}
 .chip.cond{display:flex;align-items:center;gap:6px;width:100%;text-align:left;margin:2px 0;padding:2px 6px;line-height:1.2;min-height:0}.chip.cond>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cgrp{margin-bottom:6px}.cgrp .lab small{color:var(--dim);font-weight:400;font-size:12.5px}
@@ -229,6 +230,11 @@ table.fork th.on{color:var(--gold);font-weight:700}table.fork td.on{color:var(--
 .ig button{cursor:pointer}.ig img{width:34px;height:34px;border-radius:6px}
 .itemside{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:14px}
 #itip{min-height:64px}
+.co{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:12px;align-items:start}.co .u{width:52px}.co .u span{max-width:54px}
+.cor{display:grid;grid-template-columns:52px minmax(0,1fr);align-items:center;border-top:1px solid var(--ln);padding:3px 0}.cor .lvl{width:auto}.cor button:disabled{opacity:.2;cursor:default}
+.coe>span{display:inline-flex;flex-direction:column;align-items:center}.up{color:var(--good)}.dn{color:var(--bad)}
+.col,.cob{width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--pn2);border:1px solid var(--ln);border-radius:8px;padding:4px 8px;margin:3px 0;cursor:pointer}.col{display:grid;grid-template-columns:44px minmax(0,1fr) 78px 112px 104px;gap:8px;align-items:center}.col:disabled{cursor:default}.col small{color:var(--dim)}
+.con{text-align:right;line-height:1.15}.con b{display:block;font-size:20px}.con small{font-size:12px}.cob{display:grid;grid-template-columns:330px minmax(0,1fr);gap:8px;align-items:center;padding:2px 8px}.cob .num{color:var(--gold);font-size:17px}.cob .u span{-webkit-line-clamp:1;min-height:0}
 /* levels */
 .tl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 14px;align-items:center}
 .track{position:relative;height:46px;border-radius:8px;background:repeating-linear-gradient(90deg,var(--pn2) 0 calc(100%/4 - 2px),var(--bg) 0 calc(100%/4))}
@@ -324,6 +330,7 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
     <button role="tab" data-t="levels"><kbd>4</kbd>レベルとゴールド</button>
     <button role="tab" data-t="season"><kbd>5</kbd>シーズン</button>
     <button role="tab" data-t="negio"><kbd>6</kbd>ねぎお式</button>
+    <button role="tab" data-t="collab"><kbd>7</kbd>コラボ</button>
   </nav>
 </header>
 <main>
@@ -349,6 +356,7 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
   <div class="cols3" style="margin-top:12px" id="econ"></div>
 </section>
 <section id="season" hidden><div class="cols3" id="sea"></div></section>
+<section id="collab" hidden><div class="co"><div class="panel"><div class="h2">この試合のコラボは？<button class="btn" id="coReset" style="margin-left:auto;min-height:28px;padding:1px 10px">リセット(Esc)</button></div><div class="to">「コラボ」の印が付いている駒を2〜3体押すと、40組の中からこの試合の組が決まる</div><div id="coPick"></div><div id="coRule"></div></div><div class="panel"><div id="coOut"></div></div></div></section>
 <section id="negio" hidden>
   <div class="ng">
     <div class="panel"><div class="h2">マイ指南<small>押すと中央で編集</small></div>
@@ -404,15 +412,25 @@ function fitPage(){const de=document.documentElement,free=()=>innerHeight-docume
 addEventListener('resize',fitPage);document.fonts.ready.then(fitPage);
 const sel=new Set();
 const itemIc=(it,cls='ic')=>`<span title="${esc(it.name)}">${ic(it.id,cls)}</span>`;
+// what the matching list can show: the sheet, plus the automatic comps and the ones taken off the sheet, which only
+// appear when a pressed emblem or artifact gives them a high 1st-place rate (user, 2026-12-12)
+const EXTRA=[...D.autoComps,...RT.filter(c=>!D.autoComps.some(a=>a.id===c.id.slice(1)))],POOL=[...C,...EXTRA];
+const WITH={};for(const [id,rows] of Object.entries(D.special||{})){const k=byId[id]&&!RT.some(r=>r.id===id)?id:'r'+id;if(POOL.some(c=>c.id===k))rows.forEach(([it,n,win])=>(WITH[it]??=[]).push({id:k,n,win}))}
+Object.values(WITH).forEach(a=>a.sort((x,y)=>y.win-x.win));
+const isItem=k=>k==='art'||k==='e';
+// comps for an emblem / artifact chip: high 1st-place rate with it, or listed on the comp's own page
+const withItem=(it,listed)=>[...new Set([...(WITH[it]||[]).map(x=>x.id),...listed])];
+const winCard=it=>{const a=(WITH[it]||[]).slice(0,6);return a.length?`<div class="ta"><b>持った時の1位率が高い構成</b></div>${a.map(x=>`<div><b class="num">${x.win}%</b> ${esc(byId[x.id].title)}${C.includes(byId[x.id])?'':'<span class="ts">(シート外)</span>'} <span class="ts">${x.n.toLocaleString()}回</span></div>`).join('')}<div class="tx">プラチナ以上・3日分の最終盤面。後半まで残った盤面ほど数字は良く見える</div>`:''};
 // comps by the main unit's damage type; every comp is in exactly one list (check.py)
 const LEAN={ad:['430000','430002','430015','430053','430010','430022','430026','430037'],ap:['430024','430027','430012','430044','430008']};
 // "both": another damage unit on the board uses the other type, so either kind of item finds a holder
-LEAN.both=C.filter(c=>{const other=LEAN.ad.includes(c.id)?'魔力':'攻撃力';return c.builds.some(b=>{const r=D.units[b.unit.id].role;return b.unit.id!==c.carry.id&&r.startsWith(other)&&!r.includes('タンク')})}).map(c=>c.id);
+for(const c of EXTRA)LEAN[D.units[c.carry.id].role.startsWith('魔力')?'ap':'ad'].push(c.id);
+LEAN.both=POOL.filter(c=>{const other=LEAN.ad.includes(c.id)?'魔力':'攻撃力';return c.builds.some(b=>{const r=D.units[b.unit.id].role;return b.unit.id!==c.carry.id&&r.startsWith(other)&&!r.includes('タンク')})}).map(c=>c.id);
 const chip=(key,iconId,label,comps,cls='ic',iconOnly=false)=>`<button class="chip" data-k="${esc(key)}" data-c="${comps.join(',')}" aria-pressed="false"${iconOnly?` title="${esc(label)}" aria-label="${esc(label)}" style="padding:3px"`:''}>${iconId?ic(iconId,cls+' sm'):''}${iconOnly?'':esc(label)}</button>`;
 // a component fits a comp if it is one of its 3 most needed, or goes into the main unit's own items
 const partsOf=Object.fromEntries(Object.entries(D.recipes).map(([k,v])=>[v.id,k.split('|')]));
 const carryParts=c=>c.builds.filter(b=>b.unit.id===carry(c).id).flatMap(b=>b.items.flatMap(i=>partsOf[i.id]||[]));
-const compsUsing=cid=>C.filter(c=>c.components.slice(0,3).some(x=>x.id===cid)||carryParts(c).includes(cid)).map(c=>c.id);
+const compsUsing=cid=>POOL.filter(c=>c.components.slice(0,3).some(x=>x.id===cid)||carryParts(c).includes(cid)).map(c=>c.id);
 const CP=Object.fromEntries(D.components.map(x=>[x.id,x]));
 // ① the components drawn so far: press once per copy (0, 1, 2). Below them, what they make and whose main unit wants it (user, 2026-12-12)
 const PARTS=['DA_Component_BFSword','DA_Component_RecurveBow','DA_Component_SparringGloves','DA_Component_NeedlesslyLargeRod','DA_Component_TearOfTheGoddess','DA_Component_ChainVest','DA_Component_NegatronCloak','DA_Component_GiantsBelt','DA_Component_Spatula','DA_Component_FryingPan'];
@@ -459,7 +477,7 @@ function earlyUnits(){
  <div class="grp"><div class="lab" title="押すと、序盤にその駒を使う構成が光る。カーソルを合わせると、行き先の構成とLv4〜6の盤面が出る">コスト1が早く★2になったら<small> カーソルで進行</small></div><div class="ulist">${ones.map(({u,cs})=>`<button class="chip uchip" data-k="one:${esc(u.id)}" data-c="${cs.join(',')}" data-p="p:${esc(u.id)}" aria-pressed="false">${unit(u)}</button>`).join('')}</div></div>`;
 }
 document.getElementById('fl1u').innerHTML=earlyUnits();
-const styleOf=s=>C.filter(c=>s.includes(c.style)).map(c=>c.id);
+const styleOf=s=>POOL.filter(c=>s.includes(c.style)).map(c=>c.id);
 const fa=D.flowAug;
 const augChip=(a,comps)=>`<button class="chip ra-${esc(a.rarity)}" data-k="a:${esc(a.id)}" data-c="${comps.join(',')}" aria-pressed="false" title="${esc(a.name)}・${RA[a.rarity]||''}・評価 ${esc(a.tier)}">${augIc(a)}${esc(a.name)}<i class="gr g-${esc(a.tier)}">${esc(a.tier)}</i></button>`;
 // augment chips: S A B C, then prismatic, gold, silver (user, 2026-12-12)
@@ -473,10 +491,11 @@ document.getElementById('lg2').innerHTML=legend;
 document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab">②で物理 / 魔法のアイテムが来る</div><div class="chips">${augChips(fa.ad,LEAN.ad)}${augChips(fa.ap,LEAN.ap)}</div><div class="to">→ 剣系は物理の構成、杖・涙系は魔法の構成へ</div></div>`);
 // artifacts drawn early: the comps that use each one (each comp page's "アーティファクトの使用例"), best average with it first
 {const art={};C.forEach(c=>c.artifactUse.forEach(x=>(art[x.id]??={x,us:[]}).us.push({c,x})));
- const arts=Object.values(art).map(o=>({...o,us:o.us.sort((a,b)=>a.x.avg-b.x.avg)})).sort((a,b)=>a.us[0].x.avg-b.us[0].x.avg);
- arts.forEach(({x,us})=>{PROG['a:'+x.id]=`<b>${esc(x.name)}を早めに引いたら</b>`+us.slice(0,4).map(({c,x})=>`<div class="pc">→ ${esc(c.title)} <span class="ts">持たせて平均 ${x.avg.toFixed(2)}・${x.n.toLocaleString()}回</span></div><div class="ts">持たせる駒: ${x.holders.map(h=>`${esc(h.name)}(${h.avg.toFixed(2)})`).join('・')}</div>`).join('')
-  +`<div class="tx">各構成の最終盤面での使用例(全ランク)。最後まで残った盤面ほど良く見える${us.length>4?`。ほかに ${esc(us.slice(4).map(u=>u.c.title).join('、'))}`:''}</div>`});
- document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab" title="押すと、そのアーティファクトを使う構成が光る。カーソルを合わせると、構成と持たせる駒が出る">アーティファクトを引いたら<small> カーソルで構成</small></div><div class="chips arts">${arts.map(({x,us})=>`<button class="chip" data-k="art:${esc(x.id)}" data-c="${us.map(u=>u.c.id).join(',')}" data-p="a:${esc(x.id)}" aria-pressed="false" aria-label="${esc(x.name)}" style="padding:1px">${ic(x.id,'ic sm')}</button>`).join('')}</div></div>`);}
+ Object.keys(WITH).filter(id=>id.includes('Artifact')&&!art[id]).forEach(id=>art[id]={x:{...D.specialItems[id],avg:9},us:[]});
+ const arts=Object.values(art).map(o=>({...o,us:o.us.sort((a,b)=>a.x.avg-b.x.avg)})).sort((a,b)=>(a.us[0]?.x.avg??9)-(b.us[0]?.x.avg??9));
+ arts.forEach(({x,us})=>{PROG['a:'+x.id]=`<b>${esc(x.name)}を早めに引いたら</b>`+winCard(x.id)+us.slice(0,3).map(({c,x})=>`<div class="pc">→ ${esc(c.title)} <span class="ts">持たせて平均 ${x.avg.toFixed(2)}・${x.n.toLocaleString()}回</span></div><div class="ts">持たせる駒: ${x.holders.map(h=>`${esc(h.name)}(${h.avg.toFixed(2)})`).join('・')}</div>`).join('')
+  +`<div class="tx">各構成の最終盤面での使用例(全ランク)。最後まで残った盤面ほど良く見える${us.length>3?`。ほかに ${esc(us.slice(3).map(u=>u.c.title).join('、'))}`:''}</div>`});
+ document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab" title="押すと、そのアーティファクトを使う構成が光る。カーソルを合わせると、構成と持たせる駒が出る">アーティファクトを引いたら<small> カーソルで1位率と構成</small></div><div class="chips arts">${arts.map(({x,us})=>`<button class="chip" data-k="art:${esc(x.id)}" data-c="${withItem(x.id,us.map(u=>u.c.id)).join(',')}" data-p="a:${esc(x.id)}" aria-pressed="false" aria-label="${esc(x.name)}" style="padding:1px">${ic(x.id,'ic sm')}</button>`).join('')}</div></div>`);}
 document.getElementById('fl2').innerHTML=`
  <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ニーコ / ジグス(Lv5)、キヤナ / アッシュ / ジャックス(Lv6)、ドレイヴン(Lv7)</div></div>
  <div class="grp"><div class="lab">レベル系(経験値・後半のロール)</div><div class="chips">${augChips(fa.fast,styleOf(['fast8','fast9']))}</div><div class="to">→ <b>Lv8・9を急ぐ</b>: ジン、オーロラ、ヴェイン、ケイル、アーリ(Lv8)、ゼリ、ザヤ(Lv9)</div></div>
@@ -484,6 +503,8 @@ document.getElementById('fl2').innerHTML=`
  <div class="grp"><div class="lab" title="ヒーローオーグメント: 取るとその駒が1体もらえて主力になる。そのLvでリロールし、駒を★3にする。平均順位はMetaTFTのその専用構成(ゴールド以上)">ヒーロー(その駒が主力)<small class="small"> Lv・平均(ゴールド以上)・★3にする駒</small></div><div class="hero">${[...D.heroes].sort(byRank(h=>h)).map(h=>`<div>${heroChip(h)}<span class="small">Lv${h.lv} <b class="num">${h.gold.avg.toFixed(2)}</b></span>${h.units.slice(1).map(u=>`<span data-u="${esc(u.id)}" class="k${u.cost}" aria-label="${esc(u.name)}">${ic(u.id,'ic xs')}</span>`).join('')}</div>`).join('')}</div></div>
 `;
 const emb={},embName={};C.forEach(c=>c.emblems.forEach(e=>{(emb[e.id]??=[]).push(c.id);embName[e.id]=e.name}));
+Object.keys(WITH).filter(id=>id.includes('Emblem')).forEach(id=>{emb[id]??=[];embName[id]=D.specialItems[id].name});
+Object.keys(emb).forEach(id=>{PROG['e:'+id]=`<b>${esc(embName[id])}</b>`+winCard(id)});
 // 4-5 cost damage units that hold items on a comp's final board; units that need an unlock have their own group below (user, 2026-12-12)
 const mains=c=>c.builds.map(b=>b.unit).filter(u=>u.cost>=4&&!u.unlock&&!D.units[u.id].role.includes('タンク'));
 const keyUnits=[...new Map(C.flatMap(mains).map(u=>[u.id,u])).values()].sort((a,b)=>a.cost-b.cost);
@@ -492,7 +513,7 @@ document.getElementById('fl3').innerHTML=`
  <div class="grp"><div class="lab">持っているアイテムはどちら寄り？<small> 1つ選ぶ</small></div><div class="lean">${[['ad','AD寄り','剣・弓・グローブ','主力が物理の構成'],['ap','AP寄り','ロッド・涙','主力が魔法の構成'],['both','どちらもいける','混ざっている','物理と魔法の両方に、アイテムを持つ攻撃役がいる構成']].map(([k,l,s,t])=>`<button class="chip" data-k="t:${k}" data-c="" aria-pressed="false" title="${t}: ${esc(LEAN[k].map(id=>byId[id].title).join('、'))}"><b>${l}</b><small>${s}</small></button>`).join('')}</div></div>
  <div class="grp"><div class="lab">揃いがいい主力<small> コスト4・5(解放なし)</small></div><div class="chips">${keyUnits.map(u=>chip('u:'+u.id,u.id,u.name,unitComps(u.id))).join('')}</div></div>
  <div class="grp"><div class="lab">紋章が出るオーグメント</div><div class="chips">${augChips(fa.emblem,[])}</div><div class="to">→ 出た紋章を下の「持っている紋章」で押す</div></div>
- <div class="grp"><div class="lab">持っている紋章<small class="small">(その構成の特性で、よく使われる物)</small></div><div class="chips">${Object.entries(emb).map(([id,cs])=>chip('e:'+id,id,embName[id],cs,'ic',true)).join('')}</div></div>
+ <div class="grp"><div class="lab">持っている紋章<small> カーソルで1位率</small></div><div class="chips">${Object.entries(emb).map(([id,cs])=>chip('e:'+id,id,embName[id],withItem(id,cs),'ic',true).replace('<button','<button data-p="e:'+esc(id)+'"')).join('')}</div></div>
  <div class="grp"><div class="lab">HPと連勝・連敗</div><div class="chips">${chip('h:win','','連勝・HP70以上',styleOf(['fast9']))}${chip('h:mid','','HP40〜70',styleOf(['fast8']))}${chip('h:low','','連敗・HP40以下',styleOf(['fast8']))}</div>
  <div class="to">連勝中: Lv9のゼリ・ザヤも狙える。<br>HPが少ない: 4-1(Lv7)か4-2(Lv8)でロール。<br>リロールに行くかは3-2までに決める。</div></div>
  <div class="grp"><div class="lab">解放(解)が必要な主力</div><div class="to">駒にカーソルを合わせると解放の条件が出る</div><div class="ulist">${C.flatMap(c=>c.board.filter(u=>u.unlock&&(u.id===carry(c)?.id||u.cost>=4))).filter((u,i,a)=>a.findIndex(v=>v.id===u.id)===i).map(u=>unit(u)).join('')}</div></div>`;
@@ -501,17 +522,19 @@ document.getElementById('rank').insertAdjacentHTML('beforebegin',`<div class="gr
 const rank=document.getElementById('rank');
 function drawRank(){
   // items, augments, emblems, HP decide the match; units only break ties, because early units are often sold on the way to a comp (user, 2026-12-12)
-  const score=Object.fromEntries(C.map(c=>[c.id,0])),units=Object.fromEntries(C.map(c=>[c.id,new Set()]));
+  const score=Object.fromEntries(POOL.map(c=>[c.id,0])),units=Object.fromEntries(POOL.map(c=>[c.id,new Set()])),items=Object.fromEntries(POOL.map(c=>[c.id,[]]));
   document.querySelectorAll('.chip[aria-pressed=true]').forEach(b=>{const [,kind,key]=b.dataset.k.match(/^(\w+):(.*)$/),isUnit=['eu','one','st','u'].includes(kind);
-    b.dataset.c.split(',').forEach(id=>{if(id in score)isUnit?units[id].add(key):score[id]++})});
+    b.dataset.c.split(',').forEach(id=>{if(id in score)isUnit?units[id].add(key):score[id]++;if(id in score&&isItem(kind)){const w=(WITH[key]||[]).find(x=>x.id===id);items[id].push({key,win:w?.win||0,n:w?.n||0})}})});
   makeable(drawn()).length&&Object.values(drawn()).reduce((a,b)=>a+b,0)>1&&new Set(makeable(drawn()).flatMap(m=>m.cs.map(c=>c.id))).forEach(id=>score[id]++); // +1: the drawn components complete an item for the main unit
   const lean=document.querySelector('.lean .chip[aria-pressed=true]')?.dataset.k.slice(2),fits=c=>!lean||LEAN[lean].includes(c.id); // the chosen damage type is a filter, not a point
-  const order=[...C].sort((a,b)=>fits(b)-fits(a)||score[b.id]-score[a.id]||units[b.id].size-units[a.id].size||a.stats.avg-b.stats.avg);
-  const any=sel.size>0;const best=Math.max(...C.filter(fits).map(c=>score[c.id]));
+  const win=c=>items[c.id].reduce((a,x)=>a+x.win,0),special=[...sel].some(k=>isItem(k.split(':')[0]));
+  // with an emblem or artifact pressed, comps that fit equally well are ordered by the 1st-place rate with it
+  const order=POOL.filter(c=>C.includes(c)||items[c.id].length).sort((a,b)=>fits(b)-fits(a)||score[b.id]-score[a.id]||win(b)-win(a)||units[b.id].size-units[a.id].size||a.stats.avg-b.stats.avg).slice(0,C.length);
+  const any=sel.size>0;const best=Math.max(0,...order.filter(fits).map(c=>score[c.id])),topWin=Math.max(0,...order.filter(c=>fits(c)&&score[c.id]===best).map(win));
   rank.classList.toggle('sel',best>0||!!lean); // units alone never dim a comp
   // best matches get the gold frame; one press fewer, or the first 6 that match anything, stay lit too (user, 2026-12-12: the best alone was too narrow)
-  const mark=(c,i)=>{const s=score[c.id];return !fits(c)?'':best<1?(lean||units[c.id].size?' near':''):s<1?'':s===best?' hit':s>=best-1||i<6?' near':''};
-  rank.innerHTML=order.map((c,i)=>`<button type="button" class="row${mark(c,i)}${c.cond?' cond':''}" data-open="${esc(c.id)}" title="押すとこの構成のページを開く${c.cond?'・条件付き':''}">${unit(carry(c),false)}<span class="rt"><span class="nm">${esc(c.title)} <span class="tag t-${esc(c.style)}">${esc(c.styleLabel)}</span></span><span class="sub">平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${c.stats.win}%</span>・トップ4 <span class="num">${c.stats.top4}%</span> <span title="集める素材">${c.components.slice(0,3).map(x=>ic(x.id,'ic sm')).join('')}</span></span></span><span class="sc num">${any?score[c.id]:''}${units[c.id].size?`<small>+駒${units[c.id].size}</small>`:''}</span></button>`).join('');
+  const mark=(c,i)=>{const s=score[c.id];return !fits(c)?'':best<1?(lean||units[c.id].size?' near':''):s<1?'':s===best&&(!special||win(c)>=topWin*.75)?' hit':s>=best-1||i<6?' near':''};
+  rank.innerHTML=order.map((c,i)=>`<button type="button" class="row${mark(c,i)}${c.cond?' cond':''}" data-open="${esc(c.id)}" title="押すとこの構成のページを開く${c.cond?'・条件付き':''}">${unit(carry(c),false)}<span class="rt"><span class="nm">${esc(c.title)} <span class="tag t-${esc(c.style)}">${esc(c.styleLabel)}</span>${C.includes(c)?'':`<span class="xt">${c.retired?'外した構成':'自動'}</span>`}</span><span class="sub">${items[c.id].some(x=>x.win)?items[c.id].filter(x=>x.win).slice(0,2).map(x=>`${ic(x.key,'ic sm')}で1位 <span class="num wn">${x.win}%</span>`).join('・')+'・ふだん1位 <span class="num">'+c.stats.win+'%</span>':`平均 <span class="num">${c.stats.avg.toFixed(2)}</span>・1位 <span class="num">${c.stats.win}%</span>・トップ4 <span class="num">${c.stats.top4}%</span> <span title="集める素材">${c.components.slice(0,3).map(x=>ic(x.id,'ic sm')).join('')}</span>`}</span></span><span class="sc num">${any?score[c.id]:''}${units[c.id].size?`<small>+駒${units[c.id].size}</small>`:''}</span></button>`).join('');
 }
 document.getElementById('flow').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;let on=b.getAttribute('aria-pressed')!=='true';
  if(b.closest('.parts')){const n=(+(b.dataset.n||0)+1)%3;b.dataset.n=n;on=n>0}
@@ -671,17 +694,54 @@ const S5=[
 document.getElementById('sea').innerHTML=S5.map(([t,b])=>box(esc(t),b)).join('');
 document.getElementById('foot').innerHTML=`出典: <a href="https://www.metatft.com/comps">MetaTFT(構成・統計・オーグメント評価)</a>、<a href="https://teamfighttactics.leagueoflegends.com/en-us/news/tags/patch-notes/">Riot パッチノート</a>、パッチ内容は <a href="https://riftdaily.com/tft-patch-19-1/">RiftDaily</a> / <a href="https://tftanalytics.com/en/patch-notes">TFT Analytics</a> の要約、仕組みは <a href="https://www.invenglobal.com/articles/28609/music-changes-with-your-board-tft-set-19-prismatic-tour">Inven Global</a>。日本語名とアイコンは MetaTFT の日本語データ。`;
 
+/* ---------- ⑦ collab: every game one of 40 preset groups gets the trait (tools/collab.py) ---------- */
+const CO=D.collab,coSel=new Set(),coU=u=>CO.units[u],coEarly=Object.values(CO.units).filter(u=>u.early);
+const coMean=coEarly.reduce((a,u)=>a+u.early.win*u.early.n,0)/coEarly.reduce((a,u)=>a+u.early.n,0);
+document.getElementById('coPick').innerHTML=[1,2,3,4,5].map(k=>`<div class="cor"><span class="lvl">${k}コスト</span><div class="ulist">${Object.values(CO.units).filter(u=>u.cost===k).sort((a,b)=>a.name.localeCompare(b.name,'ja')).map(u=>`<button class="chip uchip" data-co="${esc(u.id)}" aria-pressed="false">${unit(u)}</button>`).join('')}</div></div>`).join('');
+document.getElementById('coRule').innerHTML=`<div class="sub">コラボの仕組み</div><ul class="tight small">
+ <li><b>3体</b>で攻撃力・魔力 +12%、<b>5体</b>で +22%(8回ダメージを受けるか与えた駒に付く)</li>
+ <li>対人戦で合計7回付くたびに、コラボの駒のコピーをもらえる。早く3体そろえるほど得</li>
+ <li><b>ソナ</b>(7コスト)はいつもコラボ。対人戦で合計20回付くと解放される</li></ul>
+ <div class="sub">使い方 <small>コラボが発動した最終盤面 ${CO.overall.all.n.toLocaleString()}件</small></div><ul class="tight small">
+ <li>ソナまで届いた試合(${Math.round(CO.overall.sona.n/CO.overall.all.n*100)}%): 平均 <b class="up">${CO.overall.sona.avg.toFixed(2)}</b>・1位 <b class="up">${CO.overall.sona.win}%</b>(長く残った試合なので良く見える分もある)</li>
+ <li>届かなかった試合: 平均 <b class="dn">${CO.overall.none.avg.toFixed(2)}</b>・1位 <b class="dn">${CO.overall.none.win}%</b></li>
+ <li>→ <b>序盤から3体で発動して回数をためる</b>。ソナが遠いなら、最後の盤面では外す</li></ul>`;
+const sgn=v=>(v>0?'+':'')+v.toFixed(2),upc=v=>v<=-.1?' up':v>=.1?' dn':'';
+// one landing comp: the same main unit and Collab champions, with the trait active against all such boards
+const coLand=x=>{const c=byId[x.id];return `<button type="button" class="col" ${c?`data-goto="${esc(x.id)}" title="押すと構成のページを開く"`:'disabled'}>${unit(x.board.find(u=>u.id===x.carry)||x.board[0],false)}<span><b>${esc(x.title)}</b>${c?'':' <small>(ページなし)</small>'}<br><small>そのまま使えるコラボ: ${x.has.map(u=>esc(coU(u).name)).join('・')}${x.has.length>2?'(入れ替えなしで発動)':x.add.length?` + 入れる1体: ${x.add.slice(0,3).map(a=>`<b>${esc(coU(a.id).name)}</b>`).join(' / ')}`:'(あと1体)'}</small></span><span class="con"><b class="num${upc(x.delta)}">${sgn(x.delta)}</b><small>順位の変化</small></span><span class="con"><b class="num">${x.on.win}%</b><small>1位率(全体 ${x.all.win}%)<br>${x.on.n.toLocaleString()}試合</small></span><span class="con"><b class="num">${x.sona?x.sona.avg.toFixed(2):'—'}</b><small>ソナ入りの平均${x.sona?`<br>1位 ${x.sona.win}%`:''}</small></span></button>`};
+const coTop=g=>g.units.map(coU).filter(u=>u.cost<=3&&u.early&&u.early.n>=1000).sort((a,b)=>b.early.win-a.early.win).slice(0,3),coAvg=t=>t.reduce((a,u)=>a+u.early.win,0)/t.length;
+const coGroup=g=>{const us=g.units.map(coU),ea=us.filter(u=>u.cost<=3&&u.early).sort((a,b)=>b.early.win-a.early.win),good=ea.filter(u=>u.early.win>=coMean+2);
+ return `<div class="cog"><div class="h2">この試合の組</div><div class="ulist">${us.map(u=>unit(u)).join('')}</div>
+ <div class="sub">進行 <small>コスト3以下の駒の、Lv4〜5のラウンド勝率(全体 ${coMean.toFixed(0)}%)。コラボ発動時だけのデータは無い</small></div>
+ <div class="ulist coe">${ea.map(u=>`<span>${unit(u)}<b class="num${u.early.win>=coMean+2?' up':u.early.win<=coMean-2?' dn':''}">${u.early.win}%</b></span>`).join('')}</div>
+ <div class="small">${good.length>=3?`<b>序盤から3体で発動を狙える組</b>。${good.slice(0,3).map(u=>esc(u.name)).join('・')}が単体でも強い`:good.length?`単体でも強いのは${good.map(u=>esc(u.name)).join('・')}。残りは、★2になった時だけ足す`:'序盤に強い駒が少ない組。3体そろえるために盤面を弱くしない'}</div>
+ <div class="sub">着地先 <small>最後の盤面にこの組の駒が2体以上入る構成。順位の変化 = 同じ主力と駒の盤面で、コラボ発動時と全体の平均順位の差(マイナスほど良い。ソナなし)</small></div>${g.land.length&&!g.land.some(x=>x.delta<0)?'<div class="small"><b>この組は、最後までコラボを残すと順位が下がる。</b>ソナに届かないなら、下の構成のふつうの形に戻す</div>':''}
+ ${g.land.slice(0,5).map(coLand).join('')||'<div class="small">強い構成と2体以上重なる所が無い組。コラボは序盤の強化とコピー集めに使い、アイテムに合う構成へ移る</div>'}</div>`};
+function drawCollab(){const left=CO.groups.filter(g=>[...coSel].every(u=>g.units.includes(u))),can=new Set(left.flatMap(g=>g.units));
+ document.querySelectorAll('[data-co]').forEach(b=>{b.setAttribute('aria-pressed',coSel.has(b.dataset.co));b.disabled=!can.has(b.dataset.co)});
+ const best=CO.groups.flatMap(g=>g.land.slice(0,1).map(x=>({g,x}))).filter(({x})=>x.delta<0).sort((a,b)=>a.x.est-b.x.est).slice(0,11);
+ document.getElementById('coOut').innerHTML=left.length===1?coGroup(left[0])
+  :coSel.size?`<div class="h2">候補は${left.length}組<small>もう1体押すと決まる(暗い駒は、この組み合わせでは出ない)</small></div>${left.slice(0,11).map(g=>`<button type="button" class="cob" data-cog="${CO.groups.indexOf(g)}"><span class="ulist">${g.units.map(u=>unit(coU(u))).join('')}</span><span class="small">${g.land[0]?`→ ${esc(g.land[0].title)} <b class="num${upc(g.land[0].delta)}">${sgn(g.land[0].delta)}</b>`:'→ 直行できる強い構成なし'}</span></button>`).join('')}`
+  :`<div class="h2">最後までコラボを残してよい組<small>ソナなしでも順位が上がる組。押すと詳しく出る</small></div>${best.map(({g,x})=>`<button type="button" class="cob" data-cog="${CO.groups.indexOf(g)}"><span class="ulist">${g.units.map(u=>unit(coU(u))).join('')}</span><span class="small">→ ${esc(x.title)} 順位 <b class="num up">${sgn(x.delta)}</b>・1位 <b class="num">${x.on.win}%</b></span></button>`).join('')}<div class="h2" style="margin-top:10px">序盤から発動しやすい組<small>コスト3以下で強い3体の、Lv4〜5のラウンド勝率の平均。押すと詳しく出る</small></div>${CO.groups.map(g=>({g,t:coTop(g)})).filter(o=>o.t.length===3).sort((a,b)=>coAvg(b.t)-coAvg(a.t)).slice(0,7).map(({g,t})=>`<button type="button" class="cob" data-cog="${CO.groups.indexOf(g)}"><span class="ulist">${g.units.map(u=>unit(coU(u))).join('')}</span><span class="small">${t.map(u=>esc(u.name)).join('・')} <b class="num">${Math.round(coAvg(t))}%</b></span></button>`).join('')}`;
+ document.getElementById('coOut').insertAdjacentHTML('beforeend',`<div class="hint">成績: MetaTFT プラチナ以上・3日分の最終盤面(${esc(CO.date)}取得・${esc(CO.patch)})。組の一覧: Mobalytics。最後まで残った盤面ほど数字は良く見える</div>`);fitPage()}
+function resetCollab(){coSel.clear();drawCollab()}
+document.getElementById('collab').addEventListener('click',e=>{const p=e.target.closest('[data-co]'),g=e.target.closest('[data-cog]'),t=e.target.closest('[data-goto]');
+ if(p){const u=p.dataset.co;coSel.has(u)?coSel.delete(u):coSel.add(u);drawCollab()}
+ else if(g){coSel.clear();CO.groups[+g.dataset.cog].units.forEach(u=>coSel.add(u));drawCollab()}
+ else if(t){openComp(t.dataset.goto);show('comps')}});
+document.getElementById('coReset').addEventListener('click',resetCollab);
+
 /* ---------- tabs ---------- */
 const tabs=[...document.querySelectorAll('#tabs button')];
 function show(t){hideTip();tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==t);try{localStorage.setItem('tft-tab',t)}catch(e){}if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);fitPage()}
 tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));
-document.addEventListener('keydown',e=>{if(e.target.closest?.('input,textarea,select')||e.ctrlKey||e.metaKey||e.altKey)return;const i='123456'.indexOf(e.key);if(i>=0)show(tabs[i].dataset.t);if(e.key==='Escape')reset();
+document.addEventListener('keydown',e=>{if(e.target.closest?.('input,textarea,select')||e.ctrlKey||e.metaKey||e.altKey)return;const i='1234567'.indexOf(e.key);if(i>=0)show(tabs[i].dataset.t);if(e.key==='Escape'){reset();resetCollab()}
  if(!document.getElementById('comps').hidden&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();const k=CS.findIndex(c=>c.id===cur);openComp(CS[k<0?0:(k+(e.key==='ArrowDown'?1:CS.length-1))%CS.length].id)}});
 rank.addEventListener('click',e=>{const r=e.target.closest('[data-open]');if(r){openComp(r.dataset.open);show('comps')}});
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs.some(b=>b.dataset.t===h))show(h)});
 let start='flow';try{const v=localStorage.getItem('tft-tab');if(tabs.some(b=>b.dataset.t===v))start=v}catch(e){}
 const h=location.hash.slice(1);if(tabs.some(b=>b.dataset.t===h))start=h;
-show(start);
+drawCollab();show(start);
 /* ---------- ⑥ ねぎお式: the owner's own sheet (this browser's localStorage + file export/import) ---------- */
 const NG=(()=>{
  // v2 = a free board per guide; v1 (units list + text fields) is read once and converted, and left in storage as a backup
