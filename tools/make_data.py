@@ -401,13 +401,54 @@ def collab_traits(x):
         if t != 'DA_KDA19' and need - have.get(t, 0) > (t in SONA_ORIGINS): emblems.append(T[t]['name'])
     return {'traits': sorted(out, key=lambda t: -t['bp']), 'emblems': emblems}
 
+# how to get there, per landing comp and group (tools/collab_flow.py)
+flow = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'collab_flow.json'), encoding='utf-8'))
+MEMBER_BONUS = 4   # win-rate points one more Collab champion is worth when picking an early board (a judgement, not a statistic)
+EARLY_COST = {'4': 2, '5': 3, '6': 3, '7': 4}  # the dearest champion a shop at that level gives often enough to plan on
+
+def sona_band(x):
+    """The band that completes a breakpoint of the board. bp = units with Sona; sure = the boards show that breakpoint active.
+    When no other band is proven and K/DA is active, K/DA is the likely one (it counts star levels, so units do not tell)."""
+    have = {}
+    for u in x['units']:
+        for t in U[u].get('traitApiNames') or []:
+            if u != 'DA_Sona19': have[t] = have.get(t, 0) + 1
+    active = {k.rpartition('_')[0]: int(k.rpartition('_')[2]) for k in x['traits']}
+    best = []
+    for t in SONA_ORIGINS - {'DA_KDA19'}:
+        mins = sorted({e['minUnits'] for e in T[t]['effects'] if e.get('minUnits')})
+        n = have.get(t, 0)
+        if n + 1 in mins: best.append((active.get(t, 0) > mins.index(n + 1), n + 1, t))
+    sure, n, t = max(best, default=(False, 0, None))
+    if not sure and 'DA_KDA19' in active: return {**T_({'id': 'DA_KDA19', 'name': T['DA_KDA19']['name']}), 'bp': None, 'sure': False}
+    if not t: return None
+    return {**T_({'id': t, 'name': T[t]['name']}), 'bp': n, 'sure': sure}
+
+def collab_flow(x, g):
+    f, gs = flow['comps'][x['id']], set(g['units'])
+    at = {str(lv): when for lv, when in f['levels']}
+    strength = lambda u: -((col['early'].get(u) or {}).get('win') or 0)
+    steps = []
+    for lv, boards in f['early'].items():
+        if not boards: continue
+        err = lambda b: (b['win'] * (100 - b['win']) / b['n']) ** 0.5
+        b = max(boards, key=lambda b: b['win'] - err(b) + MEMBER_BONUS * min(3, len(gs & set(b['units']))))
+        inn = gs & set(b['units'])
+        add = sorted((u for u in gs - inn if U[u]['cost'] <= EARLY_COST[lv]), key=strength)[:max(0, 3 - len(inn))]
+        steps.append({'lv': lv, 'units': [U_(u) for u in b['units']], 'win': round(b['win']), 'n': b['n'], 'in': len(inn), 'add': [U_(u) for u in add]})
+    early = {s['lv']: {'units': [u['id'] for u in s['units']]} for s in steps}
+    builds = [h for h in x['holders'] if h['unit'] != 'DA_Sona19']
+    return {'at': at, 'roll': f['roll'], 'steps': steps, 'band': sona_band(x), 'pairs': x['pairs'],
+            'early': progress_items({'early': early}, builds) if early else []}
+
+collab |= {'sona': [{'items': [I_(i) for i in s['items']], 'n': s['n'], 'avg': s['avg'], 'win': s['win']} for s in flow['sona']]}
 collab |= {'five': cc['five'], 'fiveSona': cc['fiveSona'], 'compDate': cc['date']}
 for g, land in zip(collab['groups'], cc['groups']):
     g['comps'] = [{'id': x['id'], 'title': (META.get(x['id'], {}).get('title') or off_title(cdet[x['id']]['name_string'])) + ' + ソナ',
                    'n': x['n'], 'avg': x['avg'], 'win': x['win'], 'units': [U_(u) for u in x['units']], 'has': x['has'],
                    'holders': [{'unit': U_(h['unit']), 'items': [I_(i) for i in h['items']]} for h in x['holders'] if h['n'] >= 10] or
                               [{'unit': U_(h['unit']), 'items': [I_(i) for i in h['items']]} for h in x['holders'][:1]],
-                   'mid': [U_(u) for u in x['mid'] or []], 'code': planner_code(x['units']), **collab_traits(x)}
+                   'mid': [U_(u) for u in x['mid'] or []], 'code': planner_code(x['units']), **collab_traits(x), 'flow': collab_flow(x, g)}
                   for x in land if x['id'] in cdet]
 
 units_info, traits_info = {}, {}

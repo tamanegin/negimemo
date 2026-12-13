@@ -237,6 +237,9 @@ table.fork th.on{color:var(--gold);font-weight:700}table.fork td.on{color:var(--
 .coc{border:1px solid var(--ln);background:var(--pn2);border-radius:8px;padding:4px 8px;margin:4px 0}.coh{display:flex;align-items:center;gap:8px;font-size:15px}.coh .cos{margin-left:auto;font-size:13px}.coh .num{font-size:20px}.coh .btn{min-height:26px;padding:1px 8px;font-size:13px}
 .cob2{display:flex;gap:10px;align-items:center;margin-top:2px}.coi{margin-left:auto;display:grid;gap:1px}.coi>div{display:flex;gap:2px;align-items:center}.coi .u{width:28px}.coi .u img{width:24px;height:24px}.com{display:flex;gap:10px;align-items:center;border-top:1px dashed var(--ln);margin-top:3px;padding-top:3px}.com .u img{width:28px;height:28px}.com .u span{-webkit-line-clamp:1;min-height:0}
 .co .u.new img{box-shadow:0 0 0 2px var(--good)}.col2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:13px}.col2 .num{font-size:17px}.cob{display:grid;grid-template-columns:330px minmax(0,1fr);gap:8px;align-items:center;padding:2px 8px}.cob .num{color:var(--gold);font-size:17px}.cob .u span{-webkit-line-clamp:1;min-height:0}
+.co.det{grid-template-columns:minmax(0,1fr)}.co.det>.panel:first-child{display:none}.btn.go{border-color:var(--gold);color:var(--gold)}.cdt{font-size:20px}
+.cdg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:4px}.cdr{display:grid;grid-template-columns:44px minmax(0,1fr) 150px;gap:8px;align-items:center;border-top:1px solid var(--ln);padding:3px 0}.cdr .lvl{width:auto;font-size:17px}.cdr .lvl small{display:block;font-size:13px;color:var(--dim)}.cdr.fin{background:var(--pn2)}
+.cdn{font-size:13px;line-height:1.35}.cdn>b{display:block}.cdr .ulist{gap:2px}.cdr .u span{-webkit-line-clamp:1;min-height:0}.cdp{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45}.cdp th{width:76px;text-align:left;vertical-align:top;color:var(--gold);padding:3px 0}.cdp td{padding:3px 0;border-bottom:1px solid var(--ln)}.cd2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cd .prow .u{width:34px}
 /* levels */
 .tl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 14px;align-items:center}
 .track{position:relative;height:46px;border-radius:8px;background:repeating-linear-gradient(90deg,var(--pn2) 0 calc(100%/4 - 2px),var(--bg) 0 calc(100%/4))}
@@ -704,7 +707,7 @@ document.getElementById('coPick').innerHTML=[1,2,3,4,5].map(k=>`<div class="cor"
 document.getElementById('coRule').innerHTML=`<div class="sub">コラボの仕組み</div><ul class="tight small">
  <li><b>3体</b>で攻撃力・魔力 +12%、<b>5体</b>で +22%(8回ダメージを受けるか与えた駒に付く)</li>
  <li>対人戦で合計7回付くたびに、コラボの駒のコピーをもらえる。早く3体そろえるほど得</li>
- <li><b>ソナ</b>(7コスト)はいつもコラボ。対人戦で合計20回付くと解放される</li></ul>
+ <li><b>ソナ</b>(7コスト)はいつもコラボ。対人戦で合計20回付き、<b>Lv10</b>になると解放される</li></ul>
  <div class="sub">使い方 <small>コラボが発動した最終盤面 ${CO.overall.all.n.toLocaleString()}件</small></div><ul class="tight small">
  <li>ソナまで届いた試合(${Math.round(CO.overall.sona.n/CO.overall.all.n*100)}%): 平均 <b class="up">${CO.overall.sona.avg.toFixed(2)}</b>・1位 <b class="up">${CO.overall.sona.win}%</b>(長く残った試合なので良く見える分もある)</li>
  <li>届かなかった試合: 平均 <b class="dn">${CO.overall.none.avg.toFixed(2)}</b>・1位 <b class="dn">${CO.overall.none.win}%</b></li>
@@ -714,28 +717,62 @@ const sgn=v=>(v>0?'+':'')+v.toFixed(2),upc=v=>v<=-.1?' up':v>=.1?' dn':'';
 const coTop=g=>g.units.map(coU).filter(u=>u.cost<=3&&u.early&&u.early.n>=1000).sort((a,b)=>b.early.win-a.early.win).slice(0,3),coAvg=t=>t.reduce((a,u)=>a+u.early.win,0)/t.length;
 // a Collab landing comp: the board players actually won with, Collab champions framed, Sona completes the trait
 const coBoard=(us,g,extra)=>us.map(u=>unit(u).replace('class="u ',g.units.includes(u.id)||u.id===extra?'class="u new ':'class="u ')).join('');
-const coComp=(g,x)=>`<div class="coc"><div class="coh"><b>${esc(x.title)}</b>${x.emblems.length?`<span class="xt">紋章: ${esc(x.emblems.join('・'))}</span>`:''}<span class="cos">平均 <b class="num up">${x.avg.toFixed(2)}</b> 1位 <b class="num up">${x.win}%</b> <small>${x.n.toLocaleString()}試合</small></span><button type="button" class="btn" data-cocode="${esc(x.code)}" title="ゲーム内のチームプランナーに貼り付けるコード">コードをコピー</button>${byId[x.id]?`<button type="button" class="btn" data-goto="${esc(x.id)}">元の構成</button>`:''}</div>
+const coComp=(g,x)=>`<div class="coc"><div class="coh"><b>${esc(x.title)}</b>${x.emblems.length?`<span class="xt">紋章: ${esc(x.emblems.join('・'))}</span>`:''}<span class="cos">平均 <b class="num up">${x.avg.toFixed(2)}</b> 1位 <b class="num up">${x.win}%</b> <small>${x.n.toLocaleString()}試合</small></span><button type="button" class="btn" data-cocode="${esc(x.code)}" title="ゲーム内のチームプランナーに貼り付けるコード">コードをコピー</button><button type="button" class="btn go" data-codet="${g.comps.indexOf(x)}">進行を見る</button></div>
  <div class="cob2"><div class="ulist">${coBoard(x.units,g,'DA_Sona19')}</div><div class="coi">${x.holders.map(h=>`<div>${unit(h.unit,false)}${h.items.map(i=>itemIc(i,'ic sm')).join('')}</div>`).join('')}</div></div>
  <div class="trs">${x.traits.slice(0,7).map(t=>`<span>${ic(t.id,'ic sm tr')}${esc(t.name)} <b class="num">${t.id==='DA_KDA19'?'★合計':t.bp}</b></span>`).join('')}</div>
  ${x.mid.length?`<div class="com"><span class="small">ソナを待つ間<br>(Lv8・3体で発動)</span><div class="ulist">${coBoard(x.mid,g)}</div></div>`:''}</div>`;
+// one landing comp in detail: boards from Lv4 to Sona, who holds the items, what to do at each stage
+const coDetail=(g,x)=>{const F=x.flow,at=F.at,c=byId[x.id],us=g.units.map(coU),nm=a=>a.map(u=>esc(u.name)).join('・');
+ const row=(lv,board,note,cls='')=>`<div class="cdr${cls}"><span class="lvl">Lv${lv}<small>${esc(at[lv]||'')}</small></span><div class="ulist">${board}</div><div class="cdn">${note}</div></div>`;
+ const third=g.units.filter(u=>!x.has.includes(u)).map(coU).sort((a,b)=>x.mid.some(m=>m.id===b.id)-x.mid.some(m=>m.id===a.id)||a.cost-b.cost).slice(0,2);
+ const first=us.filter(u=>u.cost<=3).sort((a,b)=>(b.early?.win||0)-(a.early?.win||0)).slice(0,3),reroll=F.roll<=7,seen=new Set();
+ const early=F.early.filter(p=>!seen.has(p.holder.id)&&seen.add(p.holder.id));
+ const unl=x.units.filter(u=>u.unlock&&u.id!=='DA_Sona19'),b=F.band;
+ const band=!b?'あと1体で次の段階になるバンド':b.sure?`<b>${esc(b.name)}</b>(ソナを入れて${b.bp}体で発動)`:b.bp?`<b>${esc(b.name)}</b>(1体から発動)が無難`:`<b>K/DA</b>(★の合計で発動)が候補。あと1体で段階が上がるバンドが他にあれば、そちら`;
+ const todo=[['Lv4〜5',first.length?`この組で早く出るのは${nm(first)}。重なった駒から入れて、<b>3体そろった時点で発動</b>。★1のまま弱い駒を無理に入れない`:'早く出る駒が無い組。ふつうの形で勝ちにいく'],
+  [`Lv6〜8`,`3体を保って、対人戦で<b>20回</b>ためる。${reroll?`<b>Lv${F.roll}</b>で止めて50ゴールドを超えた分でロール`:`<b>Lv${F.roll}(${esc(at[F.roll]||'')})</b>でロールして主力を★2にし、50ゴールドへ戻す`}`],
+  ['Lv9',`${at[9]?`平均${esc(at[9])}。`:''}先にこの盤面を完成させる。20回に足りない間は、どれか1体を${third.map(u=>esc(u.name)).join('か')}に替えて3体を保つ`],
+  ['Lv10',`${at[10]?`平均${esc(at[10])}。`:'<b>ふつうはLv10まで届かない構成</b>。大きく勝っている時だけ。'}ソナを買って後列に置き、バンドを選ぶ`],
+  ['やめる',`ステージ4で50ゴールドを切った、HPが低い、Lv8〜9で負けが続く。この時はソナをあきらめ、Lv9の盤面を強くする`]];
+ return `<div class="cd"><div class="coh"><button type="button" class="btn" data-coback>← 戻る</button><b class="cdt">${esc(x.title)}</b>${x.emblems.length?`<span class="xt">紋章: ${esc(x.emblems.join('・'))}</span>`:''}<span class="cos">平均 <b class="num up">${x.avg.toFixed(2)}</b> 1位 <b class="num up">${x.win}%</b> <small>${x.n.toLocaleString()}試合(ソナまで届いた盤面)</small></span><button type="button" class="btn" data-cocode="${esc(x.code)}" title="ゲーム内のチームプランナーに貼り付けるコード">コードをコピー</button>${c?`<button type="button" class="btn" data-goto="${esc(x.id)}">元の構成</button>`:''}</div>
+ <div class="cdg"><div><div class="sub">レベルごとの盤面 <small>緑の枠 = コラボの駒。時期は全ランクの平均</small></div>
+ ${F.steps.map(e=>row(e.lv,coBoard(e.units,g),`<b>勝率 <span class="num">${e.win}%</span></b>${e.in>=3?'コラボ発動':`コラボ${e.in}体${e.add.length?`<br>足す候補: ${nm(e.add)}`:''}`}`)).join('')||'<div class="small">序盤の盤面は公開データが無い。コラボの駒を入れて、勝てる形で進める</div>'}
+ ${x.mid.length?row(8,coBoard(x.mid,g),'<b>コラボ発動</b>ソナを待つ形'):''}
+ ${row(9,coBoard(x.units.filter(u=>u.id!=='DA_Sona19'),g),`<b>ソナの手前</b>コラボは${x.has.length}体${x.has.length>=3?'':'(発動しない)'}`)}
+ ${row(10,coBoard(x.units,g,'DA_Sona19'),`<b>完成</b>ソナ + ${x.has.length}体`,' fin')}
+ <div class="trs">${x.traits.slice(0,7).map(t=>`<span>${ic(t.id,'ic sm tr')}${esc(t.name)} <b class="num">${t.id==='DA_KDA19'?'★合計':t.bp}</b></span>`).join('')}</div></div>
+ <div><div class="sub">コラボの進め方 <small>攻略記事とデータからの目安。Lv10になる前の回数も数えられるかは未確認</small></div><table class="cdp">${todo.map(([k,v])=>`<tr><th>${k}</th><td>${v}</td></tr>`).join('')}</table>
+ ${c&&!c.retired&&c.plan.length?`<div class="sub">元の構成の動き <small>ソナ抜きの、ふつうの進め方</small></div><table class="cdp">${c.plan.map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</table>`:''}
+ <div class="cd2"><div><div class="sub">アイテム <small>左が序盤に持つ駒(役割が同じ駒・目安)</small></div>
+ ${(early.length?early:x.holders.map(h=>({holder:h.unit,final:h.unit,items:h.items}))).map(p=>`<div class="prow">${unit(p.holder,false)}${p.items.map(i=>itemIc(i,'ic sm')).join('')}${p.holder.id===p.final.id?'<span class="arr">そのまま</span>':`<span class="arr">→</span>${unit(p.final,false)}`}</div>`).join('')}</div>
+ <div><div class="sub">ソナ <small>7コスト・後列</small></div>${CO.sona.slice(0,3).map(s=>`<div class="prow">${s.items.map(i=>itemIc(i,'ic sm')).join('')}<span class="small">平均 <b class="num">${s.avg.toFixed(2)}</b> ${s.n.toLocaleString()}試合</span></div>`).join('')}</div></div>
+ <div class="small">ソナのバンド: ${band}</div>
+ <div class="sub">この組の駒の使われ方 <small>この構成の最終盤面に入っていた割合</small></div><div class="ulist coe">${F.pairs.map(([id,p])=>`<span>${unit(coU(id))}<b class="num${p>=50?' up':''}">${p}%</b></span>`).join('')}</div>
+ ${unl.length&&!c?`<div class="sub">解放が必要な駒</div><ul class="tight small">${unl.map(u=>`<li><b>${esc(u.name)}</b>${u.unlockLv?`(Lv${u.unlockLv}〜)`:''} ${esc(u.unlock)}</li>`).join('')}</ul>`:''}
+ </div></div></div>`};
 const coGroup=g=>{const us=g.units.map(coU),ea=us.filter(u=>u.cost<=3&&u.early).sort((a,b)=>b.early.win-a.early.win),good=ea.filter(u=>u.early.win>=coMean+2);
  return `<div class="cog"><div class="h2">この試合の組</div><div class="ulist">${us.map(u=>unit(u)).join('')}</div>
  <div class="sub">進行 <small>コスト3以下の駒の、Lv4〜5のラウンド勝率(全体 ${coMean.toFixed(0)}%)。コラボ発動時だけのデータは無い</small></div>
  <div class="ulist coe">${ea.map(u=>`<span>${unit(u)}<b class="num${u.early.win>=coMean+2?' up':u.early.win<=coMean-2?' dn':''}">${u.early.win}%</b></span>`).join('')}</div>
  <div class="small">${good.length>=3?`<b>序盤から3体で発動を狙える組</b>。${good.slice(0,3).map(u=>esc(u.name)).join('・')}が単体でも強い`:good.length?`単体でも強いのは${good.map(u=>esc(u.name)).join('・')}。残りは、★2になった時だけ足す`:'序盤に強い駒が少ない組。3体そろえるために盤面を弱くしない'}</div>
- <div class="sub">コラボ専用の着地構成 <small>ソナ + この組の2体で発動(緑の枠 = コラボの駒)。残りは強い構成のまま。成績の良い順(試合が少ない形は控えめに評価)</small></div>
+ <div class="sub">コラボ専用の着地構成 <small>ソナ + この組の2体で発動(緑の枠 = コラボの駒)。成績の良い順。「進行を見る」でレベルごとの盤面が出る</small></div>
  ${g.comps.map(x=>coComp(g,x)).join('')}
  <div class="sub">ソナに届かない時 <small>コラボを3体残した時の、平均順位の変化(マイナスなら残してよい)</small></div>
  ${g.land.length?`<div class="col2">${g.land.slice(0,3).map(x=>`<div><b>${esc(x.title)}</b> <b class="num${upc(x.delta)}">${sgn(x.delta)}</b> <small>${x.delta<0?'残してよい'+(x.add[0]?`(3体目は${esc(coU(x.add[0].id).name)})`:''):'外して、ふつうの形に戻す'}</small></div>`).join('')}</div>`:'<div class="small">コラボの駒は外して、アイテムに合う構成のふつうの形に戻す</div>'}</div>`};
+let coDet=-1; // index of the landing comp opened in detail, -1 = none
 function drawCollab(){const left=CO.groups.filter(g=>[...coSel].every(u=>g.units.includes(u))),can=new Set(left.flatMap(g=>g.units));
  document.querySelectorAll('[data-co]').forEach(b=>{b.setAttribute('aria-pressed',coSel.has(b.dataset.co));b.disabled=!can.has(b.dataset.co)});
  const best=CO.groups.map(g=>({g,x:g.comps[0]})).filter(o=>o.x).sort((a,b)=>a.x.avg-b.x.avg).slice(0,8);
- document.getElementById('coOut').innerHTML=left.length===1?coGroup(left[0])
+ if(left.length!==1||!left[0].comps[coDet])coDet=-1;
+ document.querySelector('#collab .co').classList.toggle('det',coDet>=0);
+ document.getElementById('coOut').innerHTML=coDet>=0?coDetail(left[0],left[0].comps[coDet]):left.length===1?coGroup(left[0])
   :coSel.size?`<div class="h2">候補は${left.length}組<small>もう1体押すと決まる(暗い駒は、この組み合わせでは出ない)</small></div>${left.slice(0,11).map(g=>`<button type="button" class="cob" data-cog="${CO.groups.indexOf(g)}"><span class="ulist">${g.units.map(u=>unit(coU(u))).join('')}</span><span class="small">${g.comps[0]?`→ ${esc(g.comps[0].title)} 平均 <b class="num">${g.comps[0].avg.toFixed(2)}</b>`:''}</span></button>`).join('')}`
   :`<div class="h2">着地が強い組<small>ソナ + 組の2体で組んだ時の成績の良い順。押すと構成が出る</small></div>${best.map(({g,x})=>`<button type="button" class="cob" data-cog="${CO.groups.indexOf(g)}"><span class="ulist">${g.units.map(u=>unit(coU(u))).join('')}</span><span class="small">→ ${esc(x.title)} 平均 <b class="num">${x.avg.toFixed(2)}</b>・1位 <b class="num">${x.win}%</b></span></button>`).join('')}<div class="h2" style="margin-top:10px">序盤から発動しやすい組<small>コスト3以下で強い3体の、Lv4〜5のラウンド勝率の平均。押すと詳しく出る</small></div>${CO.groups.map(g=>({g,t:coTop(g)})).filter(o=>o.t.length===3).sort((a,b)=>coAvg(b.t)-coAvg(a.t)).slice(0,5).map(({g,t})=>`<button type="button" class="cob" data-cog="${CO.groups.indexOf(g)}"><span class="ulist">${g.units.map(u=>unit(coU(u))).join('')}</span><span class="small">${t.map(u=>esc(u.name)).join('・')} <b class="num">${Math.round(coAvg(t))}%</b></span></button>`).join('')}`;
  document.getElementById('coOut').insertAdjacentHTML('beforeend',`<div class="hint">成績: MetaTFT プラチナ以上・3日分の最終盤面(${esc(CO.date)}取得・${esc(CO.patch)})。組の一覧: Mobalytics。最後まで残った盤面ほど数字は良く見える</div>`);fitPage()}
-function resetCollab(){coSel.clear();drawCollab()}
+function resetCollab(){coDet=-1;coSel.clear();drawCollab()}
 document.getElementById('collab').addEventListener('click',e=>{const p=e.target.closest('[data-co]'),g=e.target.closest('[data-cog]'),t=e.target.closest('[data-goto]');
+ const d=e.target.closest('[data-codet]');if(d){coDet=+d.dataset.codet;return drawCollab()}
+ if(e.target.closest('[data-coback]')){coDet=-1;return drawCollab()}
  if(p){const u=p.dataset.co;coSel.has(u)?coSel.delete(u):coSel.add(u);drawCollab()}
  else if(g){coSel.clear();CO.groups[+g.dataset.cog].units.forEach(u=>coSel.add(u));drawCollab()}
  else if(t){openComp(t.dataset.goto);show('comps')}
@@ -922,7 +959,7 @@ if(new URLSearchParams(location.search).has('measure'))addEventListener('load',a
  for(const f of ['Zen Kaku Gothic New','Barlow Condensed'])if(![...document.fonts].some(x=>x.family.replace(/"/g,'')===f&&x.status==='loaded'))ERR.push('font not loaded: '+f);
  try{for(const b of tabs){show(b.dataset.t);r.push([b.dataset.t,H()])}
   NG.demo();show('negio');r.push(['negio (full)',H()]);
-  show('collab');CO.groups.forEach((g,i)=>{coSel.clear();g.units.forEach(u=>coSel.add(u));drawCollab();r.push(['collab '+(i+1),H()])});resetCollab();
+  show('collab');CO.groups.forEach((g,i)=>{coSel.clear();g.units.forEach(u=>coSel.add(u));drawCollab();r.push(['collab '+(i+1),H()]);g.comps.forEach((x,k)=>{coDet=k;drawCollab();r.push([`collab ${i+1} ${x.id}`,H()])});coDet=-1});resetCollab();
   show('comps');for(const c of [...CS,...RT])for(let f=0;f<(c.forms.length||1);f++){formSel[c.id]=f;openComp(c.id);r.push([c.id+(c.forms.length?'#'+f:''),H()])}}
  catch(e){ERR.push('measure: '+e)}
  const p=document.createElement('pre');p.id='measure-result';p.textContent=JSON.stringify({w:innerWidth,h:innerHeight,r,err:ERR});document.body.append(p)});
