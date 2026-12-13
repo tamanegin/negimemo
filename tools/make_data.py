@@ -39,8 +39,8 @@ META = {
  '430037': dict(title='反逆者 キヤナ', style='reroll6', key=['DA_19_RenegadeCrown', 'DA_Renegade19_HighRolling'],
    plan=[('ステージ2', 'キヤナ・ケネン・エコーに、イブリン・リリア・グラガスを混ぜて耐える。イブリンは「K/DA」か「反逆者」3種類で解放。キヤナに物理アイテム(ナイト エッジ・ハンド オブ ジャスティス)、エコーかグラガスにタンク用を先に作る。'), ('3-1〜', '3-2でLv6にして止め、50ゴールドを超えた分でロール。キヤナを★3にしたあと、イブリン・グラガスも★3に。ステージ3で大負けしているのに利子を守って回さないのはやめる。'), ('4-5〜', 'Lv7、5-6でLv8。オーロラ・グレイブスを足す(カ・サンテはLv6から)。イブリンに魔法アイテム(ナッシャー トゥース・ラバドン・ストライカー)、グラガスにタンク用。')],
    quit='キヤナが★3にならない時は、ロールを止めてLv8に上げ、グレイブスに物理アイテムを移す。'),
- '430012': dict(title='ハイパーポップ ジグス', style='reroll5', key=['DA_Glitterbomb19_RerollExe'],
-   plan=[('ステージ2', '2-1(遅くても2-2)にジグス★2と持たせるアイテム(グインソー)がある時に向かう。コブコ・ルル・セラフィーン・ジグス(トリスターナ)。ステージ2のドラフトまでに4回リロールしてセラフィーンを解放。ジグス★2+アイテム1個でコブコを解放。トリスターナは「ハイパーポップ」発動中に5キルで解放。'), ('3-2〜', 'Lv5で止め、50ゴールドを超えた分でロール。★3が早いほどハイプが速く貯まるので少し強気に回す(30ゴールドは切らない)。ジグス・コブコ・ルル・トリスターナ・セラフィーンを★3に。ジグスにグインソー・ジュエル・ストライカー、コブコにタンク用、セラフィーンに魔法アイテム。'), ('3-6〜', 'Lv6でスウェイン、4-6でLv7にしてティーモ(ハイプ900で解放。出たらアイテムを移す)、5-3でLv8にしてガレンを足す。')],
+ '430012': dict(title='ハイパーポップ ジグス', style='reroll6', key=['DA_Glitterbomb19_RerollExe'],
+   plan=[('ステージ2', '2-1(遅くても2-2)にジグス★2と持たせるアイテム(グインソー)がある時に向かう。コブコ・ルル・セラフィーン・ジグス(トリスターナ)。ステージ2のドラフトまでに4回リロールしてセラフィーンを解放。ジグス★2+アイテム1個でコブコを解放。トリスターナは「ハイパーポップ」発動中に5キルで解放。'), ('3-2〜', 'Lv5で50ゴールドを超えた分のロールを始め、3-5でLv6にしてからが本番(実際の試合ではLv6で一番多く回している)。★3が早いほどハイプが速く貯まるので少し強気に回す(30ゴールドは切らない)。ジグス・コブコ・ルル・トリスターナ・セラフィーンを★3に。ジグスにグインソー・ジュエル・ストライカー、コブコにタンク用、セラフィーンに魔法アイテム。'), ('3-6〜', 'Lv6でスウェイン、4-6でLv7にしてティーモ(ハイプ900で解放。出たらアイテムを移す)、5-3でLv8にしてガレンを足す。')],
    quit='同じ1〜2コストを狙う人が2人以上いたらやめる(ショップの枚数を取り合うため)。'),
  '430044': dict(title='ロック オーロラ', style='fast8', key=['DA_DemonVision19_RockAllNite', 'DA_19_DemonVisionCrown'],
    plan=[('ステージ2', 'アニー・ナー・カーサス・オラフ、次にガリオ・タリック・ゾーイ。ゾーイにオーロラ用の魔法アイテム(ジュエル・ショウジン・ストライカー)、ガリオにプロテクターの誓いを持たせる。'), ('ステージ3', '3-2でLv6、3-6でLv7。バード・ガリオ・スウェイン・メルで耐える。Lv7でアリスターを解放(キャスターかマークスマンにチェイン ベスト。PvEラウンドで済ませてよい。ナーは数に入らない)。Lv7になったら85ゴールド以上で戦闘を終えてパイクも解放する。'), ('4-2', 'Lv8にしてロールし、オーロラ★2とロックを探す。ゾーイの魔法アイテムはオーロラへ。パイクにはブラッドサースター・ナイト エッジ・ステラックの篭手。ロックが後ろへ飛び、オーロラと削った敵をパイクが仕留める。'), ('終盤', '6-1でLv9。')],
@@ -55,8 +55,8 @@ META = {
    plan=[('ステージ3', 'ザヤ以外のグォ・フォンは解放で手に入る。3-5ごろまでにザヤを1体引けて状況が良ければ向かう。3-2でLv6、3-5でLv7。ザヤを置いたら物理アイテム(インフィニティ エッジ・ラスト ウィスパー・ショウジン)を持たせる。'), ('4-2', 'Lv8。3-5のLv7からザヤを置いたまま条件を満たし、4-2までにウーコン・リー・シン・ジャンナを解放(上の赤い帯)。ロールは少なくし、ゴールドを貯める。'), ('5-2', 'Lv9にしてロールし、ミス・フォーチュン・アルーン(「Heartsteel」か「プロディジー」4種類で解放)・ムンド・レオナを足す。ムンド・ウーコン・レオナにタンク用、ジャンナに魔法アイテム。'), ('終盤', '6-5でLv10にしてアフェリオスを足す。グォ・フォン4体で選ぶ巻物のうちLv11へ向かう方は、負けが続くと危ない(動画では2連敗で脱落)。Lv9で盤面が強い時だけ選ぶ。')],
    quit='ザヤが4-2までに置けない時は、前衛はそのままでアーリ・メルに魔法アイテムを持たせる。',
    cond='ザヤを早く置けて、Lv9に届く'),
- '430027': dict(title='K/DA ニーコ', style='reroll5', key=['DA_KDA19_StarPower', 'DA_KDA19_RunningWild'],
-   plan=[('ステージ2', 'グラガス・リリア・ニーコ・セラフィーンを集め、2枚目以降は売らずにベンチに残す。セラフィーンはステージ2のドラフトまでに4回リロールで解放(2-2で回すと損が少ない)。'), ('3-1〜', 'Lv5で止め、50ゴールドを超えた分だけロール。4-1でLv6にしても続ける。ニーコ・グラガス・リリア・セラフィーンを★3に。イブリン(「K/DA」か「反逆者」3種類で解放)とエコーを足す。初の★3でもらう小さな複製機も数に入れる。'), ('4-1〜', '★3がそろったら5-1でLv7、5-5でLv8に上げ、アカリ・レオナを足す。ニーコとイブリンに魔法アイテム(ジュエル・ショウジン・ストライカー)。タンク用はグラガス★3＞レオナ★2＞リリア★3の順に頼る。')],
+ '430027': dict(title='K/DA ニーコ', style='reroll6', key=['DA_KDA19_StarPower', 'DA_KDA19_RunningWild'],
+   plan=[('ステージ2', 'グラガス・リリア・ニーコ・セラフィーンを集め、2枚目以降は売らずにベンチに残す。セラフィーンはステージ2のドラフトまでに4回リロールで解放(2-2で回すと損が少ない)。'), ('3-1〜', 'Lv5で50ゴールドを超えた分のロールを始め、4-1でLv6にしてからが本番(実際の試合ではLv6で一番多く回している)。ニーコ・グラガス・リリア・セラフィーンを★3に。イブリン(「K/DA」か「反逆者」3種類で解放)とエコーを足す。初の★3でもらう小さな複製機も数に入れる。'), ('4-1〜', '★3がそろったら5-1でLv7、5-5でLv8に上げ、アカリ・レオナを足す。ニーコとイブリンに魔法アイテム(ジュエル・ショウジン・ストライカー)。タンク用はグラガス★3＞レオナ★2＞リリア★3の順に頼る。')],
    quit='4-1でニーコ★3が見えず、HP50以下ならロールを止めてLv8に上げ、アカリの代わりにアーリかカイ＝サのどちらか1体を足す(アーリなら魔法アイテムも)。',
    cond='序盤にニーコ・グラガス・リリアが重なり、K/DAを狙う人が少ない'),
  '430024': dict(title='K/DA アーリ(メル)', style='fast8', key=['DA_BodyguardTraining'],
@@ -194,7 +194,9 @@ def auto_meta(cid):
     d = draft[cid]
     names = [x for x in d['key'].split(', ') if x in d['board']]
     carry = names[0] if names else max(d['unit_items'], key=lambda u: len(d['unit_items'][u]))
-    return dict(carry=carry, title=off_title(d['key']), style=LEVELLING.get(d['levelling'], 'fast8'), key=[], plan=[], quit='', auto=True)
+    style = LEVELLING.get(d['levelling'], 'fast8')
+    if style.startswith('reroll') and f'reroll{roll_level(cid, style)}' in STYLE: style = f'reroll{roll_level(cid, style)}'  # the level players do roll at
+    return dict(carry=carry, title=off_title(d['key']), style=style, key=[], plan=[], quit='', auto=True)
 
 # MetaTFT's suggested augments per comp (fetch.py: comp_augment_tiers). Matched from its guides, not statistics; some comps have none
 _ac = base + '/mt/aug_comp.json'
@@ -317,6 +319,8 @@ def ability_text(u):
     s = re.sub(r'<br\s*/?>', '\n', s)
     s = re.sub(r'<[^>]+>', '', s)
     s = re.sub(r'[ \t]+', ' ', s)
+    s = re.sub(r'\s*[(（][^()（）]*—[^()（）]*[)）]|\s*現在のボーナス: 魔力—', '', s)  # in-game counters ("current stacks: ...") have no value here
+    s = s.replace('ミサイルを—発', 'ミサイルを複数発').replace('剣を—本', '剣を複数本').replace('耐久力—の', '').replace('に—の魔法ダメージ', 'に魔法ダメージ').replace('—マナ', 'マナ')
     return re.sub(r'\n\s*\n+', '\n', s.replace('\r', '')).strip()
 # hand-written comps taken off the sheet stay readable: tools/retired.json keeps each as it was on its last day.
 # Added automatically, newest first: a comp whose id left comps.json since the last data.js, and a final-board type
@@ -434,22 +438,31 @@ def collab_flow(x, g):
         err = lambda b: (b['win'] * (100 - b['win']) / b['n']) ** 0.5
         b = max(boards, key=lambda b: b['win'] - err(b) + MEMBER_BONUS * min(3, len(gs & set(b['units']))))
         inn = gs & set(b['units'])
-        add = sorted((u for u in gs - inn if U[u]['cost'] <= EARLY_COST[lv]), key=strength)[:max(0, 3 - len(inn))]
+        add = sorted((u for u in gs - inn if U[u]['cost'] <= EARLY_COST[lv]), key=lambda u: (strength(u), U[u]['cost'], u))[:max(0, 3 - len(inn))]
         steps.append({'lv': lv, 'units': [U_(u) for u in b['units']], 'win': round(b['win']), 'n': b['n'], 'in': len(inn), 'add': [U_(u) for u in add]})
     early = {s['lv']: {'units': [u['id'] for u in s['units']]} for s in steps}
     builds = [h for h in x['holders'] if h['unit'] != 'DA_Sona19']
     return {'at': at, 'roll': f['roll'], 'steps': steps, 'band': sona_band(x), 'pairs': x['pairs'],
             'early': progress_items({'early': early}, builds) if early else []}
 
+# is a board with Sona better than the same comp's other games that got to Lv10? [comps where it is not, comps compared]
+sona_row = {}
+for land in cc['groups']:
+    for x in land:
+        if flow['comps'][x['id']]['lv10']:
+            r = sona_row.setdefault(x['id'], [0, 0]); r[0] += x['n']; r[1] += x['n'] * x['avg']
+collab['sonaCheck'] = [sum(s / n >= flow['comps'][k]['lv10']['avg'] for k, (n, s) in sona_row.items()), len(sona_row)]
 collab |= {'sona': [{'items': [I_(i) for i in s['items']], 'n': s['n'], 'avg': s['avg'], 'win': s['win']} for s in flow['sona']]}
 collab |= {'five': cc['five'], 'fiveSona': cc['fiveSona'], 'compDate': cc['date']}
 for g, land in zip(collab['groups'], cc['groups']):
     g['comps'] = [{'id': x['id'], 'title': (META.get(x['id'], {}).get('title') or off_title(cdet[x['id']]['name_string'])) + ' + ソナ',
-                   'n': x['n'], 'avg': x['avg'], 'win': x['win'], 'units': [U_(u) for u in x['units']], 'has': x['has'],
+                   'n': x['n'], 'avg': x['avg'], 'win': x['win'], 'base': rules.fstat(em[x['id']]), 'lv10': flow['comps'][x['id']]['lv10'],
+                   'units': [U_(u) for u in x['units']], 'has': x['has'],
                    'holders': [{'unit': U_(h['unit']), 'items': [I_(i) for i in h['items']]} for h in x['holders'] if h['n'] >= 10] or
                               [{'unit': U_(h['unit']), 'items': [I_(i) for i in h['items']]} for h in x['holders'][:1]],
                    'mid': [U_(u) for u in x['mid'] or []], 'code': planner_code(x['units']), **collab_traits(x), 'flow': collab_flow(x, g)}
-                  for x in land if x['id'] in cdet]
+                  # in the order of the comp's usual place: the places with Sona come only from games that lasted to Lv10
+                  for x in sorted(land, key=lambda x: rules.fstat(em[x['id']])['avg'] if x['id'] in em else 9) if x['id'] in cdet and x['id'] in em]
 
 units_info, traits_info = {}, {}
 for kind, a in sorted(icons):

@@ -12,6 +12,15 @@ def fstat(r):
             'top4': round(sum(p[:4]) / n * 100, 1)}
 
 
+def norm_unit(a, units):
+    """MetaTFT sometimes reports the same unit under another id (DA_18_<Name>, DA_<Name>18, Seraphine's later forms)."""
+    if a.startswith('DA_18_Gnar'): return 'DA_Gnar19'  # mega/small Gnar forms
+    if a.startswith('DA_18_') and 'DA_' + a[6:] + '19' in units: return 'DA_' + a[6:] + '19'
+    if a.endswith('18') and a[:-2] + '19' in units: return a[:-2] + '19'
+    if a.startswith('DA_Seraphine'): return 'DA_Seraphine19_Indie'
+    return a
+
+
 def pick(em, cdet, gold, hand_ids):
     """em/gold: cluster -> comps_stats row (Emerald+/Gold+), cdet: comps_data cluster_details.
     Returns (auto comp ids, off-meta ids), each sorted by average place."""

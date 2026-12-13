@@ -4,7 +4,9 @@
 name: daily-update
 on:
   schedule:
-    - cron: '0 21 * * *'  # 06:00 JST
+    # GitHub starts these 5-14 hours late (seen 2026-12-06..13), so they are set early; the second is skipped if the first one worked
+    - cron: '17 12 * * *'  # 21:17 JST
+    - cron: '17 18 * * *'  # 03:17 JST
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,9 +19,15 @@ jobs:
       TZ: Asia/Tokyo  # make_data.py writes the fetch date in local time
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4.4.0, pinned to a commit: a moved tag cannot change what runs with write access
+      - name: Is today's data already there?
+        id: have
+        run: |
+          if [ "${{ github.event_name }}" = schedule ] && grep -q "\"fetched\": \"$(date +%F)\"" data.js; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Already updated today."; fi
       - name: Update data.js
+        if: steps.have.outputs.skip != '1'
         run: python3 -I tools/daily.py "$RUNNER_TEMP/work"
       - name: Commit and push if changed
+        if: steps.have.outputs.skip != '1'
         run: |
           git add data.js icons
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi

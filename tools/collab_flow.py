@@ -5,7 +5,7 @@ Early boards are those of the comp itself, in all games: MetaTFT has no early da
 """
 import datetime, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script folder from the path
-import collab_boards, collab_fetch, fetch
+import collab_boards, collab_fetch, fetch, rules
 
 TOOLS = collab_boards.TOOLS
 MIN_SHARE = 0.02  # of the listed games at that level; fewer is noise
@@ -17,8 +17,9 @@ def early_boards(options, units):
     for lv in ('4', '5', '6', '7'):
         boards = {}
         for o in options.get(lv) or []:
-            us = tuple(sorted(set(o['unit_list'].split('&'))))
-            if len(us) == int(lv) and all(u in units for u in us):
+            # ids that are no unit (an augment's summon) do not take a slot on the board
+            us = tuple(sorted({rules.norm_unit(u, units) for u in o['unit_list'].split('&')} & units.keys()))
+            if len(us) == int(lv):
                 b = boards.setdefault(us, [0, 0.0])
                 b[0] += o['count']
                 b[1] += (o['win'] or 0) * o['count']
@@ -46,7 +47,9 @@ def main():
         path = os.path.join(base, 'mt', 'det', f'{k}.json')
         d = (json.load(open(path, encoding='utf-8')) if os.path.exists(path) else
              json.loads(fetch.get(f'{fetch.API}/tft-comps-api/comp_details?comp={k}&cluster_id={cluster}')))['results']
-        flow[k] = {'levels': [[x['level'], f"{x['stage']}-{x['round']}"] for x in d['levels'] if x['stage']],
+        ten = next((x for x in d['final_levels'] if x['level'] == '10'), None)
+        flow[k] = {'lv10': {'n': ten['count'], 'avg': round(ten['avg'], 2)} if ten else None,  # every game of the comp that ended at Lv10
+                   'levels': [[x['level'], f"{x['stage']}-{x['round']}"] for x in d['levels'] if x['stage']],
                    'roll': roll_level(d['rerolls']), 'early': early_boards(d['early_options'], units)}
         print(k, flow[k]['levels'], flow[k]['roll'], {lv: len(b) for lv, b in flow[k]['early'].items()}, flush=True)
     sona = collab_boards.best_builds(collab_fetch.ask(f'unit_builds/{collab_boards.SONA}', collab_boards.SONA), 5)

@@ -48,7 +48,7 @@ def main():
     for f in glob.glob(os.path.join(mt, 'det', '*.json')):
         opts = json.load(open(f, encoding='utf-8'))['results']['early_options']
         for o in opts.get('4', []) + opts.get('5', []):
-            for u in o['unit_list'].split('&'):
+            for u in {rules.norm_unit(u, units) for u in o['unit_list'].split('&')}:
                 e = early.setdefault(u, [0, 0.0])
                 e[0] += o['count']; e[1] += o['count'] * o['win']
 

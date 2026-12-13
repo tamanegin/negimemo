@@ -33,6 +33,13 @@ def main():
             if not all(isinstance(p, list) and len(p) == 2 and all(isinstance(x, str) and x for x in p) for p in f['plan']):
                 bad.append(f"{c['id']}: plan is not a list of [stage, text]")
 
+    # a reroll comp's tag and its gold level must name the same level; only a warning, since the stats move daily
+    for c in d['comps']:
+        if c['style'].startswith('reroll') and c['style'][-1] != str(c['rollLevel']):
+            print(f"::warning::{c['id']}: tag says {c['styleLabel']}, players roll most at Lv{c['rollLevel']}")
+    if not any(d['special'].values()):
+        print('::warning::no emblem / artifact win rates in data.js (fetch.py special.json)')
+
     # stats the page formats must be numbers (a null blanks every tab after it)
     def walk(x, path):
         if isinstance(x, dict):

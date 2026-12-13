@@ -22,19 +22,11 @@ U = {u['apiName']: u for u in ja['units']}
 T = {t['apiName']: t for t in ja['traits']}
 I = {i['apiName']: i for i in ja['items']}
 
-def norm(a):
-    # MetaTFT sometimes reports the same unit under another id (DA_18_<Name>, DA_<Name>18, Seraphine forms)
-    if a.startswith('DA_18_Gnar'): return 'DA_Gnar19'  # mega/small Gnar forms
-    if a.startswith('DA_18_') and 'DA_' + a[6:] + '19' in U: return 'DA_' + a[6:] + '19'
-    if a.endswith('18') and a[:-2] + '19' in U: return a[:-2] + '19'
-    if a.startswith('DA_Seraphine'): return 'DA_Seraphine19_Indie'
-    return a
-
 def merged(options, key):
     # merge options that are the same set of units (they differ only by stars/traits)
     out = {}
     for o in options:
-        us = tuple(sorted({norm(u) for u in o[key].split('&')}))
+        us = tuple(sorted({rules.norm_unit(u, U) for u in o[key].split('&')}))
         m = out.setdefault(us, {'units': list(us), 'count': 0, 'w': 0.0, 'ww': 0.0, 'level': o.get('level')})
         m['count'] += o['count']; m['w'] += o['avg'] * o['count']; m['ww'] += (o.get('win') or 0) * o['count']
     for m in out.values(): m['avg'] = m['w'] / m['count']; m['win'] = m['ww'] / m['count']

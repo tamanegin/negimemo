@@ -98,7 +98,7 @@ def main():
     try:
         save('aug_comp.json', f'{API}/tft-comps-api/comp_augment_tiers?cluster_id={cluster}')
     except Exception as e:
-        print('comp augment table not fetched:', e)
+        print('::warning::comp augment table not fetched:', e)
     auto = rules.load_pick(new, conf['ids'])[0]  # comps added automatically (tools/rules.py)
     for i in conf['ids'] + auto:
         save(f'det/{i}.json', f'{API}/tft-comps-api/comp_details?comp={i}&cluster_id={cluster}')
@@ -115,7 +115,7 @@ def main():
             emblems[i] = {x['itemNames']: emblem_boards(carry, x['itemNames']) for x in rules.used_items(det, items, 'Emblem')}
         json.dump(emblems, open(os.path.join(new, 'emblems.json'), 'w', encoding='utf-8'))
     except Exception as e:
-        print('emblem boards not fetched:', e)
+        print('::warning::emblem boards not fetched:', e)
 
     # emblems and artifacts per comp with their 1st-place rate, also for the comps taken off the sheet (tools/retired.json); optional too
     try:
@@ -133,7 +133,7 @@ def main():
             special[i] = {'units': [carry, partner], 'items': special_items(carry, partner, items)}
         json.dump(special, open(os.path.join(new, 'special.json'), 'w', encoding='utf-8'))
     except Exception as e:
-        print('emblem / artifact win rates not fetched:', e)
+        print('::warning::emblem / artifact win rates not fetched:', e)
 
     old = os.path.join(base, 'mt')
     if os.path.exists(old):
