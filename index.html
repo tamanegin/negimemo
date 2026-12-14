@@ -534,7 +534,7 @@ const rank=document.getElementById('rank');
 function drawRank(){
   // items, augments, emblems, HP decide the match; units only break ties, because early units are often sold on the way to a comp (user, 2026-12-12)
   const score=Object.fromEntries(POOL.map(c=>[c.id,0])),units=Object.fromEntries(POOL.map(c=>[c.id,new Set()])),items=Object.fromEntries(POOL.map(c=>[c.id,[]]));
-  document.querySelectorAll('.chip[aria-pressed=true]').forEach(b=>{const [,kind,key]=b.dataset.k.match(/^(\w+):(.*)$/),isUnit=['eu','one','st','u'].includes(kind);
+  document.querySelectorAll('#flow .chip[aria-pressed=true]').forEach(b=>{const [,kind,key]=b.dataset.k.match(/^(\w+):(.*)$/),isUnit=['eu','one','st','u'].includes(kind);
     b.dataset.c.split(',').forEach(id=>{if(id in score)isUnit?units[id].add(key):score[id]++;if(id in score&&isItem(kind)){const w=(WITH[key]||[]).find(x=>x.id===id);items[id].push({key,win:w?.win||0,n:w?.n||0})}})});
   makeable(drawn()).length&&Object.values(drawn()).reduce((a,b)=>a+b,0)>1&&new Set(makeable(drawn()).flatMap(m=>m.cs.map(c=>c.id))).forEach(id=>score[id]++); // +1: the drawn components complete an item for the main unit
   const lean=document.querySelector('.lean .chip[aria-pressed=true]')?.dataset.k.slice(2),fits=c=>!lean||LEAN[lean].includes(c.id); // the chosen damage type is a filter, not a point
@@ -551,7 +551,7 @@ document.getElementById('flow').addEventListener('click',e=>{const b=e.target.cl
  if(b.closest('.parts')){const n=(+(b.dataset.n||0)+1)%3;b.dataset.n=n;on=n>0}
  if(b.closest('.lean'))b.parentNode.querySelectorAll('.chip').forEach(x=>{if(x!==b){x.setAttribute('aria-pressed','false');sel.delete(x.dataset.k)}});
  b.setAttribute('aria-pressed',on);on?sel.add(b.dataset.k):sel.delete(b.dataset.k);drawMade();drawRank()});
-function reset(){sel.clear();document.querySelectorAll('.chip').forEach(b=>{b.setAttribute('aria-pressed','false');delete b.dataset.n});drawMade();drawRank()}
+function reset(){sel.clear();document.querySelectorAll('#flow .chip').forEach(b=>{b.setAttribute('aria-pressed','false');delete b.dataset.n});drawMade();drawRank()}
 document.getElementById('reset').addEventListener('click',reset);
 document.getElementById('hpnote').title='金の枠が一番合う構成、明るい行も候補。並び順: アイテム・オーグメントの数 → 駒の数 → 平均順位。左が橙の行は条件付き。';
 drawMade();drawRank();
@@ -975,7 +975,7 @@ if(new URLSearchParams(location.search).has('measure'))addEventListener('load',a
  for(const f of ['Zen Kaku Gothic New','Barlow Condensed'])if(![...document.fonts].some(x=>x.family.replace(/"/g,'')===f&&x.status==='loaded'))ERR.push('font not loaded: '+f);
  try{for(const b of tabs){show(b.dataset.t);r.push([b.dataset.t,H()])}
   NG.demo();show('negio');r.push(['negio (full)',H()]);
-  show('collab');CO.groups.forEach((g,i)=>{coSel.clear();g.units.forEach(u=>coSel.add(u));drawCollab();r.push(['collab '+(i+1),H()]);g.comps.forEach((x,k)=>{coDet=k;drawCollab();r.push([`collab ${i+1} ${x.id}`,H()])});coDet=-1});resetCollab();
+  show('collab');CO.groups.forEach((g,i)=>{coSel.clear();g.units.forEach(u=>coSel.add(u));drawCollab();r.push(['collab '+(i+1),H()]);g.comps.forEach((x,k)=>{coDet=k;drawCollab();r.push([`collab ${i+1} ${x.id}`,H()])});coDet=-1});drawRank();resetCollab(); // drawRank: pressed Collab chips must not break the flow tab
   show('comps');for(const c of [...CS,...RT])for(let f=0;f<(c.forms.length||1);f++){formSel[c.id]=f;openComp(c.id);r.push([c.id+(c.forms.length?'#'+f:''),H()])}}
  catch(e){ERR.push('measure: '+e)}
  const p=document.createElement('pre');p.id='measure-result';p.textContent=JSON.stringify({w:innerWidth,h:innerHeight,r,err:ERR});document.body.append(p)});
