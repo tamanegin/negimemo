@@ -239,6 +239,10 @@ for cid, m in list(META.items()) + [(k, auto_meta(k)) for k in draft if k not in
         'forms': forms, 'fork': m.get('fork'),
     })
 
+def comp_title(cid):
+    # the name this comp has on its own page, else the one it last had on the sheet, else MetaTFT's
+    return next((c['title'] for c in comps + auto_comps if c['id'] == cid), None) or WAS.get(cid, (None, None))[1] or off_title(cdet[cid]['name_string'])
+
 # hero augments: taking one makes that unit a carry and sets the comp. Stats = MetaTFT's own comp for the augment
 # (the largest one, gold+; Emerald+ mostly has under 30 games). 'near' = hand-picked comps of this sheet that share its units.
 HERO = {'DA_Renekton19_HeroAugment': [], 'DA_Kennen19_HeroAugment': ['430037'], 'DA_Olaf19_HeroAugment': ['430002', '430026'],
@@ -390,7 +394,7 @@ for cid, x in sp.items():
 col = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'collab.json'), encoding='utf-8'))
 collab = {'date': col['date'], 'patch': col['patch'], 'overall': col['overall'],
           'units': {u: U_(u) | {'early': col['early'].get(u)} for g in col['groups'] for u in g['units']},
-          'groups': [{'units': g['units'], 'land': [x | {'title': META.get(x['id'], {}).get('title') or off_title(cdet[x['id']]['name_string']),
+          'groups': [{'units': g['units'], 'land': [x | {'title': comp_title(x['id']),
                                                         'board': [U_(u) for u in x['board']]} for x in g['land'] if x['id'] in cdet and 'HeroAugment' not in cdet[x['id']]['name_string']]} for g in col['groups']]}
 
 # Collab landing comps: Sona + 2 champions of the group (tools/collab_boards.py)
@@ -462,7 +466,7 @@ collab['sonaCheck'] = [sum(s / n >= flow['comps'][k]['lv10']['avg'] for k, (n, s
 collab |= {'sona': [{'items': [I_(i) for i in s['items']], 'n': s['n'], 'avg': s['avg'], 'win': s['win']} for s in flow['sona']]}
 collab |= {'five': cc['five'], 'fiveSona': cc['fiveSona'], 'compDate': cc['date']}
 for g, land in zip(collab['groups'], cc['groups']):
-    g['comps'] = [{'id': x['id'], 'title': (META.get(x['id'], {}).get('title') or off_title(cdet[x['id']]['name_string'])) + ' + ソナ',
+    g['comps'] = [{'id': x['id'], 'title': comp_title(x['id']) + ' + ソナ',
                    'n': x['n'], 'avg': x['avg'], 'win': x['win'], 'base': rules.fstat(em[x['id']]), 'lv10': flow['comps'][x['id']]['lv10'],
                    'units': [U_(u) for u in x['units']], 'has': x['has'],
                    'holders': [{'unit': U_(h['unit']), 'items': [I_(i) for i in h['items']]} for h in x['holders'] if h['n'] >= 10] or
