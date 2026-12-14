@@ -2,6 +2,5592 @@
  "_note": "Hand-written comps taken off the sheet, kept as they were on their last day (make_data.py adds one automatically when its id leaves comps.json). Newest first.",
  "comps": [
   {
+   "retired": "2026-12-14",
+   "asOf": "12/11〜12/14(約3日)",
+   "comp": {
+    "id": "430053",
+    "auto": false,
+    "title": "早業 ゼリ",
+    "carry": {
+     "id": "DA_Zeri19",
+     "name": "ゼリ",
+     "cost": 5,
+     "unlock": "",
+     "unlockLv": null
+    },
+    "style": "fast9",
+    "styleLabel": "Lv9を急ぐ",
+    "stats": {
+     "n": 89165,
+     "avg": 4.73,
+     "win": 18.4,
+     "top4": 44.3
+    },
+    "pick": 5.6,
+    "statsGold": {
+     "n": 749974,
+     "avg": 4.9,
+     "win": 15.6,
+     "top4": 42.5
+    },
+    "board": [
+     {
+      "id": "DA_Bard19",
+      "name": "バード",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_DrMundo19",
+      "name": "ドクター・ムンド",
+      "cost": 5,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ]
+     },
+     {
+      "id": "DA_Galio19",
+      "name": "ガリオ",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Gragas19",
+      "name": "グラガス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Jax19",
+      "name": "ジャックス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Leona19",
+      "name": "レオナ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Nunu19",
+      "name": "ヌヌ＆ウィルンプ",
+      "cost": 5,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_AdaptiveHelm",
+        "name": "アダプティブ ヘルム"
+       },
+       {
+        "id": "DA_IonicSpark",
+        "name": "アイオニック スパーク"
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       }
+      ]
+     },
+     {
+      "id": "DA_Vi19",
+      "name": "ヴァイ",
+      "cost": 5,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ]
+     },
+     {
+      "id": "DA_Zeri19",
+      "name": "ゼリ",
+      "cost": 5,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ]
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_Swiftstriker19",
+      "name": "早業",
+      "n": 3,
+      "bp": 3
+     },
+     {
+      "id": "DA_Jazz19",
+      "name": "ジャズ",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Manager19",
+      "name": "マネージャー",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Frontman19",
+      "name": "フロントマン",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Juggernaut19",
+      "name": "ジャガーノート",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_EDM19",
+      "name": "EDM",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Bodyguard19",
+      "name": "ボディーガード",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_Vi19",
+       "name": "ヴァイ",
+       "cost": 5,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い"
+       }
+      ],
+      "avg": 3.48,
+      "rec": [
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター",
+        "n": 11531,
+        "avg": 4.12,
+        "delta": -0.42,
+        "pick": 52
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 10954,
+        "avg": 3.85,
+        "delta": -0.68,
+        "pick": 49
+       },
+       {
+        "id": "DA_TitansResolve",
+        "name": "巨人の誓い",
+        "n": 9473,
+        "avg": 3.91,
+        "delta": -0.62,
+        "pick": 51
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 7724,
+        "avg": 3.94,
+        "delta": -0.6,
+        "pick": 22
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 6537,
+        "avg": 3.95,
+        "delta": -0.58,
+        "pick": 44
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ",
+        "n": 4787,
+        "avg": 3.93,
+        "delta": -0.61,
+        "pick": 41
+       },
+       {
+        "id": "DA_Mosher19_Emblem",
+        "name": "スレイヤーの紋章",
+        "n": 3434,
+        "avg": 2.95,
+        "delta": -1.58,
+        "pick": 45
+       },
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード",
+        "n": 3108,
+        "avg": 4.43,
+        "delta": -0.1,
+        "pick": 11
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Zeri19",
+       "name": "ゼリ",
+       "cost": 5,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       }
+      ],
+      "avg": 4.39,
+      "rec": [
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 53446,
+        "avg": 4.45,
+        "delta": -0.14,
+        "pick": 80
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 52597,
+        "avg": 4.49,
+        "delta": -0.1,
+        "pick": 79
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー",
+        "n": 32541,
+        "avg": 4.57,
+        "delta": -0.02,
+        "pick": 70
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 9510,
+        "avg": 4.47,
+        "delta": -0.12,
+        "pick": 60
+       },
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード",
+        "n": 8148,
+        "avg": 4.91,
+        "delta": 0.32,
+        "pick": 29
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 7741,
+        "avg": 4.35,
+        "delta": -0.24,
+        "pick": 57
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 6854,
+        "avg": 4.56,
+        "delta": -0.03,
+        "pick": 40
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 5626,
+        "avg": 4.6,
+        "delta": 0.01,
+        "pick": 34
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Nunu19",
+       "name": "ヌヌ＆ウィルンプ",
+       "cost": 5,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_AdaptiveHelm",
+        "name": "アダプティブ ヘルム"
+       },
+       {
+        "id": "DA_IonicSpark",
+        "name": "アイオニック スパーク"
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       }
+      ],
+      "avg": 3.64,
+      "rec": [
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン",
+        "n": 14600,
+        "avg": 4.23,
+        "delta": -0.2,
+        "pick": 56
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 6638,
+        "avg": 3.66,
+        "delta": -0.77,
+        "pick": 19
+       },
+       {
+        "id": "DA_AdaptiveHelm",
+        "name": "アダプティブ ヘルム",
+        "n": 5586,
+        "avg": 3.93,
+        "delta": -0.51,
+        "pick": 24
+       },
+       {
+        "id": "DA_RedBuff",
+        "name": "レッドバフ",
+        "n": 4463,
+        "avg": 4.21,
+        "delta": -0.22,
+        "pick": 21
+       },
+       {
+        "id": "DA_IonicSpark",
+        "name": "アイオニック スパーク",
+        "n": 4402,
+        "avg": 3.91,
+        "delta": -0.53,
+        "pick": 53
+       },
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 3560,
+        "avg": 4.18,
+        "delta": -0.25,
+        "pick": 24
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ",
+        "n": 3447,
+        "avg": 4.01,
+        "delta": -0.42,
+        "pick": 39
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ",
+        "n": 2880,
+        "avg": 3.98,
+        "delta": -0.45,
+        "pick": 32
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_DrMundo19",
+       "name": "ドクター・ムンド",
+       "cost": 5,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー"
+       }
+      ],
+      "avg": 3.61,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 35025,
+        "avg": 3.94,
+        "delta": -0.57,
+        "pick": 49
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 20798,
+        "avg": 3.85,
+        "delta": -0.66,
+        "pick": 52
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 20753,
+        "avg": 3.73,
+        "delta": -0.78,
+        "pick": 55
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 16304,
+        "avg": 3.91,
+        "delta": -0.6,
+        "pick": 46
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 5739,
+        "avg": 3.98,
+        "delta": -0.53,
+        "pick": 32
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 5732,
+        "avg": 3.75,
+        "delta": -0.76,
+        "pick": 33
+       },
+       {
+        "id": "DA_DragonsClaw",
+        "name": "ドラゴン クロウ",
+        "n": 5154,
+        "avg": 3.94,
+        "delta": -0.56,
+        "pick": 46
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド",
+        "n": 4913,
+        "avg": 3.94,
+        "delta": -0.57,
+        "pick": 31
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 4
+     },
+     {
+      "id": "DA_Component_RecurveBow",
+      "name": "リカーブ ボウ",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_SparringGloves",
+      "name": "スパーリング グローブ",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_NegatronCloak",
+      "name": "ネガトロン クローク",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_ChainVest",
+      "name": "チェイン ベスト",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "女神の涙",
+      "n": 1
+     }
+    ],
+    "placement": {
+     "DA_Zeri19": 7,
+     "DA_Bard19": 1,
+     "DA_Galio19": 23,
+     "DA_DrMundo19": 27,
+     "DA_Leona19": 25,
+     "DA_Vi19": 26,
+     "DA_Nunu19": 21,
+     "DA_Jax19": 24,
+     "DA_Gragas19": 22
+    },
+    "plannerCode": "023f43fb40040340741241e438443000TFTSet19",
+    "progressItems": [],
+    "variants": [
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Bard19",
+        "name": "バード",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Jax19",
+        "name": "ジャックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Nunu19",
+        "name": "ヌヌ＆ウィルンプ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9
+       },
+       {
+        "id": "DA_Vi19",
+        "name": "ヴァイ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zeri19",
+        "name": "ゼリ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Smeech19"
+      ],
+      "drop": [
+       "DA_Gragas19"
+      ],
+      "avg": 4.47,
+      "n": 4102
+     },
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Bard19",
+        "name": "バード",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Jax19",
+        "name": "ジャックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Nunu19",
+        "name": "ヌヌ＆ウィルンプ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Rell19",
+        "name": "レル",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Vi19",
+        "name": "ヴァイ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zeri19",
+        "name": "ゼリ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Rell19"
+      ],
+      "drop": [
+       "DA_Gragas19"
+      ],
+      "avg": 4.89,
+      "n": 3889
+     },
+     {
+      "lv": 9,
+      "units": [
+       {
+        "id": "DA_Bard19",
+        "name": "バード",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Jax19",
+        "name": "ジャックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Nunu19",
+        "name": "ヌヌ＆ウィルンプ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Vi19",
+        "name": "ヴァイ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zeri19",
+        "name": "ゼリ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_TwistedFate19"
+      ],
+      "drop": [
+       "DA_Gragas19"
+      ],
+      "avg": 5.15,
+      "n": 1020
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Kobuko19",
+      "name": "コブコ",
+      "cost": 1,
+      "unlock": "★2のジグスと1個のアイテム",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Lulu19",
+      "name": "ルル",
+      "cost": 2,
+      "unlock": "「ハイパーポップ」チャンピオンが特性を発動した状態でスキルを10回発動する。",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Seraphine19_Indie",
+      "name": "セラフィーン",
+      "cost": 2,
+      "unlock": "ステージ2のドラフトまでに4回リロールする。",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Swain19",
+      "name": "スウェイン",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Tristana19",
+      "name": "トリスターナ",
+      "cost": 2,
+      "unlock": "「ハイパーポップ」が発動した状態で、キルを5獲得する",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Ziggs19",
+      "name": "ジグス",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "序盤は決まった形が無い。エズリアル・ガリオ・ケイン・ルシアン・セトなどでHPを残す。",
+    "levels": [
+     [
+      4,
+      "2-1"
+     ],
+     [
+      5,
+      "2-5"
+     ],
+     [
+      6,
+      "3-2"
+     ],
+     [
+      7,
+      "3-5"
+     ],
+     [
+      8,
+      "4-2"
+     ],
+     [
+      9,
+      "5-1"
+     ],
+     [
+      10,
+      "6-2"
+     ]
+    ],
+    "rollLevel": "9",
+    "emblems": [
+     {
+      "id": "DA_Swiftstriker19_Emblem",
+      "name": "早業の紋章",
+      "avg": 4.03,
+      "n": 5602
+     },
+     {
+      "id": "DA_KDA19_Emblem",
+      "name": "K/DAの紋章",
+      "avg": 3.19,
+      "n": 5470
+     },
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "avg": 4.01,
+      "n": 5081
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 18,
+      "avg": 4.05,
+      "win": 77,
+      "n": 423,
+      "units": [
+       {
+        "id": "DA_Annie19",
+        "name": "アニー",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Karthus19",
+        "name": "カーサス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "5",
+      "share": 17,
+      "avg": 3.57,
+      "win": 91,
+      "n": 228,
+      "units": [
+       {
+        "id": "DA_Annie19",
+        "name": "アニー",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Elise19",
+        "name": "エリス",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kobuko19",
+        "name": "コブコ",
+        "cost": 1,
+        "unlock": "★2のジグスと1個のアイテム",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yunara19",
+        "name": "ユナラ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ziggs19",
+        "name": "ジグス",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "6",
+      "share": 22,
+      "avg": 3.08,
+      "win": 76,
+      "n": 214,
+      "units": [
+       {
+        "id": "DA_Kobuko19",
+        "name": "コブコ",
+        "cost": 1,
+        "unlock": "★2のジグスと1個のアイテム",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lulu19",
+        "name": "ルル",
+        "cost": 2,
+        "unlock": "「ハイパーポップ」チャンピオンが特性を発動した状態でスキルを10回発動する。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Swain19",
+        "name": "スウェイン",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Tristana19",
+        "name": "トリスターナ",
+        "cost": 2,
+        "unlock": "「ハイパーポップ」が発動した状態で、キルを5獲得する",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ziggs19",
+        "name": "ジグス",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "7",
+      "share": 26,
+      "avg": 5.29,
+      "win": 59,
+      "n": 185,
+      "units": [
+       {
+        "id": "DA_Bard19",
+        "name": "バード",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ezreal19",
+        "name": "エズリアル",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Galio19",
+        "name": "ガリオ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Jax19",
+        "name": "ジャックス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lucian19",
+        "name": "ルシアン",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Sett19",
+        "name": "セト",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ]
+     }
+    ],
+    "finalLv": 9,
+    "finalAvgBoard": 5.07,
+    "overallAvg": 4.73,
+    "emblemUse": [
+     {
+      "id": "DA_Mosher19_Emblem",
+      "name": "スレイヤーの紋章",
+      "boards": [
+       {
+        "lv": 9,
+        "n": 3014,
+        "avg": 3.44,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "グラガス"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 250,
+        "avg": 3.78,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "バード"
+        ]
+       },
+       {
+        "lv": 10,
+        "n": 587,
+        "avg": 1.81,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Rell19",
+          "name": "レル",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "グラガス"
+        ]
+       }
+      ],
+      "n": 7668,
+      "avg": 3.09,
+      "holders": [
+       {
+        "id": "DA_Vi19",
+        "name": "ヴァイ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 3434,
+        "avg": 2.95
+       },
+       {
+        "id": "DA_Zeri19",
+        "name": "ゼリ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1410,
+        "avg": 3.42
+       }
+      ]
+     },
+     {
+      "id": "DA_Swiftstriker19_Emblem",
+      "name": "早業の紋章",
+      "boards": [
+       {
+        "lv": 9,
+        "n": 1539,
+        "avg": 4.52,
+        "bp": 4,
+        "units": [
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 9,
+        "n": 511,
+        "avg": 3.89,
+        "bp": 4,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "グラガス"
+        ]
+       },
+       {
+        "lv": 10,
+        "n": 211,
+        "avg": 1.86,
+        "bp": 4,
+        "units": [
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 5602,
+      "avg": 4.03,
+      "holders": [
+       {
+        "id": "DA_Vi19",
+        "name": "ヴァイ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1928,
+        "avg": 4.2
+       },
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9,
+        "n": 1320,
+        "avg": 3.23
+       }
+      ]
+     },
+     {
+      "id": "DA_KDA19_Emblem",
+      "name": "K/DAの紋章",
+      "boards": [
+       {
+        "lv": 9,
+        "n": 2734,
+        "avg": 3.61,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "グラガス"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 183,
+        "avg": 3.75,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Rell19",
+          "name": "レル",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "バード",
+         "グラガス"
+        ]
+       },
+       {
+        "lv": 10,
+        "n": 465,
+        "avg": 1.72,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Rell19",
+          "name": "レル",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "グラガス"
+        ]
+       }
+      ],
+      "n": 5470,
+      "avg": 3.19,
+      "holders": [
+       {
+        "id": "DA_Nunu19",
+        "name": "ヌヌ＆ウィルンプ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1525,
+        "avg": 2.93
+       },
+       {
+        "id": "DA_Vi19",
+        "name": "ヴァイ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 964,
+        "avg": 3.11
+       }
+      ]
+     },
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "boards": [
+       {
+        "lv": 9,
+        "n": 1268,
+        "avg": 4.87,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 9,
+        "n": 817,
+        "avg": 4.16,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "グラガス"
+        ]
+       },
+       {
+        "lv": 10,
+        "n": 344,
+        "avg": 2.12,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 5081,
+      "avg": 4.01,
+      "holders": [
+       {
+        "id": "DA_Nunu19",
+        "name": "ヌヌ＆ウィルンプ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1303,
+        "avg": 3.58
+       },
+       {
+        "id": "DA_Vi19",
+        "name": "ヴァイ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 837,
+        "avg": 4.11
+       }
+      ]
+     },
+     {
+      "id": "DA_Juggernaut19_Emblem",
+      "name": "ジャガーノートの紋章",
+      "boards": [
+       {
+        "lv": 9,
+        "n": 2436,
+        "avg": 3.19,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "グラガス"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 219,
+        "avg": 3.1,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Rell19",
+          "name": "レル",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "バード",
+         "グラガス"
+        ]
+       },
+       {
+        "lv": 10,
+        "n": 543,
+        "avg": 1.68,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Jax19",
+          "name": "ジャックス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Bard19",
+          "name": "バード",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Galio19",
+          "name": "ガリオ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Nunu19",
+          "name": "ヌヌ＆ウィルンプ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zeri19",
+          "name": "ゼリ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Rell19",
+          "name": "レル",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         },
+         {
+          "id": "DA_Smeech19",
+          "name": "スミーチ",
+          "cost": 7,
+          "unlock": "非固有特性を9つ以上発動させる。",
+          "unlockLv": 9,
+          "new": true
+         }
+        ],
+        "drop": [
+         "グラガス"
+        ]
+       }
+      ],
+      "n": 4952,
+      "avg": 2.79,
+      "holders": [
+       {
+        "id": "DA_Smeech19",
+        "name": "スミーチ",
+        "cost": 7,
+        "unlock": "非固有特性を9つ以上発動させる。",
+        "unlockLv": 9,
+        "n": 1574,
+        "avg": 2.61
+       },
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1321,
+        "avg": 2.76
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_GoldCollector",
+      "name": "ゴールド コレクター",
+      "n": 3113,
+      "avg": 4.39,
+      "holders": [
+       {
+        "id": "DA_Zeri19",
+        "name": "ゼリ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2421,
+        "avg": 4.34
+       },
+       {
+        "id": "DA_MissFortune19",
+        "name": "ミス・フォーチュン",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 264,
+        "avg": 4.55
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "モーグル メイル",
+      "n": 2095,
+      "avg": 4.49,
+      "holders": [
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 982,
+        "avg": 3.89
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 386,
+        "avg": 4.88
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_GamblersBlade",
+      "name": "ギャンブラーの剣",
+      "n": 1509,
+      "avg": 4.59,
+      "holders": [
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 317,
+        "avg": 4.21
+       },
+       {
+        "id": "DA_Zeri19",
+        "name": "ゼリ",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 305,
+        "avg": 5.14
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_TheIndomitable",
+      "name": "不屈",
+      "n": 621,
+      "avg": 4.61,
+      "holders": [
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 308,
+        "avg": 4.04
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 116,
+        "avg": 5.15
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_LightshieldCrest",
+      "name": "ライトシールドのクレスト",
+      "n": 544,
+      "avg": 4.48,
+      "holders": [
+       {
+        "id": "DA_DrMundo19",
+        "name": "ドクター・ムンド",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 201,
+        "avg": 3.98
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 141,
+        "avg": 4.53
+       }
+      ]
+     }
+    ],
+    "augs": [
+     {
+      "id": "DA_19_SwiftstrikerCrown",
+      "name": "早業のクラウン",
+      "rarity": "Prismatic",
+      "tier": "B",
+      "desc": "「早業の紋章」を1個、「ラバドン デスキャップ」を1個、バードを1体獲得する。"
+     },
+     {
+      "id": "DA_Swiftstriker19_DeathByAThousandCuts",
+      "name": "みじん切り",
+      "rarity": "Gold",
+      "tier": "A",
+      "desc": "「早業」で通常攻撃を回行った後と回行った後、「完成アイテムの金床」を1個とゴールドを獲得する。ジグスとユナラを1体ずつ獲得する。"
+     }
+    ],
+    "mtAugs": [
+     {
+      "id": "DA_UpwardMobility",
+      "name": "上方移動",
+      "rarity": "Prismatic",
+      "tier": "S",
+      "desc": "経験値の購入コストが低下する。レベルアップするたびに体力が増加し、ショップのリロールを回分獲得する。"
+     },
+     {
+      "id": "DA_LevelUp",
+      "name": "レベルアップ！",
+      "rarity": "Prismatic",
+      "tier": "S",
+      "desc": "経験値を購入する際、追加で経験値をXP獲得する。即座に経験値をXP獲得する。"
+     },
+     {
+      "id": "DA_InvestedPlusPlus",
+      "name": "投資完了++",
+      "rarity": "Prismatic",
+      "tier": "S",
+      "desc": "45ゴールドを獲得する。各ラウンドの開始時、50ゴールドを超えるゴールド量が10ゴールドごとにショップのリロールを1回獲得する(最大80ゴールドまで)。"
+     },
+     {
+      "id": "DA_InvestedPlus",
+      "name": "投資完了+",
+      "rarity": "Prismatic",
+      "tier": "A",
+      "desc": "26ゴールドを獲得する。各ラウンドの開始時、50ゴールドを超えるゴールド量が10ゴールドごとにショップのリロールを1回獲得する(最大80ゴールドまで)。"
+     }
+    ],
+    "plan": [
+     [
+      "ステージ2",
+      "強い駒を並べてHPを残す。2-1でLv4、2-5でLv5。B.F.ソードと弓を集め、ゼリ用のインフィニティ エッジ・ラスト ウィスパーを先に作る(ゼリが来るまでは物理の駒に持たせる)。"
+     ],
+     [
+      "ステージ3",
+      "3-2でLv6、3-5でLv7。エズリアル・ルシアン・セト・ガリオ・ジャックス・カ・サンテで耐える。ロールは少なくし、ゴールドを貯める。"
+     ],
+     [
+      "4-2",
+      "Lv8。HPが少ない時だけここでロールして盤面を固め、余裕があれば貯める。"
+     ],
+     [
+      "5-1",
+      "Lv9に上げた後に回すゴールドも残しておく。Lv9にしてロールし、ゼリ・ムンド・ヴァイ・ヌヌを★2に(ゼリは★2でないと勝てない)。ムンド・レオナ・ガリオにタンク用(ムンド★2なら全部ムンド、★1ならレオナ。★1ムンドが出ても★2のタンクをすぐ売らない)、ヴァイにブラッドサースター・ステラックの篭手・巨人の誓い。"
+     ],
+     [
+      "終盤",
+      "6-2でLv10を狙い、5コストを★2にする。"
+     ]
+    ],
+    "quit": "HP30以下でLv9が遠ければ、Lv8でジャックス・バード・ガリオを固めて4位を取りにいく。",
+    "cond": "HPを残してLv9に届き、物理アイテム(剣・弓)がそろう",
+    "forms": [],
+    "fork": null
+   }
+  },
+  {
+   "retired": "2026-12-14",
+   "asOf": "12/11〜12/14(約3日)",
+   "comp": {
+    "id": "430027",
+    "auto": false,
+    "title": "K/DA ニーコ",
+    "carry": {
+     "id": "DA_Neeko19",
+     "name": "ニーコ",
+     "cost": 1,
+     "unlock": "",
+     "unlockLv": null
+    },
+    "style": "reroll6",
+    "styleLabel": "リロール(Lv6)",
+    "stats": {
+     "n": 53705,
+     "avg": 4.71,
+     "win": 15.4,
+     "top4": 46.0
+    },
+    "pick": 3.4,
+    "statsGold": {
+     "n": 448070,
+     "avg": 4.72,
+     "win": 13.7,
+     "top4": 45.8
+    },
+    "board": [
+     {
+      "id": "DA_AkaliKDA19",
+      "name": "アカリ",
+      "cost": 5,
+      "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Ekko19",
+      "name": "エコー",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Evelynn19",
+      "name": "イブリン",
+      "cost": 3,
+      "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ]
+     },
+     {
+      "id": "DA_Gragas19",
+      "name": "グラガス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Leona19",
+      "name": "レオナ",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Lillia19",
+      "name": "リリア",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Neeko19",
+      "name": "ニーコ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ]
+     },
+     {
+      "id": "DA_Seraphine19_Indie",
+      "name": "セラフィーン",
+      "cost": 2,
+      "unlock": "ステージ2のドラフトまでに4回リロールする。",
+      "unlockLv": null,
+      "star3": true,
+      "items": [
+       {
+        "id": "DA_KDA19_Emblem",
+        "name": "K/DAの紋章"
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ]
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_KDA19",
+      "name": "K/DA",
+      "n": 6,
+      "bp": null,
+      "note": "★合計"
+     },
+     {
+      "id": "DA_Juggernaut19",
+      "name": "ジャガーノート",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Prodigy19",
+      "name": "プロディジー",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Bodyguard19",
+      "name": "ボディーガード",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_Neeko19",
+       "name": "ニーコ",
+       "cost": 1,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ],
+      "avg": 4.62,
+      "rec": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 23877,
+        "avg": 4.95,
+        "delta": 0.22,
+        "pick": 46
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 20814,
+        "avg": 4.88,
+        "delta": 0.15,
+        "pick": 44
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 9555,
+        "avg": 4.72,
+        "delta": -0.01,
+        "pick": 51
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ",
+        "n": 5809,
+        "avg": 4.68,
+        "delta": -0.05,
+        "pick": 37
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ",
+        "n": 5438,
+        "avg": 5.2,
+        "delta": 0.47,
+        "pick": 14
+       },
+       {
+        "id": "DA_NashorsTooth",
+        "name": "ナッシャー トゥース",
+        "n": 4616,
+        "avg": 4.79,
+        "delta": 0.06,
+        "pick": 39
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 4265,
+        "avg": 4.62,
+        "delta": -0.11,
+        "pick": 33
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 3958,
+        "avg": 4.68,
+        "delta": -0.05,
+        "pick": 37
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Evelynn19",
+       "name": "イブリン",
+       "cost": 3,
+       "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ],
+      "avg": 3.18,
+      "rec": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 16288,
+        "avg": 3.78,
+        "delta": -0.87,
+        "pick": 31
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 7956,
+        "avg": 3.67,
+        "delta": -0.98,
+        "pick": 17
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 6669,
+        "avg": 3.84,
+        "delta": -0.82,
+        "pick": 55
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ",
+        "n": 6184,
+        "avg": 3.69,
+        "delta": -0.96,
+        "pick": 39
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 5963,
+        "avg": 3.5,
+        "delta": -1.15,
+        "pick": 32
+       },
+       {
+        "id": "DA_NashorsTooth",
+        "name": "ナッシャー トゥース",
+        "n": 4652,
+        "avg": 3.59,
+        "delta": -1.06,
+        "pick": 40
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 4169,
+        "avg": 3.93,
+        "delta": -0.72,
+        "pick": 32
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 3930,
+        "avg": 4.65,
+        "delta": -0.0,
+        "pick": 22
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Seraphine19_Indie",
+       "name": "セラフィーン",
+       "cost": 2,
+       "unlock": "ステージ2のドラフトまでに4回リロールする。",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_KDA19_Emblem",
+        "name": "K/DAの紋章"
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ],
+      "avg": 4.14,
+      "rec": [
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ",
+        "n": 30657,
+        "avg": 4.33,
+        "delta": -0.37,
+        "pick": 78
+       },
+       {
+        "id": "DA_KDA19_Emblem",
+        "name": "K/DAの紋章",
+        "n": 23872,
+        "avg": 4.71,
+        "delta": 0.01,
+        "pick": 86
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン",
+        "n": 23711,
+        "avg": 4.35,
+        "delta": -0.34,
+        "pick": 79
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛",
+        "n": 15076,
+        "avg": 4.53,
+        "delta": -0.17,
+        "pick": 32
+       },
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット",
+        "n": 9376,
+        "avg": 4.74,
+        "delta": 0.04,
+        "pick": 18
+       },
+       {
+        "id": "DA_RedBuff",
+        "name": "レッドバフ",
+        "n": 6687,
+        "avg": 4.54,
+        "delta": -0.16,
+        "pick": 57
+       },
+       {
+        "id": "DA_BlueBuff",
+        "name": "ブルーバフ",
+        "n": 4001,
+        "avg": 4.26,
+        "delta": -0.44,
+        "pick": 38
+       },
+       {
+        "id": "DA_RabadonsDeathcap",
+        "name": "ラバドン デスキャップ",
+        "n": 2815,
+        "avg": 4.39,
+        "delta": -0.31,
+        "pick": 18
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Gragas19",
+       "name": "グラガス",
+       "cost": 2,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ],
+      "avg": 4.16,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 50019,
+        "avg": 4.4,
+        "delta": -0.32,
+        "pick": 83
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 18806,
+        "avg": 4.39,
+        "delta": -0.32,
+        "pick": 80
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 17354,
+        "avg": 4.23,
+        "delta": -0.48,
+        "pick": 76
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 16469,
+        "avg": 4.3,
+        "delta": -0.42,
+        "pick": 80
+       },
+       {
+        "id": "DA_DragonsClaw",
+        "name": "ドラゴン クロウ",
+        "n": 4397,
+        "avg": 4.62,
+        "delta": -0.1,
+        "pick": 62
+       },
+       {
+        "id": "DA_SteadfastHeart",
+        "name": "揺るがぬ心",
+        "n": 4217,
+        "avg": 4.47,
+        "delta": -0.24,
+        "pick": 62
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 4009,
+        "avg": 4.28,
+        "delta": -0.44,
+        "pick": 55
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 3763,
+        "avg": 4.7,
+        "delta": -0.01,
+        "pick": 50
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_SparringGloves",
+      "name": "スパーリング グローブ",
+      "n": 4
+     },
+     {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "ムダニ デカイ ロッド",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "女神の涙",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 2
+     }
+    ],
+    "placement": {
+     "DA_Gragas19": 25,
+     "DA_Neeko19": 1,
+     "DA_Evelynn19": 22,
+     "DA_Lillia19": 26,
+     "DA_Ekko19": 24,
+     "DA_AkaliKDA19": 8,
+     "DA_Leona19": 27,
+     "DA_Seraphine19_Indie": 2
+    },
+    "plannerCode": "023ec3fc3fe40341241341c427000000TFTSet19",
+    "progressItems": [
+     {
+      "holder": {
+       "id": "DA_Neeko19",
+       "name": "ニーコ",
+       "cost": 1,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Neeko19",
+       "name": "ニーコ",
+       "cost": 1,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Evelynn19",
+       "name": "イブリン",
+       "cost": 3,
+       "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Evelynn19",
+       "name": "イブリン",
+       "cost": 3,
+       "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_JeweledGauntlet",
+        "name": "ジュエル ガントレット"
+       },
+       {
+        "id": "DA_SpearOfShojin",
+        "name": "ショウジンの矛"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Seraphine19_Indie",
+       "name": "セラフィーン",
+       "cost": 2,
+       "unlock": "ステージ2のドラフトまでに4回リロールする。",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Seraphine19_Indie",
+       "name": "セラフィーン",
+       "cost": 2,
+       "unlock": "ステージ2のドラフトまでに4回リロールする。",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_KDA19_Emblem",
+        "name": "K/DAの紋章"
+       },
+       {
+        "id": "DA_Morellonomicon",
+        "name": "モレロノミコン"
+       },
+       {
+        "id": "DA_VoidStaff",
+        "name": "ヴォイド スタッフ"
+       }
+      ]
+     }
+    ],
+    "variants": [
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kaisa19",
+        "name": "カイ＝サ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_Kaisa19"
+      ],
+      "drop": [
+       "DA_AkaliKDA19"
+      ],
+      "avg": 3.34,
+      "n": 1117
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_19_Ahri",
+        "name": "アーリ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Leona19",
+        "name": "レオナ",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_19_Ahri"
+      ],
+      "drop": [
+       "DA_AkaliKDA19"
+      ],
+      "avg": 2.86,
+      "n": 494
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_AkaliKDA19",
+        "name": "アカリ",
+        "cost": 5,
+        "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_KSante19",
+        "name": "カ・サンテ",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null
+       }
+      ],
+      "add": [
+       "DA_KSante19"
+      ],
+      "drop": [
+       "DA_Leona19"
+      ],
+      "avg": 2.94,
+      "n": 206
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Ekko19",
+      "name": "エコー",
+      "cost": 3,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Evelynn19",
+      "name": "イブリン",
+      "cost": 3,
+      "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Gragas19",
+      "name": "グラガス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Lillia19",
+      "name": "リリア",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Neeko19",
+      "name": "ニーコ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Seraphine19_Indie",
+      "name": "セラフィーン",
+      "cost": 2,
+      "unlock": "ステージ2のドラフトまでに4回リロールする。",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "",
+    "levels": [
+     [
+      5,
+      "3-2"
+     ],
+     [
+      6,
+      "4-1"
+     ],
+     [
+      7,
+      "5-1"
+     ],
+     [
+      8,
+      "5-5"
+     ],
+     [
+      9,
+      "6-5"
+     ]
+    ],
+    "rollLevel": "6",
+    "emblems": [
+     {
+      "id": "DA_KDA19_Emblem",
+      "name": "K/DAの紋章",
+      "avg": 4.71,
+      "n": 27902
+     },
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "avg": 3.71,
+      "n": 2124
+     },
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "avg": 3.96,
+      "n": 1355
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 56,
+      "avg": 4.38,
+      "win": 39,
+      "n": 26938,
+      "units": [
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null
+       }
+      ]
+     },
+     {
+      "lv": "5",
+      "share": 57,
+      "avg": 4.58,
+      "win": 46,
+      "n": 22412,
+      "units": [
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 32,
+       "avg": 4.54,
+       "win": 50,
+       "n": 12433,
+       "units": [
+        {
+         "id": "DA_Ekko19",
+         "name": "エコー",
+         "cost": 3,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gragas19",
+         "name": "グラガス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Lillia19",
+         "name": "リリア",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Neeko19",
+         "name": "ニーコ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Seraphine19_Indie",
+         "name": "セラフィーン",
+         "cost": 2,
+         "unlock": "ステージ2のドラフトまでに4回リロールする。",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "6",
+      "share": 59,
+      "avg": 4.34,
+      "win": 62,
+      "n": 33117,
+      "units": [
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 8,
+       "avg": 4.2,
+       "win": 67,
+       "n": 4568,
+       "units": [
+        {
+         "id": "DA_AkaliKDA19",
+         "name": "アカリ",
+         "cost": 5,
+         "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Evelynn19",
+         "name": "イブリン",
+         "cost": 3,
+         "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gragas19",
+         "name": "グラガス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Lillia19",
+         "name": "リリア",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Neeko19",
+         "name": "ニーコ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Seraphine19_Indie",
+         "name": "セラフィーン",
+         "cost": 2,
+         "unlock": "ステージ2のドラフトまでに4回リロールする。",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "7",
+      "share": 34,
+      "avg": 3.04,
+      "win": 77,
+      "n": 12594,
+      "units": [
+       {
+        "id": "DA_AkaliKDA19",
+        "name": "アカリ",
+        "cost": 5,
+        "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Evelynn19",
+        "name": "イブリン",
+        "cost": 3,
+        "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null
+       }
+      ]
+     }
+    ],
+    "finalLv": 8,
+    "finalAvgBoard": 2.47,
+    "overallAvg": 4.71,
+    "emblemUse": [
+     {
+      "id": "DA_KDA19_Emblem",
+      "name": "K/DAの紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 8388,
+        "avg": 3.13,
+        "bp": 15,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 733,
+        "avg": 3.55,
+        "bp": 15,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_19_Ahri",
+          "name": "アーリ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "イブリン"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 1802,
+        "avg": 1.87,
+        "bp": 15,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 27902,
+      "avg": 4.71,
+      "holders": [
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null,
+        "n": 23872,
+        "avg": 4.71
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2171,
+        "avg": 5.11
+       }
+      ]
+     },
+     {
+      "id": "TFT_Emblem_CHANGEME",
+      "name": "プロディジーの紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 751,
+        "avg": 2.85,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 126,
+        "avg": 3.02,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Kaisa19",
+          "name": "カイ＝サ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "アカリ"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 145,
+        "avg": 1.86,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 2417,
+      "avg": 4.13,
+      "holders": [
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null,
+        "n": 783,
+        "avg": 4.64
+       },
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 473,
+        "avg": 4.24
+       }
+      ]
+     },
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 677,
+        "avg": 2.46,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 101,
+        "avg": 2.73,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Kaisa19",
+          "name": "カイ＝サ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "アカリ"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 146,
+        "avg": 1.55,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 2124,
+      "avg": 3.71,
+      "holders": [
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 728,
+        "avg": 4.03
+       },
+       {
+        "id": "DA_AkaliKDA19",
+        "name": "アカリ",
+        "cost": 5,
+        "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+        "unlockLv": null,
+        "n": 651,
+        "avg": 2.95
+       }
+      ]
+     },
+     {
+      "id": "DA_Manager19_Emblem",
+      "name": "マネージャーの紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 459,
+        "avg": 3.05,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 99,
+        "avg": 5.88,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Kaisa19",
+          "name": "カイ＝サ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         },
+         {
+          "id": "DA_19_Ahri",
+          "name": "アーリ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "エコー",
+         "セラフィーン"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 279,
+        "avg": 1.7,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_DrMundo19",
+          "name": "ドクター・ムンド",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 1355,
+      "avg": 3.96,
+      "holders": [
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 305,
+        "avg": 3.96
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 277,
+        "avg": 3.48
+       }
+      ]
+     },
+     {
+      "id": "DA_Bodyguard19_Emblem",
+      "name": "ボディーガードの紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 193,
+        "avg": 2.56,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 55,
+        "avg": 2.6,
+        "bp": 2,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Kaisa19",
+          "name": "カイ＝サ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "レオナ"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 42,
+        "avg": 1.64,
+        "bp": 4,
+        "units": [
+         {
+          "id": "DA_Lillia19",
+          "name": "リリア",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Neeko19",
+          "name": "ニーコ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Gragas19",
+          "name": "グラガス",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Seraphine19_Indie",
+          "name": "セラフィーン",
+          "cost": 2,
+          "unlock": "ステージ2のドラフトまでに4回リロールする。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Ekko19",
+          "name": "エコー",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Evelynn19",
+          "name": "イブリン",
+          "cost": 3,
+          "unlock": "「K/DA」または「反逆者」の種類の異なるチャンピオン3体",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Leona19",
+          "name": "レオナ",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_AkaliKDA19",
+          "name": "アカリ",
+          "cost": 5,
+          "unlock": "True Damage アカリを除く、 「K/DA」のスターレベルが異なるユニットを12体解除。",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_KSante19",
+          "name": "カ・サンテ",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 1320,
+      "avg": 3.7,
+      "holders": [
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 762,
+        "avg": 3.95
+       },
+       {
+        "id": "DA_Ekko19",
+        "name": "エコー",
+        "cost": 3,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 165,
+        "avg": 3.2
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_BlightingJewel",
+      "name": "枯死の宝石",
+      "n": 1333,
+      "avg": 3.31,
+      "holders": [
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null,
+        "n": 1285,
+        "avg": 3.22
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 25,
+        "avg": 6.08
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "モーグル メイル",
+      "n": 968,
+      "avg": 4.47,
+      "holders": [
+       {
+        "id": "DA_Gragas19",
+        "name": "グラガス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 769,
+        "avg": 4.32
+       },
+       {
+        "id": "DA_Lillia19",
+        "name": "リリア",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 134,
+        "avg": 5.45
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_Dawncore",
+      "name": "ドーンコア",
+      "n": 860,
+      "avg": 4.54,
+      "holders": [
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 324,
+        "avg": 5.04
+       },
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null,
+        "n": 290,
+        "avg": 5.01
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_Manazane",
+      "name": "マナザネ",
+      "n": 674,
+      "avg": 4.8,
+      "holders": [
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null,
+        "n": 347,
+        "avg": 4.67
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 181,
+        "avg": 5.52
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_EternalPact",
+      "name": "不滅の協定",
+      "n": 617,
+      "avg": 4.63,
+      "holders": [
+       {
+        "id": "DA_Seraphine19_Indie",
+        "name": "セラフィーン",
+        "cost": 2,
+        "unlock": "ステージ2のドラフトまでに4回リロールする。",
+        "unlockLv": null,
+        "n": 298,
+        "avg": 4.51
+       },
+       {
+        "id": "DA_Neeko19",
+        "name": "ニーコ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 233,
+        "avg": 5.04
+       }
+      ]
+     }
+    ],
+    "augs": [
+     {
+      "id": "DA_KDA19_StarPower",
+      "name": "スターパワー",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "「K/DA」チャンピオンを★2にすると、「K/DA」チャンピオンを1体無料で獲得する。リリアとニーコを1体ずつ獲得する。"
+     },
+     {
+      "id": "DA_KDA19_RunningWild",
+      "name": "駆け回れ",
+      "rarity": "Gold",
+      "tier": "A",
+      "desc": "戦闘開始時、アイテムを個装備していないK/DAチャンピオンのうち最も強い体が、一時的なおすすめアイテムとの体力を獲得する。ニーコを1体とリリアを1体獲得する。"
+     }
+    ],
+    "mtAugs": [
+     {
+      "id": "DA_PandorasBench",
+      "name": "パンドラのベンチ",
+      "rarity": "Silver",
+      "tier": "S",
+      "desc": "各ラウンドの開始時に、ベンチの右側スロットにいるチャンピオンが、同じコストのランダムなチャンピオンに変化する。ゴールドを獲得する。"
+     },
+     {
+      "id": "DA_KDA19_StarPower",
+      "name": "スターパワー",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "「K/DA」チャンピオンを★2にすると、「K/DA」チャンピオンを1体無料で獲得する。リリアとニーコを1体ずつ獲得する。"
+     },
+     {
+      "id": "DA_PrismaticTicket",
+      "name": "プリズムチケット",
+      "rarity": "Prismatic",
+      "tier": "S",
+      "desc": "ショップをリロールするたびに、%の確率で無料リロール1回分を獲得する。"
+     },
+     {
+      "id": "DA_Cloning",
+      "name": "クローン",
+      "rarity": "Prismatic",
+      "tier": "S",
+      "desc": "対人戦が終了するたびに、自分のボードにいるランダムなチャンピオンをもう1体獲得する。 異なるチャンピオンの数が体未満の場合、代わりにゴールドを獲得できる。"
+     },
+     {
+      "id": "DA_WandOverflow",
+      "name": "ワンド オーバーフロー",
+      "rarity": "Prismatic",
+      "tier": "S",
+      "desc": "「ムダニ デカイ ロッド」を個獲得する。自分の「ムダニ デカイ ロッド」が付与する攻撃速度が増加する。"
+     },
+     {
+      "id": "DA_FlowingTears",
+      "name": "流れる涙",
+      "rarity": "Silver",
+      "tier": "A",
+      "desc": "「女神の涙」を1個獲得する。味方チャンピオンがマナを使用すると、さらに個獲得する。"
+     },
+     {
+      "id": "DA_ConstructACompanion",
+      "name": "コンパニオン作成",
+      "rarity": "Gold",
+      "tier": "A",
+      "desc": "次に購入するコストチャンピオンが★になる。ゴールドを獲得する。"
+     }
+    ],
+    "plan": [
+     [
+      "ステージ2",
+      "グラガス・リリア・ニーコ・セラフィーンを集め、2枚目以降は売らずにベンチに残す。セラフィーンはステージ2のドラフトまでに4回リロールで解放(2-2で回すと損が少ない)。"
+     ],
+     [
+      "3-1〜",
+      "Lv5で50ゴールドを超えた分のロールを始め、4-1でLv6にしてからが本番(実際の試合ではLv6で一番多く回している)。ニーコ・グラガス・リリア・セラフィーンを★3に。イブリン(「K/DA」か「反逆者」3種類で解放)とエコーを足す。初の★3でもらう小さな複製機も数に入れる。"
+     ],
+     [
+      "4-1〜",
+      "★3がそろったら5-1でLv7、5-5でLv8に上げ、アカリ・レオナを足す。ニーコとイブリンに魔法アイテム(ジュエル・ショウジン・ストライカー)。タンク用はグラガス★3＞レオナ★2＞リリア★3の順に頼る。"
+     ]
+    ],
+    "quit": "4-1でニーコ★3が見えず、HP50以下ならロールを止めてLv8に上げ、アカリの代わりにアーリかカイ＝サのどちらか1体を足す(アーリなら魔法アイテムも)。",
+    "cond": "序盤にニーコ・グラガス・リリアが重なり、K/DAを狙う人が少ない",
+    "forms": [],
+    "fork": null
+   }
+  },
+  {
    "retired": "2026-12-10",
    "asOf": "12/5〜12/8(約3日)",
    "comp": {

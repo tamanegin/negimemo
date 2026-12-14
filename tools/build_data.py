@@ -10,7 +10,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the s
 import rules
 base, out = sys.argv[1], sys.argv[2]
 VERBOSE = '--verbose' in sys.argv[3:]
-hand = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'comps.json'), encoding='utf-8'))['ids']
+conf = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'comps.json'), encoding='utf-8'))
+hand, MUST = conf['ids'], conf['must']
 ids = hand + rules.load_pick(base + '/mt', hand)[0]
 L = lambda p: json.load(open(base + '/mt/' + p, encoding='utf-8'))
 cd = L('comps_data.json')['results']['data']['cluster_details']
@@ -194,7 +195,10 @@ for cid in ids:
     lvl = c.get('levelling')
     final_lv = 9 if '9' in (lvl or '') else 8
     opts = d['options'].get(str(final_lv)) or d['options']['8']
-    best = max(opts, key=lambda o: o['score'])
+    # a comp named after a unit must show it: its boards can split into many, and a rarer form then scores highest
+    named = [o for o in opts if set(MUST.get(cid, [])) <= set(o['units_list'].split('&'))]
+    if not named: print(f'::warning::{cid}: no final board with {MUST[cid]}')
+    best = max(named or opts, key=lambda o: o['score'])
     boards = FORMS.get(cid) or [best['units_list'].split('&')]
     for b in boards:
         bad = [u for u in b if u not in U]
