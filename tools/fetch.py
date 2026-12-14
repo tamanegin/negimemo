@@ -102,7 +102,8 @@ def main():
     auto = rules.load_pick(new, conf['ids'])[0]  # comps added automatically (tools/rules.py)
     for i in conf['ids'] + auto:
         save(f'det/{i}.json', f'{API}/tft-comps-api/comp_details?comp={i}&cluster_id={cluster}')
-    carry_of = lambda i: conf['carry'].get(i) or next((x for x in cd['cluster_details'][i]['name_string'].split(', ') if x in units), None)
+    was = rules.retired_names()
+    carry_of = lambda i: conf['carry'].get(i) or (was[i][0] if i in was else None) or next((x for x in cd['cluster_details'][i]['name_string'].split(', ') if x in units), None)
     # boards of each comp when it has an emblem (the emblem rows' hover card); optional too
     try:
         lookup = json.load(open(os.path.join(new, 'set19_ja.json'), encoding='utf-8'))

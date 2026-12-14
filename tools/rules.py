@@ -3,6 +3,8 @@ Rule (user, 2026-12-05; 4.5 / 15% since the second change that day): Emerald+ ga
 Picked by >= OFF_MAX_PICK % of boards -> comp list (own page, no hand-written text); below -> off-meta box.
 Used by fetch.py (which comp details to download), build_data.py and make_data.py, so the three always agree.
 """
+import json, os
+
 MIN_N, MAX_AVG, MIN_WIN, OFF_MAX_PICK = 100, 4.5, 15.0, 1.0
 
 
@@ -39,11 +41,20 @@ def pick(em, cdet, gold, hand_ids):
 
 
 def load_pick(mt_dir, hand_ids):
-    import json, os
     L = lambda p: json.load(open(os.path.join(mt_dir, p), encoding='utf-8'))
     em = {r['cluster']: r for r in L('comps_stats_emerald.json')['results']}
     gold = {r['cluster']: r for r in L('comps_stats_gold.json')['results']}
     return pick(em, L('comps_data.json')['results']['data']['cluster_details'], gold, hand_ids)
+
+
+def retired_names():
+    """Comp id -> (main unit, title) it had on the sheet, so a comp that comes back automatically keeps them:
+    MetaTFT's own name can show a tank instead (Zeri's comp is "Swiftstriker, Leona")."""
+    out = {}
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'retired.json'), encoding='utf-8') as f:
+        for r in json.load(f)['comps']:  # newest first
+            out.setdefault(r['comp']['id'], (r['comp']['carry']['id'], r['comp']['title']))
+    return out
 
 
 def used_items(det, items, tag, k=5):

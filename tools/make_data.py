@@ -190,13 +190,20 @@ def off_title(name_string):
 
 # comps added by tools/rules.py: everything comes from the data, no hand-written text
 LEVELLING = {'lvl 5': 'reroll5', 'lvl 6': 'reroll6', 'lvl 7': 'reroll7', 'Fast 8': 'fast8', 'Fast 9': 'fast9', 'Standard': 'fast8'}
+WAS = rules.retired_names()
 def auto_meta(cid):
     d = draft[cid]
     names = [x for x in d['key'].split(', ') if x in d['board']]
     carry = names[0] if names else max(d['unit_items'], key=lambda u: len(d['unit_items'][u]))
+    title = off_title(d['key'])
+    if cid in WAS and WAS[cid][0] in d['board']: carry, title = WAS[cid]
+    twin = next((k for k, m in META.items() if m['title'] == title), None)
+    if twin:  # same name as a hand-written comp: add the most expensive unit only this one has
+        only = [u for u in d['board'] if u not in draft[twin]['board']]
+        if only: title += ' ' + U[max(only, key=lambda u: (U[u]['cost'], u))]['name']
     style = LEVELLING.get(d['levelling'], 'fast8')
     if style.startswith('reroll') and f'reroll{roll_level(cid, style)}' in STYLE: style = f'reroll{roll_level(cid, style)}'  # the level players do roll at
-    return dict(carry=carry, title=off_title(d['key']), style=style, key=[], plan=[], quit='', auto=True)
+    return dict(carry=carry, title=title, style=style, key=[], plan=[], quit='', auto=True)
 
 # MetaTFT's suggested augments per comp (fetch.py: comp_augment_tiers). Matched from its guides, not statistics; some comps have none
 _ac = base + '/mt/aug_comp.json'
