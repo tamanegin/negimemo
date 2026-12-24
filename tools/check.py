@@ -39,6 +39,9 @@ def main():
             print(f"::warning::{c['id']}: tag says {c['styleLabel']}, players roll most at Lv{c['rollLevel']}")
     if not any(d['special'].values()):
         print('::warning::no emblem / artifact win rates in data.js (fetch.py special.json)')
+    # make_data.py drops Collab comps whose ids MetaTFT renumbered, which leaves the tab without landing comps
+    if not any(g['comps'] for g in d['collab']['groups']):
+        print('::warning::the Collab tab has no landing comps: rerun tools/collab.py, collab_fetch.py, collab_boards.py and collab_flow.py')
 
     # stats the page formats must be numbers (a null blanks every tab after it)
     def walk(x, path):

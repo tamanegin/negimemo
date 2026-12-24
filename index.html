@@ -700,7 +700,7 @@ const S5=[
  ['名前の注意',['<b>ロック</b>は「特性(Rock)」と「駒(Locke)」が同じ名前。カードでは特性に<b>(特性)</b>を付けている','セラフィーンは1体の駒。味方を★3にするほどインディー→ライジングスター→スーパースターに変わる。ジグスのリロールではスーパースターまで育てる。解放はステージ2のドラフトまでに4回リロール']],
  ['プリズム系の特性',['Pentakill、Ionic Spark、True Damage、Heartsteel、K/DAは「プリズムツアー」オーグメントのクエストで最上位が開く','専門家の評価はC〜D。2-1で出ても無理に取らない']],
  ['オーグメント(専門家のS評価・2-1)',[legend+'<br>'+D.expertS.slice(0,15).map(a=>aug(a)).join(' ')]],
- ['このカンペの数字について',[`統計はMetaTFT、ランク戦<b>${esc(m.rank)}</b>、${esc(m.days)}、${m.boards.toLocaleString()}盤面`,`構成ごとに${Math.min(...C.map(c=>c.stats.n)).toLocaleString()}〜${Math.max(...C.map(c=>c.stats.n)).toLocaleString()}試合`,'構成カードの<b>盤面・アイテム・レベルの時期・紋章</b>は、構成ごとの全ランクの集計。平均順位などの成績だけがエメラルド以上',`参考: ゴールド以上は${m.boardsGold.toLocaleString()}盤面。${C.length}構成とも平均順位${Math.min(...C.map(c=>c.statsGold.avg)).toFixed(2)}〜${Math.max(...C.map(c=>c.statsGold.avg)).toFixed(2)}で、順位は入れ替わりうる`,'19.1c(12/8): Pentakill・Ionic Sparkが強化。K/DA(最初の段階)・ガレン・ヴェイン・ゼリ・スミーチ・TFの換金・コレクター・プロディジーの紋章が弱体。数字は19.1cの試合','次のパッチ19.2は12/15予定(未確認)。出て3〜4日後に更新する']],
+ ['このカンペの数字について',[`統計はMetaTFT、ランク戦<b>${esc(m.rank)}</b>、${esc(m.days)}、${m.boards.toLocaleString()}盤面`,`構成ごとに${Math.min(...C.map(c=>c.stats.n)).toLocaleString()}〜${Math.max(...C.map(c=>c.stats.n)).toLocaleString()}試合`,'構成カードの<b>盤面・アイテム・レベルの時期・紋章</b>は、構成ごとの全ランクの集計。平均順位などの成績だけがエメラルド以上',`参考: ゴールド以上は${m.boardsGold.toLocaleString()}盤面。${C.length}構成とも平均順位${Math.min(...C.map(c=>c.statsGold.avg)).toFixed(2)}〜${Math.max(...C.map(c=>c.statsGold.avg)).toFixed(2)}で、順位は入れ替わりうる`,'19.1c(12/8): Pentakill・Ionic Sparkが強化。K/DA(最初の段階)・ガレン・ヴェイン・ゼリ・スミーチ・TFの換金・コレクター・プロディジーの紋章が弱体。数字は19.1cの試合',`このカンペは<b>パッチ${esc(m.patch)}</b>の内容。MetaTFTは12/25時点で19.2bに進んでいて、構成の選び直しはまだ`]],
 ];
 document.getElementById('sea').innerHTML=S5.map(([t,b])=>box(esc(t),b)).join('');
 document.getElementById('foot').innerHTML=`出典: <a href="https://www.metatft.com/comps">MetaTFT(構成・統計・オーグメント評価)</a>、<a href="https://teamfighttactics.leagueoflegends.com/en-us/news/tags/patch-notes/">Riot パッチノート</a>、パッチ内容は <a href="https://riftdaily.com/tft-patch-19-1/">RiftDaily</a> / <a href="https://tftanalytics.com/en/patch-notes">TFT Analytics</a> の要約、仕組みは <a href="https://www.invenglobal.com/articles/28609/music-changes-with-your-board-tft-set-19-prismatic-tour">Inven Global</a>。日本語名とアイコンは MetaTFT の日本語データ。`;
@@ -810,7 +810,7 @@ const NG=(()=>{
  const NAMES=new Map(), CAT={comp:[],full:[],emb:[],art:[],aug:[]}, recipeIds=new Set(Object.values(D.recipes).map(r=>r.id));
  const walk=x=>{if(Array.isArray(x))x.forEach(walk);else if(x&&typeof x==='object'){const id=x.id;
    if(typeof id==='string'&&typeof x.name==='string'&&ID.test(id)&&!D.units[id]&&!D.traits[id]&&!NAMES.has(id)){
-    const g=x.rarity?'aug':/^DA_Component_/.test(id)?'comp':/^DA_Artifact_/.test(id)?'art':/_Emblem$/.test(id)?'emb':recipeIds.has(id)||id==='DA_TacticiansCrown'?'full':null;
+    const g=x.rarity?'aug':/^DA_Component_/.test(id)?'comp':/^DA_(Item_)?Artifact_/.test(id)?'art':/_Emblem(_|$)/.test(id)?'emb':recipeIds.has(id)||id==='DA_TacticiansCrown'?'full':null;
     if(g){NAMES.set(id,x.name);CAT[g].push({id,name:x.name})}}
    Object.values(x).forEach(walk)}};
  walk(D);Object.values(CAT).forEach(a=>a.sort((p,q)=>p.name.localeCompare(q.name,'ja')));
@@ -927,7 +927,7 @@ const NG=(()=>{
  $('ngNotes').addEventListener('input',e=>{st.notes=e.target.value;save()});
  // inside a claude.ai artifact a plain download link does nothing; its downloads capability saves instead
  const dl=window.claude&&typeof claude.use==='function'?claude.use('downloads').catch(()=>null):Promise.resolve(null);
- $('ngExport').addEventListener('click',async()=>{const txt=JSON.stringify({app:'negio',v:2,...st},null,1),name=`negio-${new Date().toISOString().slice(0,10)}.json`;
+ $('ngExport').addEventListener('click',async()=>{const txt=JSON.stringify({app:'negio',v:2,...st},null,1),name=`negio-${new Date().toLocaleDateString('sv')}.json`;
   const d=await dl;if(d){try{await d.save({filename:name,data:txt})}catch(e){if(e&&e.code!=='declined')alert('書き出せませんでした: '+(e.message||e.code))}return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
  $('ngImportBtn').addEventListener('click',()=>$('ngImport').click());

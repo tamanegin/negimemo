@@ -83,6 +83,9 @@ def A_(a):
 def T_(t):
     icons.add(('traits', t['id'])); return t
 
+def emblem_trait(e):  # lower-case trait id; the Prodigy emblem has a placeholder id in MetaTFT's data
+    return {'TFT_Emblem_CHANGEME': 'DA_Prodigy19'}.get(e, e.replace('_Emblem', '')).lower()
+
 def emblems_for(cid, board):
     det = json.load(open(f'{base}/mt/det/{cid}.json', encoding='utf-8'))['results']
     # emblem and trait ids differ in case for some traits (DA_IllBeats19_Emblem vs DA_Illbeats19), so compare in lower case
@@ -90,8 +93,8 @@ def emblems_for(cid, board):
     out = []
     for x in sorted(det['itemNames'], key=lambda x: -x['count']):
         e = x['itemNames']
-        if not e.endswith('_Emblem') or x['count'] < 300 or e not in I: continue
-        if e.replace('_Emblem', '').lower() in tr: out.append(I_(e) | {'avg': round(x['avg'], 2), 'n': x['count']})
+        if 'Emblem' not in (I.get(e, {}).get('tags') or []) or x['count'] < 300: continue
+        if emblem_trait(e) in tr: out.append(I_(e) | {'avg': round(x['avg'], 2), 'n': x['count']})
     return out[:3]
 
 def roll_level(cid, style):
@@ -154,7 +157,7 @@ def item_use(x):
 
 def emblem_use(x, base):
     # boards with the emblem: the emblem's trait count reached there, and the units that differ from the comp's final board
-    t = {'TFT_Emblem_CHANGEME': 'DA_Prodigy19'}.get(x['item'], x['item'].replace('_Emblem', '')).lower()
+    t = emblem_trait(x['item'])
     bps = {k.lower(): sorted({e['minUnits'] for e in v['effects'] if e.get('minUnits')}) for k, v in T.items()}.get(t, [])
     out = []
     for b in x.get('boards', []):
