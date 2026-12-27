@@ -108,7 +108,7 @@ def traits_of(units):
 
 # comps whose final boards split into clearly different types (3+ units differ, 10%+ of final boards).
 # first board = the main type shown by default; labels and hand-written notes are in make_data.py META 'forms'
-FORMS = {}  # 430037 Qiyana had a Renegade type until 19.1b; on 19.1c only the K/DA type is left
+FORMS = {}
 
 def board_part(d, board, final_lv, others):
     """Everything that depends on the final board. others = boards of the comp's other types (kept out of variants)."""

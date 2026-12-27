@@ -1,194 +1,215 @@
 {
- "date": "2026-12-12",
- "patch": "19.1c",
+ "date": "2026-12-25",
+ "patch": "19.2b",
+ "overall": {
+  "all": {
+   "n": 198565,
+   "avg": 4.56,
+   "win": 19.9
+  },
+  "sona": {
+   "n": 71723,
+   "avg": 2.85,
+   "win": 43.7
+  },
+  "none": {
+   "n": 126842,
+   "avg": 5.53,
+   "win": 6.5
+  }
+ },
  "early": {
-  "DA_Katarina19": {
-   "n": 29509,
-   "win": 60
-  },
-  "DA_Nasus19": {
-   "n": 63742,
-   "win": 58
-  },
-  "DA_RenataGlasc19": {
-   "n": 26278,
+  "DA_Ashe19": {
+   "n": 75708,
    "win": 57
-  },
-  "DA_Samira19": {
-   "n": 40238,
-   "win": 60
-  },
-  "DA_Gnar19": {
-   "n": 43052,
-   "win": 67
-  },
-  "DA_Kennen19": {
-   "n": 61454,
-   "win": 57
-  },
-  "DA_Lillia19": {
-   "n": 115951,
-   "win": 49
-  },
-  "DA_Kayn19": {
-   "n": 9040,
-   "win": 72
-  },
-  "DA_KSante19": {
-   "n": 17576,
-   "win": 63
-  },
-  "DA_Jax19": {
-   "n": 45213,
-   "win": 58
-  },
-  "DA_Galio19": {
-   "n": 1305,
-   "win": 65
-  },
-  "DA_Viego19": {
-   "n": 8430,
-   "win": 70
   },
   "DA_Annie19": {
-   "n": 27555,
-   "win": 65
-  },
-  "DA_Karthus19": {
-   "n": 27772,
-   "win": 70
-  },
-  "DA_Olaf19": {
-   "n": 43870,
-   "win": 67
+   "n": 249207,
+   "win": 66
   },
   "DA_Taric19": {
-   "n": 43065,
-   "win": 62
-  },
-  "DA_Renekton19": {
-   "n": 5066,
-   "win": 62
-  },
-  "DA_Zoe19": {
-   "n": 7063,
-   "win": 64
-  },
-  "DA_Lux19": {
-   "n": 2196,
-   "win": 63
-  },
-  "DA_Neeko19": {
-   "n": 71049,
-   "win": 44
-  },
-  "DA_Malzahar19": {
-   "n": 1098,
-   "win": 65
-  },
-  "DA_Ashe19": {
-   "n": 16791,
-   "win": 58
-  },
-  "DA_Elise19": {
-   "n": 6673,
+   "n": 174636,
    "win": 61
   },
-  "DA_Sett19": {
-   "n": 9652,
-   "win": 60
-  },
-  "DA_Yunara19": {
-   "n": 4438,
-   "win": 64
-  },
-  "DA_Evelynn19": {
-   "n": 43883,
-   "win": 49
-  },
-  "DA_Gragas19": {
-   "n": 74342,
-   "win": 47
-  },
-  "DA_Ekko19": {
-   "n": 21057,
-   "win": 52
-  },
   "DA_Ziggs19": {
-   "n": 87198,
-   "win": 52
+   "n": 245628,
+   "win": 55
   },
   "DA_Kobuko19": {
-   "n": 73633,
+   "n": 137713,
    "win": 50
   },
   "DA_Lulu19": {
-   "n": 57935,
-   "win": 51
+   "n": 114460,
+   "win": 52
   },
-  "DA_Tristana19": {
-   "n": 37000,
-   "win": 51
-  },
-  "DA_Syndra19": {
-   "n": 1494,
-   "win": 64
-  },
-  "DA_Draven19": {
-   "n": 4783,
+  "DA_Zoe19": {
+   "n": 20505,
    "win": 65
   },
-  "DA_Kaisa19": {
-   "n": 2989,
-   "win": 60
+  "DA_Renekton19": {
+   "n": 17250,
+   "win": 64
   },
-  "DA_Camille19": {
-   "n": 3497,
-   "win": 70
+  "DA_Syndra19": {
+   "n": 9294,
+   "win": 68
   },
-  "DA_Varus19": {
-   "n": 603,
-   "win": 62
-  },
-  "DA_Briar19": {
-   "n": 2407,
-   "win": 73
-  },
-  "DA_Amumu19": {
-   "n": 2921,
-   "win": 75
-  },
-  "DA_Braum19": {
-   "n": 2721,
-   "win": 69
-  },
-  "DA_Swain19": {
-   "n": 14296,
+  "DA_Gnar19": {
+   "n": 179846,
    "win": 66
   },
-  "DA_Seraphine19_Indie": {
-   "n": 131080,
-   "win": 46
+  "DA_Olaf19": {
+   "n": 203433,
+   "win": 66
   },
-  "DA_Illaoi19": {
-   "n": 1336,
+  "DA_Karthus19": {
+   "n": 127352,
+   "win": 70
+  },
+  "DA_Gragas19": {
+   "n": 76723,
+   "win": 56
+  },
+  "DA_Viego19": {
+   "n": 31198,
+   "win": 70
+  },
+  "DA_Braum19": {
+   "n": 30310,
+   "win": 65
+  },
+  "DA_Ekko19": {
+   "n": 49345,
+   "win": 60
+  },
+  "DA_Sett19": {
+   "n": 52372,
+   "win": 65
+  },
+  "DA_Samira19": {
+   "n": 123538,
+   "win": 60
+  },
+  "DA_Kaisa19": {
+   "n": 27114,
+   "win": 62
+  },
+  "DA_Draven19": {
+   "n": 36787,
+   "win": 63
+  },
+  "DA_Amumu19": {
+   "n": 22756,
+   "win": 68
+  },
+  "DA_Katarina19": {
+   "n": 90072,
+   "win": 60
+  },
+  "DA_Nasus19": {
+   "n": 298125,
+   "win": 57
+  },
+  "DA_RenataGlasc19": {
+   "n": 75447,
+   "win": 57
+  },
+  "DA_Kennen19": {
+   "n": 365967,
+   "win": 56
+  },
+  "DA_Kayn19": {
+   "n": 23326,
+   "win": 71
+  },
+  "DA_Lillia19": {
+   "n": 282835,
    "win": 55
   },
-  "DA_Ezreal19": {
-   "n": 718,
-   "win": 78
+  "DA_KSante19": {
+   "n": 107953,
+   "win": 60
   },
-  "DA_Leona19": {
-   "n": 1453,
-   "win": 50
+  "DA_Jax19": {
+   "n": 291329,
+   "win": 56
+  },
+  "DA_Galio19": {
+   "n": 6977,
+   "win": 65
+  },
+  "DA_Lucian19": {
+   "n": 4078,
+   "win": 62
+  },
+  "DA_Seraphine19_Indie": {
+   "n": 364251,
+   "win": 53
+  },
+  "DA_Illaoi19": {
+   "n": 28184,
+   "win": 63
+  },
+  "DA_Swain19": {
+   "n": 34101,
+   "win": 66
+  },
+  "DA_Elise19": {
+   "n": 133701,
+   "win": 67
+  },
+  "DA_Yunara19": {
+   "n": 137236,
+   "win": 66
+  },
+  "DA_Bard19": {
+   "n": 834,
+   "win": 67
+  },
+  "DA_Camille19": {
+   "n": 9752,
+   "win": 72
+  },
+  "DA_Briar19": {
+   "n": 24646,
+   "win": 75
   },
   "DA_Qiyana19": {
-   "n": 17300,
-   "win": 56
+   "n": 121498,
+   "win": 55
+  },
+  "DA_Evelynn19": {
+   "n": 99739,
+   "win": 57
   },
   "DA_Senna19": {
-   "n": 1786,
-   "win": 56
+   "n": 26745,
+   "win": 52
+  },
+  "DA_Lux19": {
+   "n": 46544,
+   "win": 70
+  },
+  "DA_Malzahar19": {
+   "n": 11840,
+   "win": 65
+  },
+  "DA_Neeko19": {
+   "n": 11063,
+   "win": 65
+  },
+  "DA_Tristana19": {
+   "n": 56898,
+   "win": 50
+  },
+  "DA_Tibbers19": {
+   "n": 10469,
+   "win": 83
+  },
+  "DA_Ezreal19": {
+   "n": 744,
+   "win": 63
   }
  },
  "groups": [
@@ -203,40 +224,59 @@
    ],
    "land": [
     {
-     "id": "430047",
-     "carry": "DA_Yasuo19",
+     "id": "431049",
+     "carry": "DA_Alune19",
      "has": [
       "DA_DrMundo19",
-      "DA_Senna19"
+      "DA_Ezreal19"
      ],
-     "add": [],
+     "add": [
+      {
+       "id": "DA_Senna19",
+       "n": 113,
+       "avg": 4.9,
+       "win": 9.7
+      },
+      {
+       "id": "DA_Camille19",
+       "n": 112,
+       "avg": 5.66,
+       "win": 3.6
+      },
+      {
+       "id": "DA_Taric19",
+       "n": 102,
+       "avg": 6.23,
+       "win": 3.9
+      }
+     ],
      "board": [
-      "DA_Akali_TrueDamage19",
+      "DA_Alune19",
+      "DA_Aphelios19",
       "DA_DrMundo19",
-      "DA_Ekko19",
-      "DA_Kennen19",
+      "DA_Ezreal19",
+      "DA_KSante19",
+      "DA_Kayn19",
       "DA_Leona19",
-      "DA_MissFortune19",
-      "DA_Senna19",
-      "DA_Yasuo19",
+      "DA_Sett19",
       "DA_Yone19"
      ],
      "on": {
-      "n": 124,
-      "avg": 5.08,
-      "win": 12.1
+      "n": 374,
+      "avg": 5.53,
+      "win": 5.6
      },
      "all": {
-      "n": 10210,
-      "avg": 4.54,
-      "win": 16.3
+      "n": 191701,
+      "avg": 4.16,
+      "win": 12.9
      },
-     "delta": 0.54,
-     "est": 5.17,
+     "delta": 1.37,
+     "est": 6.16,
      "sona": {
-      "n": 141,
-      "avg": 2.95,
-      "win": 43.3
+      "n": 1279,
+      "avg": 2.72,
+      "win": 43.2
      }
     }
    ]
@@ -251,51 +291,7 @@
    ],
    "land": [
     {
-     "id": "430014",
-     "carry": "DA_Vayne19",
-     "has": [
-      "DA_Camille19",
-      "DA_Gnar19"
-     ],
-     "add": [
-      {
-       "id": "DA_Shyvana19",
-       "n": 115,
-       "avg": 4.7,
-       "win": 9.6
-      }
-     ],
-     "board": [
-      "DA_Camille19",
-      "DA_Gnar19",
-      "DA_Locke19",
-      "DA_Olaf19",
-      "DA_Pyke19",
-      "DA_Swain19",
-      "DA_Varus19",
-      "DA_Vayne19",
-      "DA_Yorick19"
-     ],
-     "on": {
-      "n": 166,
-      "avg": 5.1,
-      "win": 8.4
-     },
-     "all": {
-      "n": 14991,
-      "avg": 4.92,
-      "win": 4.5
-     },
-     "delta": 0.18,
-     "est": 5.01,
-     "sona": {
-      "n": 121,
-      "avg": 3.35,
-      "win": 24.0
-     }
-    },
-    {
-     "id": "430007",
+     "id": "431014",
      "carry": "DA_Jinx19",
      "has": [
       "DA_Shyvana19",
@@ -304,15 +300,15 @@
      "add": [
       {
        "id": "DA_Nasus19",
-       "n": 373,
-       "avg": 5.24,
-       "win": 7.5
+       "n": 483,
+       "avg": 5.16,
+       "win": 9.5
       },
       {
        "id": "DA_Camille19",
-       "n": 176,
-       "avg": 4.35,
-       "win": 15.3
+       "n": 230,
+       "avg": 4.27,
+       "win": 13.5
       }
      ],
      "board": [
@@ -327,21 +323,65 @@
       "DA_Yuumi19"
      ],
      "on": {
-      "n": 593,
-      "avg": 4.98,
-      "win": 9.4
+      "n": 792,
+      "avg": 4.91,
+      "win": 10.5
      },
      "all": {
-      "n": 140067,
-      "avg": 4.33,
-      "win": 9.6
+      "n": 227044,
+      "avg": 4.2,
+      "win": 11.1
      },
-     "delta": 0.65,
-     "est": 5.17,
+     "delta": 0.71,
+     "est": 5.08,
      "sona": {
-      "n": 603,
-      "avg": 2.62,
-      "win": 38.1
+      "n": 950,
+      "avg": 2.47,
+      "win": 42.1
+     }
+    },
+    {
+     "id": "431018",
+     "carry": "DA_Vayne19",
+     "has": [
+      "DA_Camille19",
+      "DA_Gnar19"
+     ],
+     "add": [
+      {
+       "id": "DA_Shyvana19",
+       "n": 142,
+       "avg": 4.92,
+       "win": 8.5
+      }
+     ],
+     "board": [
+      "DA_Camille19",
+      "DA_Gnar19",
+      "DA_Locke19",
+      "DA_Olaf19",
+      "DA_Pyke19",
+      "DA_Swain19",
+      "DA_Varus19",
+      "DA_Vayne19",
+      "DA_Yorick19"
+     ],
+     "on": {
+      "n": 244,
+      "avg": 5.39,
+      "win": 6.1
+     },
+     "all": {
+      "n": 21764,
+      "avg": 4.76,
+      "win": 5.2
+     },
+     "delta": 0.63,
+     "est": 5.33,
+     "sona": {
+      "n": 153,
+      "avg": 3.54,
+      "win": 24.2
      }
     }
    ]
@@ -357,7 +397,7 @@
    ],
    "land": [
     {
-     "id": "430037",
+     "id": "431010",
      "carry": "DA_Qiyana19",
      "has": [
       "DA_Evelynn19",
@@ -366,27 +406,27 @@
      "add": [
       {
        "id": "DA_TwistedFate19",
-       "n": 565,
-       "avg": 3.28,
-       "win": 27.1
+       "n": 1186,
+       "avg": 3.05,
+       "win": 30.2
       },
       {
        "id": "DA_Sett19",
-       "n": 265,
-       "avg": 5.0,
-       "win": 7.9
-      },
-      {
-       "id": "DA_Karthus19",
-       "n": 202,
-       "avg": 5.42,
-       "win": 7.4
+       "n": 428,
+       "avg": 5.28,
+       "win": 7.5
       },
       {
        "id": "DA_Bard19",
-       "n": 166,
-       "avg": 4.57,
-       "win": 13.3
+       "n": 275,
+       "avg": 4.73,
+       "win": 10.9
+      },
+      {
+       "id": "DA_Karthus19",
+       "n": 274,
+       "avg": 4.99,
+       "win": 6.6
       }
      ],
      "board": [
@@ -399,21 +439,21 @@
       "DA_Qiyana19"
      ],
      "on": {
-      "n": 1198,
-      "avg": 4.2,
-      "win": 17.6
+      "n": 2163,
+      "avg": 3.95,
+      "win": 20.2
      },
      "all": {
-      "n": 159495,
-      "avg": 4.39,
-      "win": 11.7
+      "n": 402354,
+      "avg": 4.24,
+      "win": 13.0
      },
-     "delta": -0.19,
-     "est": 4.17,
+     "delta": -0.29,
+     "est": 3.86,
      "sona": {
-      "n": 1259,
-      "avg": 1.96,
-      "win": 51.5
+      "n": 2605,
+      "avg": 1.87,
+      "win": 54.4
      }
     }
    ]
@@ -428,45 +468,58 @@
    ],
    "land": [
     {
-     "id": "430031",
-     "carry": "DA_Leona19",
+     "id": "431028",
+     "carry": null,
      "has": [
       "DA_Braum19",
-      "DA_Lillia19"
+      "DA_Karthus19"
      ],
      "add": [
       {
+       "id": "DA_Camille19",
+       "n": 452,
+       "avg": 6.12,
+       "win": 3.3
+      },
+      {
+       "id": "DA_Lillia19",
+       "n": 415,
+       "avg": 6.67,
+       "win": 1.4
+      },
+      {
        "id": "DA_Aurora19",
-       "n": 129,
-       "avg": 5.78,
-       "win": 7.0
+       "n": 360,
+       "avg": 5.85,
+       "win": 2.5
       }
      ],
      "board": [
+      "DA_Annie19",
       "DA_Braum19",
-      "DA_Draven19",
-      "DA_Gragas19",
-      "DA_Kaisa19",
-      "DA_Leona19",
-      "DA_Lillia19",
-      "DA_Samira19"
+      "DA_Graves19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19",
+      "DA_Yorick19",
+      "DA_Zac19"
      ],
      "on": {
-      "n": 253,
-      "avg": 6.08,
-      "win": 4.0
+      "n": 1227,
+      "avg": 6.23,
+      "win": 2.4
      },
      "all": {
-      "n": 13400,
-      "avg": 4.59,
-      "win": 13.1
+      "n": 33620,
+      "avg": 4.88,
+      "win": 7.0
      },
-     "delta": 1.49,
-     "est": 6.23,
+     "delta": 1.35,
+     "est": 5.98,
      "sona": {
-      "n": 170,
-      "avg": 4.28,
-      "win": 28.2
+      "n": 492,
+      "avg": 3.31,
+      "win": 34.3
      }
     }
    ]
@@ -479,7 +532,40 @@
     "DA_Bard19",
     "DA_Shyvana19"
    ],
-   "land": []
+   "land": [
+    {
+     "id": "431012",
+     "carry": "DA_KSante19",
+     "has": [
+      "DA_Bard19",
+      "DA_Taric19"
+     ],
+     "add": [],
+     "board": [
+      "DA_Ashe19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Renekton19",
+      "DA_Taric19",
+      "DA_Vi19"
+     ],
+     "on": {
+      "n": 182,
+      "avg": 6.4,
+      "win": 3.3
+     },
+     "all": {
+      "n": 9894,
+      "avg": 4.64,
+      "win": 4.0
+     },
+     "delta": 1.76,
+     "est": 6.5,
+     "sona": null
+    }
+   ]
   },
   {
    "units": [
@@ -491,7 +577,7 @@
    ],
    "land": [
     {
-     "id": "430037",
+     "id": "431010",
      "carry": "DA_Qiyana19",
      "has": [
       "DA_Gragas19",
@@ -500,21 +586,21 @@
      "add": [
       {
        "id": "DA_Aurora19",
-       "n": 5379,
-       "avg": 3.57,
-       "win": 21.3
+       "n": 12906,
+       "avg": 3.42,
+       "win": 23.5
       },
       {
        "id": "DA_Gnar19",
-       "n": 561,
-       "avg": 5.35,
-       "win": 6.2
+       "n": 799,
+       "avg": 5.39,
+       "win": 6.8
       },
       {
        "id": "DA_Amumu19",
-       "n": 358,
-       "avg": 4.6,
-       "win": 15.4
+       "n": 600,
+       "avg": 5.2,
+       "win": 10.3
       }
      ],
      "board": [
@@ -527,25 +613,57 @@
       "DA_Qiyana19"
      ],
      "on": {
-      "n": 6298,
-      "avg": 3.79,
-      "win": 19.6
+      "n": 14305,
+      "avg": 3.61,
+      "win": 22.0
      },
      "all": {
-      "n": 155544,
-      "avg": 4.39,
-      "win": 11.7
+      "n": 395296,
+      "avg": 4.24,
+      "win": 13.1
      },
-     "delta": -0.6,
-     "est": 3.76,
+     "delta": -0.63,
+     "est": 3.52,
      "sona": {
-      "n": 1190,
-      "avg": 2.04,
-      "win": 50.4
+      "n": 2482,
+      "avg": 1.92,
+      "win": 53.9
      }
     },
     {
-     "id": "430026",
+     "id": "431002",
+     "carry": "DA_Amumu19",
+     "has": [
+      "DA_Amumu19",
+      "DA_Gnar19",
+      "DA_Gragas19"
+     ],
+     "add": [],
+     "board": [
+      "DA_Amumu19",
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Vayne19"
+     ],
+     "on": {
+      "n": 1206,
+      "avg": 4.64,
+      "win": 14.8
+     },
+     "all": {
+      "n": 9414,
+      "avg": 5.09,
+      "win": 8.7
+     },
+     "delta": -0.45,
+     "est": 3.99,
+     "sona": null
+    },
+    {
+     "id": "431021",
      "carry": "DA_Draven19",
      "has": [
       "DA_Gnar19",
@@ -554,9 +672,9 @@
      "add": [
       {
        "id": "DA_Amumu19",
-       "n": 378,
-       "avg": 3.66,
-       "win": 26.7
+       "n": 890,
+       "avg": 4.1,
+       "win": 19.0
       }
      ],
      "board": [
@@ -569,25 +687,25 @@
       "DA_Yorick19"
      ],
      "on": {
-      "n": 430,
-      "avg": 3.83,
-      "win": 25.3
+      "n": 980,
+      "avg": 4.23,
+      "win": 18.1
      },
      "all": {
-      "n": 33743,
-      "avg": 4.43,
-      "win": 13.6
+      "n": 25958,
+      "avg": 4.59,
+      "win": 12.5
      },
-     "delta": -0.6,
-     "est": 3.89,
+     "delta": -0.36,
+     "est": 4.28,
      "sona": {
-      "n": 149,
-      "avg": 2.48,
-      "win": 45.0
+      "n": 185,
+      "avg": 2.18,
+      "win": 50.8
      }
     },
     {
-     "id": "430052",
+     "id": "431015",
      "carry": "DA_Senna19",
      "has": [
       "DA_Amumu19",
@@ -596,9 +714,15 @@
      "add": [
       {
        "id": "DA_Gragas19",
-       "n": 304,
-       "avg": 4.66,
-       "win": 14.1
+       "n": 653,
+       "avg": 4.75,
+       "win": 12.9
+      },
+      {
+       "id": "DA_Aurora19",
+       "n": 140,
+       "avg": 4.7,
+       "win": 15.7
       }
      ],
      "board": [
@@ -612,18 +736,22 @@
       "DA_Yone19"
      ],
      "on": {
-      "n": 362,
-      "avg": 4.64,
-      "win": 13.8
+      "n": 815,
+      "avg": 4.77,
+      "win": 13.3
      },
      "all": {
-      "n": 41596,
-      "avg": 4.75,
-      "win": 11.9
+      "n": 89738,
+      "avg": 4.7,
+      "win": 13.2
      },
-     "delta": -0.11,
-     "est": 4.68,
-     "sona": null
+     "delta": 0.07,
+     "est": 4.6,
+     "sona": {
+      "n": 132,
+      "avg": 2.31,
+      "win": 49.2
+     }
     }
    ]
   },
@@ -638,7 +766,7 @@
    ],
    "land": [
     {
-     "id": "430009",
+     "id": "431006",
      "carry": "DA_Zac19",
      "has": [
       "DA_Graves19",
@@ -650,28 +778,71 @@
       "DA_Illaoi19",
       "DA_Pyke19",
       "DA_Renekton19",
+      "DA_Syndra19",
       "DA_Taliyah19",
       "DA_Taric19",
       "DA_Yuumi19",
-      "DA_Zac19",
-      "DA_Zoe19"
+      "DA_Zac19"
      ],
      "on": {
-      "n": 218,
-      "avg": 5.23,
-      "win": 4.6
+      "n": 198,
+      "avg": 5.19,
+      "win": 7.1
      },
      "all": {
-      "n": 43096,
-      "avg": 4.31,
-      "win": 11.3
+      "n": 44350,
+      "avg": 4.22,
+      "win": 12.8
      },
-     "delta": 0.92,
-     "est": 5.51,
+     "delta": 0.97,
+     "est": 5.47,
      "sona": {
-      "n": 288,
-      "avg": 2.88,
-      "win": 31.6
+      "n": 307,
+      "avg": 2.78,
+      "win": 36.5
+     }
+    },
+    {
+     "id": "431028",
+     "carry": null,
+     "has": [
+      "DA_Graves19",
+      "DA_Karthus19"
+     ],
+     "add": [
+      {
+       "id": "DA_Illaoi19",
+       "n": 355,
+       "avg": 5.85,
+       "win": 2.3
+      }
+     ],
+     "board": [
+      "DA_Annie19",
+      "DA_Braum19",
+      "DA_Graves19",
+      "DA_Karthus19",
+      "DA_Olaf19",
+      "DA_Taric19",
+      "DA_Yorick19",
+      "DA_Zac19"
+     ],
+     "on": {
+      "n": 555,
+      "avg": 5.82,
+      "win": 2.2
+     },
+     "all": {
+      "n": 9530,
+      "avg": 4.43,
+      "win": 7.6
+     },
+     "delta": 1.39,
+     "est": 6.02,
+     "sona": {
+      "n": 119,
+      "avg": 3.64,
+      "win": 25.2
      }
     }
    ]
@@ -707,7 +878,7 @@
    ],
    "land": [
     {
-     "id": "430037",
+     "id": "431010",
      "carry": "DA_Qiyana19",
      "has": [
       "DA_Evelynn19",
@@ -716,26 +887,26 @@
      "add": [
       {
        "id": "DA_Ezreal19",
-       "n": 1149,
-       "avg": 4.37,
-       "win": 13.9
+       "n": 1927,
+       "avg": 4.16,
+       "win": 15.2
       },
       {
        "id": "DA_Gnar19",
-       "n": 526,
-       "avg": 5.25,
-       "win": 6.7
+       "n": 714,
+       "avg": 5.15,
+       "win": 7.7
       },
       {
        "id": "DA_RenataGlasc19",
-       "n": 137,
-       "avg": 4.71,
-       "win": 11.7
+       "n": 251,
+       "avg": 4.43,
+       "win": 13.1
       },
       {
        "id": "DA_Locke19",
-       "n": 113,
-       "avg": 3.85,
+       "n": 251,
+       "avg": 3.8,
        "win": 15.9
       }
      ],
@@ -749,25 +920,25 @@
       "DA_Qiyana19"
      ],
      "on": {
-      "n": 1925,
-      "avg": 4.6,
-      "win": 11.9
+      "n": 3143,
+      "avg": 4.38,
+      "win": 13.4
      },
      "all": {
-      "n": 159537,
-      "avg": 4.39,
-      "win": 11.8
+      "n": 402357,
+      "avg": 4.24,
+      "win": 13.0
      },
-     "delta": 0.21,
-     "est": 4.57,
+     "delta": 0.14,
+     "est": 4.29,
      "sona": {
-      "n": 1259,
-      "avg": 1.96,
-      "win": 51.5
+      "n": 2605,
+      "avg": 1.87,
+      "win": 54.4
      }
     },
     {
-     "id": "430025",
+     "id": "431020",
      "carry": "DA_Kayle19",
      "has": [
       "DA_Gnar19",
@@ -786,25 +957,25 @@
       "DA_Yorick19"
      ],
      "on": {
-      "n": 132,
-      "avg": 4.92,
-      "win": 6.8
+      "n": 161,
+      "avg": 5.01,
+      "win": 8.1
      },
      "all": {
-      "n": 41106,
-      "avg": 4.37,
+      "n": 42851,
+      "avg": 4.38,
       "win": 9.8
      },
-     "delta": 0.55,
-     "est": 5.0,
+     "delta": 0.63,
+     "est": 5.33,
      "sona": {
-      "n": 219,
-      "avg": 2.61,
-      "win": 42.9
+      "n": 280,
+      "avg": 2.48,
+      "win": 42.1
      }
     },
     {
-     "id": "430014",
+     "id": "431018",
      "carry": "DA_Vayne19",
      "has": [
       "DA_Gnar19",
@@ -823,21 +994,21 @@
       "DA_Yorick19"
      ],
      "on": {
-      "n": 116,
-      "avg": 5.62,
-      "win": 2.6
+      "n": 118,
+      "avg": 5.51,
+      "win": 0.8
      },
      "all": {
-      "n": 29028,
-      "avg": 4.53,
-      "win": 7.3
+      "n": 38029,
+      "avg": 4.42,
+      "win": 8.1
      },
      "delta": 1.09,
-     "est": 5.92,
+     "est": 5.79,
      "sona": {
-      "n": 190,
-      "avg": 2.96,
-      "win": 28.9
+      "n": 220,
+      "avg": 2.81,
+      "win": 33.6
      }
     }
    ]
@@ -864,7 +1035,7 @@
    ],
    "land": [
     {
-     "id": "430026",
+     "id": "431021",
      "carry": "DA_Draven19",
      "has": [
       "DA_Gnar19",
@@ -881,25 +1052,25 @@
       "DA_Yorick19"
      ],
      "on": {
-      "n": 101,
-      "avg": 5.11,
-      "win": 5.9
+      "n": 115,
+      "avg": 5.0,
+      "win": 13.9
      },
      "all": {
-      "n": 33759,
-      "avg": 4.43,
-      "win": 13.6
+      "n": 25953,
+      "avg": 4.59,
+      "win": 12.5
      },
-     "delta": 0.68,
-     "est": 5.17,
+     "delta": 0.41,
+     "est": 5.05,
      "sona": {
-      "n": 149,
-      "avg": 2.48,
-      "win": 45.0
+      "n": 185,
+      "avg": 2.18,
+      "win": 50.8
      }
     },
     {
-     "id": "430037",
+     "id": "431010",
      "carry": "DA_Qiyana19",
      "has": [
       "DA_Gragas19",
@@ -908,27 +1079,27 @@
      "add": [
       {
        "id": "DA_Gnar19",
-       "n": 866,
-       "avg": 5.44,
-       "win": 6.0
+       "n": 1255,
+       "avg": 5.53,
+       "win": 6.1
       },
       {
        "id": "DA_Syndra19",
-       "n": 597,
-       "avg": 4.95,
-       "win": 7.5
+       "n": 935,
+       "avg": 5.0,
+       "win": 8.3
       },
       {
        "id": "DA_Vladimir19",
-       "n": 320,
-       "avg": 4.8,
-       "win": 9.4
+       "n": 517,
+       "avg": 4.46,
+       "win": 11.4
       },
       {
        "id": "DA_Yunara19",
-       "n": 286,
-       "avg": 5.85,
-       "win": 3.8
+       "n": 461,
+       "avg": 5.84,
+       "win": 3.5
       }
      ],
      "board": [
@@ -941,21 +1112,21 @@
       "DA_Qiyana19"
      ],
      "on": {
-      "n": 2069,
-      "avg": 5.26,
-      "win": 6.7
+      "n": 3168,
+      "avg": 5.25,
+      "win": 7.3
      },
      "all": {
-      "n": 179680,
-      "avg": 4.34,
-      "win": 12.5
+      "n": 438735,
+      "avg": 4.21,
+      "win": 13.5
      },
-     "delta": 0.92,
-     "est": 5.28,
+     "delta": 1.04,
+     "est": 5.19,
      "sona": {
-      "n": 1603,
-      "avg": 2.22,
-      "win": 48.1
+      "n": 3233,
+      "avg": 2.11,
+      "win": 50.6
      }
     }
    ]
@@ -981,49 +1152,7 @@
    ],
    "land": [
     {
-     "id": "430026",
-     "carry": "DA_Draven19",
-     "has": [
-      "DA_Gnar19",
-      "DA_Gragas19"
-     ],
-     "add": [
-      {
-       "id": "DA_Elise19",
-       "n": 188,
-       "avg": 4.76,
-       "win": 15.4
-      }
-     ],
-     "board": [
-      "DA_Braum19",
-      "DA_Draven19",
-      "DA_Gnar19",
-      "DA_Gragas19",
-      "DA_Kaisa19",
-      "DA_Olaf19",
-      "DA_Yorick19"
-     ],
-     "on": {
-      "n": 255,
-      "avg": 4.78,
-      "win": 12.5
-     },
-     "all": {
-      "n": 33764,
-      "avg": 4.43,
-      "win": 13.6
-     },
-     "delta": 0.35,
-     "est": 4.84,
-     "sona": {
-      "n": 149,
-      "avg": 2.48,
-      "win": 45.0
-     }
-    },
-    {
-     "id": "430037",
+     "id": "431010",
      "carry": "DA_Qiyana19",
      "has": [
       "DA_Gragas19",
@@ -1032,27 +1161,27 @@
      "add": [
       {
        "id": "DA_Ezreal19",
-       "n": 1409,
-       "avg": 4.43,
-       "win": 14.0
+       "n": 2280,
+       "avg": 4.25,
+       "win": 15.6
       },
       {
        "id": "DA_Gnar19",
-       "n": 866,
-       "avg": 5.44,
-       "win": 6.0
+       "n": 1255,
+       "avg": 5.53,
+       "win": 6.1
       },
       {
        "id": "DA_Elise19",
-       "n": 630,
-       "avg": 5.63,
-       "win": 4.1
+       "n": 923,
+       "avg": 5.44,
+       "win": 6.2
       },
       {
        "id": "DA_Jinx19",
-       "n": 249,
-       "avg": 4.91,
-       "win": 6.4
+       "n": 520,
+       "avg": 5.01,
+       "win": 10.2
       }
      ],
      "board": [
@@ -1065,25 +1194,67 @@
       "DA_Qiyana19"
      ],
      "on": {
-      "n": 3154,
-      "avg": 4.99,
-      "win": 9.2
+      "n": 4978,
+      "avg": 4.87,
+      "win": 10.9
      },
      "all": {
-      "n": 179702,
-      "avg": 4.34,
-      "win": 12.5
+      "n": 438745,
+      "avg": 4.21,
+      "win": 13.5
      },
-     "delta": 0.65,
-     "est": 5.01,
+     "delta": 0.66,
+     "est": 4.81,
      "sona": {
-      "n": 1603,
-      "avg": 2.22,
-      "win": 48.1
+      "n": 3234,
+      "avg": 2.11,
+      "win": 50.6
      }
     },
     {
-     "id": "430028",
+     "id": "431021",
+     "carry": "DA_Draven19",
+     "has": [
+      "DA_Gnar19",
+      "DA_Gragas19"
+     ],
+     "add": [
+      {
+       "id": "DA_Elise19",
+       "n": 231,
+       "avg": 4.94,
+       "win": 8.7
+      }
+     ],
+     "board": [
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Olaf19",
+      "DA_Yorick19"
+     ],
+     "on": {
+      "n": 320,
+      "avg": 4.99,
+      "win": 8.4
+     },
+     "all": {
+      "n": 25950,
+      "avg": 4.59,
+      "win": 12.5
+     },
+     "delta": 0.4,
+     "est": 5.04,
+     "sona": {
+      "n": 185,
+      "avg": 2.18,
+      "win": 50.8
+     }
+    },
+    {
+     "id": "431025",
      "carry": "DA_Jinx19",
      "has": [
       "DA_Elise19",
@@ -1092,21 +1263,21 @@
      "add": [
       {
        "id": "DA_Gragas19",
-       "n": 1487,
-       "avg": 5.47,
-       "win": 5.9
+       "n": 2223,
+       "avg": 5.28,
+       "win": 7.3
       },
       {
        "id": "DA_Ezreal19",
-       "n": 699,
-       "avg": 5.29,
-       "win": 6.3
+       "n": 813,
+       "avg": 5.35,
+       "win": 7.0
       },
       {
        "id": "DA_Qiyana19",
-       "n": 432,
-       "avg": 5.04,
-       "win": 8.3
+       "n": 714,
+       "avg": 5.06,
+       "win": 9.5
       }
      ],
      "board": [
@@ -1121,21 +1292,120 @@
       "DA_Tibbers19"
      ],
      "on": {
-      "n": 2680,
-      "avg": 5.37,
-      "win": 6.3
+      "n": 3848,
+      "avg": 5.27,
+      "win": 7.6
      },
      "all": {
-      "n": 148947,
-      "avg": 4.56,
-      "win": 12.1
+      "n": 321083,
+      "avg": 4.54,
+      "win": 11.5
      },
-     "delta": 0.81,
-     "est": 5.36,
+     "delta": 0.73,
+     "est": 5.14,
      "sona": {
-      "n": 2228,
-      "avg": 3.06,
-      "win": 35.3
+      "n": 3660,
+      "avg": 2.85,
+      "win": 39.4
+     }
+    },
+    {
+     "id": "431030",
+     "carry": null,
+     "has": [
+      "DA_Elise19",
+      "DA_Jinx19"
+     ],
+     "add": [
+      {
+       "id": "DA_Gragas19",
+       "n": 2223,
+       "avg": 5.28,
+       "win": 7.3
+      },
+      {
+       "id": "DA_Ezreal19",
+       "n": 813,
+       "avg": 5.35,
+       "win": 7.0
+      },
+      {
+       "id": "DA_Qiyana19",
+       "n": 714,
+       "avg": 5.06,
+       "win": 9.5
+      }
+     ],
+     "board": [
+      "DA_Annie19",
+      "DA_Aurora19",
+      "DA_Elise19",
+      "DA_Gwen19",
+      "DA_Jinx19",
+      "DA_Shyvana19",
+      "DA_Swain19",
+      "DA_Tibbers19"
+     ],
+     "on": {
+      "n": 3848,
+      "avg": 5.27,
+      "win": 7.6
+     },
+     "all": {
+      "n": 321085,
+      "avg": 4.54,
+      "win": 11.5
+     },
+     "delta": 0.73,
+     "est": 5.23,
+     "sona": {
+      "n": 3660,
+      "avg": 2.85,
+      "win": 39.4
+     }
+    },
+    {
+     "id": "431041",
+     "carry": "DA_Xayah19",
+     "has": [
+      "DA_Elise19",
+      "DA_Jinx19"
+     ],
+     "add": [
+      {
+       "id": "DA_Gragas19",
+       "n": 239,
+       "avg": 5.61,
+       "win": 3.8
+      }
+     ],
+     "board": [
+      "DA_Elise19",
+      "DA_Gwen19",
+      "DA_Janna19",
+      "DA_Jinx19",
+      "DA_LeeSin19",
+      "DA_Lux19",
+      "DA_Shyvana19",
+      "DA_Wukong19",
+      "DA_Xayah19"
+     ],
+     "on": {
+      "n": 380,
+      "avg": 5.41,
+      "win": 5.8
+     },
+     "all": {
+      "n": 37777,
+      "avg": 4.68,
+      "win": 8.6
+     },
+     "delta": 0.73,
+     "est": 5.53,
+     "sona": {
+      "n": 381,
+      "avg": 3.12,
+      "win": 32.5
      }
     }
    ]
@@ -1151,7 +1421,7 @@
    ],
    "land": [
     {
-     "id": "430037",
+     "id": "431010",
      "carry": "DA_Qiyana19",
      "has": [
       "DA_Evelynn19",
@@ -1159,22 +1429,22 @@
      ],
      "add": [
       {
-       "id": "DA_Lux19",
-       "n": 674,
-       "avg": 4.06,
-       "win": 15.9
+       "id": "DA_Rell19",
+       "n": 889,
+       "avg": 2.75,
+       "win": 32.6
       },
       {
-       "id": "DA_Rell19",
-       "n": 430,
-       "avg": 3.04,
-       "win": 26.0
+       "id": "DA_Lux19",
+       "n": 886,
+       "avg": 3.76,
+       "win": 20.7
       },
       {
        "id": "DA_Renekton19",
-       "n": 128,
-       "avg": 5.04,
-       "win": 6.2
+       "n": 217,
+       "avg": 5.02,
+       "win": 7.4
       }
      ],
      "board": [
@@ -1187,64 +1457,25 @@
       "DA_Qiyana19"
      ],
      "on": {
-      "n": 1270,
-      "avg": 3.85,
-      "win": 18.1
+      "n": 2043,
+      "avg": 3.48,
+      "win": 24.1
      },
      "all": {
-      "n": 135858,
-      "avg": 4.22,
-      "win": 13.0
+      "n": 292786,
+      "avg": 4.04,
+      "win": 14.3
      },
-     "delta": -0.37,
-     "est": 3.99,
+     "delta": -0.56,
+     "est": 3.59,
      "sona": {
-      "n": 1020,
-      "avg": 1.88,
-      "win": 52.3
+      "n": 1834,
+      "avg": 1.82,
+      "win": 55.3
      }
     },
     {
-     "id": "430003",
-     "carry": "DA_Jax19",
-     "has": [
-      "DA_KSante19",
-      "DA_Renekton19"
-     ],
-     "add": [
-      {
-       "id": "DA_Rell19",
-       "n": 183,
-       "avg": 4.27,
-       "win": 13.7
-      }
-     ],
-     "board": [
-      "DA_Ashe19",
-      "DA_Bard19",
-      "DA_Galio19",
-      "DA_Jax19",
-      "DA_KSante19",
-      "DA_Renekton19",
-      "DA_Vi19",
-      "DA_Zac19"
-     ],
-     "on": {
-      "n": 277,
-      "avg": 4.75,
-      "win": 10.5
-     },
-     "all": {
-      "n": 26695,
-      "avg": 4.35,
-      "win": 6.1
-     },
-     "delta": 0.4,
-     "est": 4.85,
-     "sona": null
-    },
-    {
-     "id": "430017",
+     "id": "431023",
      "carry": null,
      "has": [
       "DA_KSante19",
@@ -1253,21 +1484,27 @@
      "add": [
       {
        "id": "DA_Evelynn19",
-       "n": 773,
-       "avg": 4.33,
-       "win": 14.0
+       "n": 1011,
+       "avg": 4.02,
+       "win": 19.0
       },
       {
        "id": "DA_Rell19",
-       "n": 536,
-       "avg": 5.11,
-       "win": 11.6
+       "n": 732,
+       "avg": 5.09,
+       "win": 11.7
       },
       {
        "id": "DA_Renekton19",
-       "n": 416,
-       "avg": 6.42,
-       "win": 1.7
+       "n": 660,
+       "avg": 6.41,
+       "win": 1.2
+      },
+      {
+       "id": "DA_Katarina19",
+       "n": 142,
+       "avg": 6.38,
+       "win": 0.7
       }
      ],
      "board": [
@@ -1281,21 +1518,132 @@
       "DA_Tibbers19"
      ],
      "on": {
-      "n": 1800,
-      "avg": 5.14,
-      "win": 9.9
+      "n": 2545,
+      "avg": 5.08,
+      "win": 11.3
      },
      "all": {
-      "n": 19917,
-      "avg": 4.78,
-      "win": 8.0
+      "n": 29285,
+      "avg": 4.91,
+      "win": 8.4
      },
-     "delta": 0.36,
-     "est": 5.0,
+     "delta": 0.17,
+     "est": 4.92,
      "sona": {
-      "n": 470,
-      "avg": 3.66,
-      "win": 30.6
+      "n": 569,
+      "avg": 3.56,
+      "win": 34.8
+     }
+    },
+    {
+     "id": "431012",
+     "carry": "DA_KSante19",
+     "has": [
+      "DA_KSante19",
+      "DA_Renekton19"
+     ],
+     "add": [
+      {
+       "id": "DA_Rell19",
+       "n": 1561,
+       "avg": 5.27,
+       "win": 10.4
+      },
+      {
+       "id": "DA_Lux19",
+       "n": 660,
+       "avg": 6.41,
+       "win": 1.2
+      },
+      {
+       "id": "DA_Katarina19",
+       "n": 519,
+       "avg": 6.39,
+       "win": 2.1
+      },
+      {
+       "id": "DA_Evelynn19",
+       "n": 384,
+       "avg": 5.64,
+       "win": 4.7
+      }
+     ],
+     "board": [
+      "DA_Ashe19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Renekton19",
+      "DA_Taric19",
+      "DA_Vi19"
+     ],
+     "on": {
+      "n": 3124,
+      "avg": 5.75,
+      "win": 6.4
+     },
+     "all": {
+      "n": 40745,
+      "avg": 5.14,
+      "win": 5.5
+     },
+     "delta": 0.61,
+     "est": 5.35,
+     "sona": {
+      "n": 1432,
+      "avg": 3.79,
+      "win": 29.2
+     }
+    },
+    {
+     "id": "431055",
+     "carry": "DA_Garen19",
+     "has": [
+      "DA_KSante19",
+      "DA_Rell19"
+     ],
+     "add": [
+      {
+       "id": "DA_Renekton19",
+       "n": 270,
+       "avg": 5.09,
+       "win": 13.7
+      },
+      {
+       "id": "DA_Lux19",
+       "n": 142,
+       "avg": 5.0,
+       "win": 15.5
+      }
+     ],
+     "board": [
+      "DA_Alune19",
+      "DA_Aphelios19",
+      "DA_DrMundo19",
+      "DA_Garen19",
+      "DA_KSante19",
+      "DA_Leona19",
+      "DA_Nidalee19",
+      "DA_Rell19",
+      "DA_TwistedFate19"
+     ],
+     "on": {
+      "n": 520,
+      "avg": 5.06,
+      "win": 13.7
+     },
+     "all": {
+      "n": 86020,
+      "avg": 4.26,
+      "win": 18.3
+     },
+     "delta": 0.8,
+     "est": 5.51,
+     "sona": {
+      "n": 2151,
+      "avg": 3.07,
+      "win": 44.9
      }
     }
    ]
@@ -1320,7 +1668,7 @@
    ],
    "land": [
     {
-     "id": "430001",
+     "id": "431009",
      "carry": "DA_19_Ahri",
      "has": [
       "DA_Garen19",
@@ -1329,9 +1677,9 @@
      "add": [
       {
        "id": "DA_Gragas19",
-       "n": 1616,
-       "avg": 4.67,
-       "win": 12.8
+       "n": 1406,
+       "avg": 5.03,
+       "win": 10.2
       }
      ],
      "board": [
@@ -1345,21 +1693,21 @@
       "DA_Yone19"
      ],
      "on": {
-      "n": 1790,
-      "avg": 4.73,
-      "win": 12.2
+      "n": 1578,
+      "avg": 5.12,
+      "win": 9.4
      },
      "all": {
-      "n": 295623,
-      "avg": 4.28,
-      "win": 12.7
+      "n": 103287,
+      "avg": 4.44,
+      "win": 12.4
      },
-     "delta": 0.45,
-     "est": 4.91,
+     "delta": 0.68,
+     "est": 5.28,
      "sona": {
-      "n": 3151,
-      "avg": 2.22,
-      "win": 53.0
+      "n": 1882,
+      "avg": 2.39,
+      "win": 50.6
      }
     }
    ]
@@ -1375,8 +1723,8 @@
    ],
    "land": [
     {
-     "id": "430010",
-     "carry": "DA_Jax19",
+     "id": "431003",
+     "carry": "DA_Nasus19",
      "has": [
       "DA_Lillia19",
       "DA_Vi19"
@@ -1384,15 +1732,9 @@
      "add": [
       {
        "id": "DA_RenataGlasc19",
-       "n": 660,
-       "avg": 2.87,
-       "win": 39.2
-      },
-      {
-       "id": "DA_Sett19",
-       "n": 135,
-       "avg": 4.56,
-       "win": 20.7
+       "n": 478,
+       "avg": 2.94,
+       "win": 30.3
       }
      ],
      "board": [
@@ -1406,63 +1748,25 @@
       "DA_Vi19"
      ],
      "on": {
-      "n": 929,
-      "avg": 3.49,
-      "win": 32.5
+      "n": 605,
+      "avg": 3.04,
+      "win": 30.4
      },
      "all": {
-      "n": 118760,
-      "avg": 2.65,
-      "win": 37.9
+      "n": 217469,
+      "avg": 2.79,
+      "win": 33.0
      },
-     "delta": 0.84,
-     "est": 5.07,
+     "delta": 0.25,
+     "est": 4.66,
      "sona": {
-      "n": 392,
-      "avg": 2.81,
-      "win": 46.9
+      "n": 157,
+      "avg": 2.29,
+      "win": 58.0
      }
     },
     {
-     "id": "430031",
-     "carry": "DA_Leona19",
-     "has": [
-      "DA_Draven19",
-      "DA_Lillia19"
-     ],
-     "add": [
-      {
-       "id": "DA_Sett19",
-       "n": 104,
-       "avg": 5.64,
-       "win": 9.6
-      }
-     ],
-     "board": [
-      "DA_Braum19",
-      "DA_Draven19",
-      "DA_Gragas19",
-      "DA_Kaisa19",
-      "DA_Leona19",
-      "DA_Lillia19",
-      "DA_Samira19"
-     ],
-     "on": {
-      "n": 231,
-      "avg": 5.28,
-      "win": 11.7
-     },
-     "all": {
-      "n": 11833,
-      "avg": 4.63,
-      "win": 12.5
-     },
-     "delta": 0.65,
-     "est": 5.39,
-     "sona": null
-    },
-    {
-     "id": "430058",
+     "id": "431005",
      "carry": "DA_Jax19",
      "has": [
       "DA_Lillia19",
@@ -1471,15 +1775,15 @@
      "add": [
       {
        "id": "DA_RenataGlasc19",
-       "n": 660,
-       "avg": 2.87,
-       "win": 39.2
+       "n": 500,
+       "avg": 3.07,
+       "win": 29.6
       },
       {
        "id": "DA_Sett19",
-       "n": 135,
-       "avg": 4.56,
-       "win": 20.7
+       "n": 187,
+       "avg": 4.81,
+       "win": 17.1
       }
      ],
      "board": [
@@ -1490,25 +1794,24 @@
       "DA_Lillia19",
       "DA_Nasus19",
       "DA_Seraphine19_Indie",
-      "DA_Vi19",
-      "DA_Zeri19"
+      "DA_Vi19"
      ],
      "on": {
-      "n": 929,
-      "avg": 3.49,
-      "win": 32.5
+      "n": 874,
+      "avg": 3.85,
+      "win": 23.7
      },
      "all": {
-      "n": 118767,
-      "avg": 2.65,
-      "win": 37.9
+      "n": 224030,
+      "avg": 2.83,
+      "win": 32.6
      },
-     "delta": 0.84,
-     "est": 5.54,
+     "delta": 1.02,
+     "est": 5.31,
      "sona": {
-      "n": 392,
-      "avg": 2.81,
-      "win": 46.9
+      "n": 447,
+      "avg": 2.98,
+      "win": 45.0
      }
     }
    ]
@@ -1522,45 +1825,7 @@
     "DA_Jinx19",
     "DA_Zeri19"
    ],
-   "land": [
-    {
-     "id": "430058",
-     "carry": "DA_Jax19",
-     "has": [
-      "DA_Lillia19",
-      "DA_Zeri19"
-     ],
-     "add": [],
-     "board": [
-      "DA_Jax19",
-      "DA_KSante19",
-      "DA_Kennen19",
-      "DA_Leona19",
-      "DA_Lillia19",
-      "DA_Nasus19",
-      "DA_Seraphine19_Indie",
-      "DA_Vi19",
-      "DA_Zeri19"
-     ],
-     "on": {
-      "n": 225,
-      "avg": 5.66,
-      "win": 9.3
-     },
-     "all": {
-      "n": 46369,
-      "avg": 2.57,
-      "win": 41.4
-     },
-     "delta": 3.09,
-     "est": 7.79,
-     "sona": {
-      "n": 226,
-      "avg": 3.08,
-      "win": 42.5
-     }
-    }
-   ]
+   "land": []
   },
   {
    "units": [
@@ -1582,7 +1847,7 @@
    ],
    "land": [
     {
-     "id": "430040",
+     "id": "431044",
      "carry": "DA_Xayah19",
      "has": [
       "DA_Galio19",
@@ -1591,55 +1856,55 @@
      "add": [
       {
        "id": "DA_Taric19",
-       "n": 637,
-       "avg": 5.8,
-       "win": 5.8
+       "n": 995,
+       "avg": 5.69,
+       "win": 6.2
       },
       {
        "id": "DA_Karthus19",
-       "n": 415,
-       "avg": 5.73,
-       "win": 3.1
+       "n": 650,
+       "avg": 5.7,
+       "win": 6.3
       },
       {
        "id": "DA_Katarina19",
-       "n": 314,
-       "avg": 5.48,
-       "win": 6.1
+       "n": 476,
+       "avg": 5.5,
+       "win": 8.8
       }
      ],
      "board": [
       "DA_Galio19",
       "DA_Illaoi19",
-      "DA_Janna19",
-      "DA_LeeSin19",
       "DA_Lucian19",
       "DA_Rell19",
+      "DA_Smeech19",
       "DA_Wukong19",
       "DA_Xayah19",
+      "DA_Yone19",
       "DA_Yuumi19"
      ],
      "on": {
-      "n": 1366,
-      "avg": 5.71,
-      "win": 5.1
+      "n": 2121,
+      "avg": 5.65,
+      "win": 6.8
      },
      "all": {
-      "n": 72251,
-      "avg": 5.08,
-      "win": 8.8
+      "n": 118845,
+      "avg": 4.96,
+      "win": 9.9
      },
-     "delta": 0.63,
-     "est": 5.36,
+     "delta": 0.69,
+     "est": 5.41,
      "sona": {
-      "n": 1625,
-      "avg": 2.84,
-      "win": 43.0
+      "n": 2781,
+      "avg": 2.66,
+      "win": 45.7
      }
     },
     {
-     "id": "430013",
-     "carry": "DA_Taric19",
+     "id": "431028",
+     "carry": null,
      "has": [
       "DA_Karthus19",
       "DA_Taric19"
@@ -1647,21 +1912,21 @@
      "add": [
       {
        "id": "DA_Galio19",
-       "n": 549,
-       "avg": 6.28,
-       "win": 2.2
+       "n": 734,
+       "avg": 6.17,
+       "win": 2.9
       },
       {
        "id": "DA_Katarina19",
-       "n": 124,
-       "avg": 6.69,
-       "win": 2.4
+       "n": 217,
+       "avg": 6.91,
+       "win": 1.4
       },
       {
        "id": "DA_Xayah19",
-       "n": 106,
-       "avg": 6.05,
-       "win": 2.8
+       "n": 151,
+       "avg": 6.17,
+       "win": 2.0
       }
      ],
      "board": [
@@ -1675,21 +1940,57 @@
       "DA_Zac19"
      ],
      "on": {
-      "n": 779,
+      "n": 1102,
       "avg": 6.31,
-      "win": 2.3
+      "win": 2.5
      },
      "all": {
-      "n": 22929,
-      "avg": 4.91,
-      "win": 5.6
+      "n": 28450,
+      "avg": 5.05,
+      "win": 5.5
      },
-     "delta": 1.4,
-     "est": 6.03,
+     "delta": 1.26,
+     "est": 5.89,
      "sona": {
-      "n": 202,
-      "avg": 3.74,
-      "win": 24.8
+      "n": 233,
+      "avg": 3.61,
+      "win": 26.6
+     }
+    },
+    {
+     "id": "431012",
+     "carry": "DA_KSante19",
+     "has": [
+      "DA_Galio19",
+      "DA_Taric19"
+     ],
+     "add": [],
+     "board": [
+      "DA_Ashe19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Renekton19",
+      "DA_Taric19",
+      "DA_Vi19"
+     ],
+     "on": {
+      "n": 201,
+      "avg": 6.55,
+      "win": 1.0
+     },
+     "all": {
+      "n": 12314,
+      "avg": 4.91,
+      "win": 3.8
+     },
+     "delta": 1.64,
+     "est": 6.38,
+     "sona": {
+      "n": 186,
+      "avg": 4.8,
+      "win": 19.9
      }
     }
    ]
@@ -1715,7 +2016,7 @@
    ],
    "land": [
     {
-     "id": "430000",
+     "id": "431004",
      "carry": "DA_Jhin19",
      "has": [
       "DA_Jhin19",
@@ -1724,21 +2025,21 @@
      "add": [
       {
        "id": "DA_Illaoi19",
-       "n": 2688,
-       "avg": 4.57,
-       "win": 16.6
+       "n": 3729,
+       "avg": 4.65,
+       "win": 15.8
       },
       {
        "id": "DA_Zoe19",
-       "n": 350,
-       "avg": 5.42,
-       "win": 5.1
+       "n": 378,
+       "avg": 5.46,
+       "win": 5.6
       },
       {
        "id": "DA_Yunara19",
-       "n": 193,
-       "avg": 5.14,
-       "win": 8.8
+       "n": 223,
+       "avg": 5.22,
+       "win": 7.6
       }
      ],
      "board": [
@@ -1753,58 +2054,77 @@
       "DA_Vladimir19"
      ],
      "on": {
-      "n": 3231,
-      "avg": 4.7,
-      "win": 14.9
+      "n": 4330,
+      "avg": 4.75,
+      "win": 14.5
      },
      "all": {
-      "n": 482011,
-      "avg": 4.13,
-      "win": 15.5
+      "n": 534276,
+      "avg": 4.14,
+      "win": 15.7
      },
-     "delta": 0.57,
-     "est": 4.9,
+     "delta": 0.61,
+     "est": 4.89,
      "sona": {
-      "n": 2045,
-      "avg": 2.22,
-      "win": 51.8
+      "n": 2496,
+      "avg": 2.25,
+      "win": 50.7
      }
     },
     {
-     "id": "430009",
-     "carry": "DA_Zac19",
+     "id": "431011",
+     "carry": "DA_19_Ahri",
      "has": [
       "DA_Illaoi19",
-      "DA_Zoe19"
+      "DA_KSante19"
      ],
-     "add": [],
+     "add": [
+      {
+       "id": "DA_Jhin19",
+       "n": 298,
+       "avg": 4.44,
+       "win": 17.4
+      },
+      {
+       "id": "DA_Zoe19",
+       "n": 113,
+       "avg": 5.96,
+       "win": 8.0
+      },
+      {
+       "id": "DA_Yunara19",
+       "n": 104,
+       "avg": 5.82,
+       "win": 3.8
+      }
+     ],
      "board": [
-      "DA_Graves19",
+      "DA_19_Ahri",
+      "DA_Galio19",
+      "DA_Garen19",
       "DA_Illaoi19",
-      "DA_Pyke19",
-      "DA_Renekton19",
-      "DA_Taliyah19",
-      "DA_Taric19",
-      "DA_Yuumi19",
-      "DA_Zac19",
-      "DA_Zoe19"
+      "DA_KSante19",
+      "DA_Leona19",
+      "DA_Lucian19",
+      "DA_Smeech19",
+      "DA_Yuumi19"
      ],
      "on": {
-      "n": 148,
-      "avg": 5.21,
-      "win": 6.1
+      "n": 515,
+      "avg": 5.05,
+      "win": 12.6
      },
      "all": {
-      "n": 20874,
-      "avg": 4.55,
-      "win": 9.2
+      "n": 393870,
+      "avg": 4.31,
+      "win": 15.3
      },
-     "delta": 0.66,
-     "est": 5.25,
+     "delta": 0.74,
+     "est": 5.18,
      "sona": {
-      "n": 175,
-      "avg": 2.86,
-      "win": 33.7
+      "n": 3865,
+      "avg": 2.06,
+      "win": 58.7
      }
     }
    ]
@@ -1819,7 +2139,7 @@
    ],
    "land": [
     {
-     "id": "430011",
+     "id": "431017",
      "carry": "DA_Malzahar19",
      "has": [
       "DA_Braum19",
@@ -1827,16 +2147,16 @@
      ],
      "add": [
       {
-       "id": "DA_Renekton19",
-       "n": 255,
-       "avg": 5.31,
-       "win": 6.7
+       "id": "DA_Garen19",
+       "n": 350,
+       "avg": 4.69,
+       "win": 11.7
       },
       {
-       "id": "DA_Garen19",
-       "n": 204,
-       "avg": 4.8,
-       "win": 10.3
+       "id": "DA_Renekton19",
+       "n": 265,
+       "avg": 5.5,
+       "win": 4.9
       }
      ],
      "board": [
@@ -1849,18 +2169,22 @@
       "DA_Neeko19"
      ],
      "on": {
-      "n": 485,
-      "avg": 5.08,
-      "win": 8.7
+      "n": 658,
+      "avg": 5.04,
+      "win": 9.0
      },
      "all": {
-      "n": 52710,
-      "avg": 4.65,
-      "win": 9.7
+      "n": 97150,
+      "avg": 4.47,
+      "win": 10.7
      },
-     "delta": 0.43,
-     "est": 5.08,
-     "sona": null
+     "delta": 0.57,
+     "est": 4.97,
+     "sona": {
+      "n": 110,
+      "avg": 3.29,
+      "win": 32.7
+     }
     }
    ]
   },
@@ -1884,7 +2208,7 @@
    ],
    "land": [
     {
-     "id": "430008",
+     "id": "431007",
      "carry": "DA_Kayle19",
      "has": [
       "DA_Bard19",
@@ -1893,21 +2217,21 @@
      "add": [
       {
        "id": "DA_Lillia19",
-       "n": 172,
-       "avg": 5.16,
+       "n": 216,
+       "avg": 5.44,
+       "win": 5.1
+      },
+      {
+       "id": "DA_Lux19",
+       "n": 183,
+       "avg": 4.74,
        "win": 8.7
       },
       {
        "id": "DA_Qiyana19",
-       "n": 139,
-       "avg": 4.71,
-       "win": 8.6
-      },
-      {
-       "id": "DA_Lux19",
-       "n": 126,
-       "avg": 4.5,
-       "win": 11.1
+       "n": 162,
+       "avg": 4.9,
+       "win": 7.4
       }
      ],
      "board": [
@@ -1922,21 +2246,21 @@
       "DA_Yorick19"
      ],
      "on": {
-      "n": 437,
-      "avg": 4.83,
-      "win": 9.4
+      "n": 561,
+      "avg": 5.06,
+      "win": 7.0
      },
      "all": {
-      "n": 265516,
+      "n": 321109,
       "avg": 4.22,
-      "win": 9.7
+      "win": 9.8
      },
-     "delta": 0.61,
-     "est": 4.87,
+     "delta": 0.84,
+     "est": 5.09,
      "sona": {
-      "n": 581,
-      "avg": 2.13,
-      "win": 53.9
+      "n": 769,
+      "avg": 2.27,
+      "win": 48.6
      }
     }
    ]
@@ -1951,7 +2275,38 @@
    ],
    "land": [
     {
-     "id": "430037",
+     "id": "431002",
+     "carry": "DA_Amumu19",
+     "has": [
+      "DA_Draven19",
+      "DA_Gragas19"
+     ],
+     "add": [],
+     "board": [
+      "DA_Amumu19",
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
+      "DA_Gragas19",
+      "DA_Kaisa19",
+      "DA_Vayne19"
+     ],
+     "on": {
+      "n": 141,
+      "avg": 4.09,
+      "win": 22.7
+     },
+     "all": {
+      "n": 20909,
+      "avg": 4.46,
+      "win": 16.3
+     },
+     "delta": -0.37,
+     "est": 4.07,
+     "sona": null
+    },
+    {
+     "id": "431010",
      "carry": "DA_Qiyana19",
      "has": [
       "DA_Gragas19",
@@ -1960,9 +2315,21 @@
      "add": [
       {
        "id": "DA_Elise19",
-       "n": 211,
-       "avg": 4.52,
-       "win": 9.5
+       "n": 313,
+       "avg": 4.17,
+       "win": 10.5
+      },
+      {
+       "id": "DA_RenataGlasc19",
+       "n": 135,
+       "avg": 3.56,
+       "win": 20.7
+      },
+      {
+       "id": "DA_Draven19",
+       "n": 111,
+       "avg": 3.59,
+       "win": 19.8
       }
      ],
      "board": [
@@ -1975,25 +2342,25 @@
       "DA_Qiyana19"
      ],
      "on": {
-      "n": 331,
-      "avg": 4.28,
-      "win": 12.7
+      "n": 559,
+      "avg": 3.91,
+      "win": 14.8
      },
      "all": {
-      "n": 119399,
-      "avg": 3.87,
-      "win": 15.5
+      "n": 309423,
+      "avg": 3.72,
+      "win": 16.7
      },
-     "delta": 0.41,
-     "est": 4.77,
+     "delta": 0.19,
+     "est": 4.34,
      "sona": {
-      "n": 984,
-      "avg": 1.91,
-      "win": 52.5
+      "n": 2124,
+      "avg": 1.79,
+      "win": 55.7
      }
     },
     {
-     "id": "430026",
+     "id": "431021",
      "carry": "DA_Draven19",
      "has": [
       "DA_Draven19",
@@ -2002,21 +2369,21 @@
      "add": [
       {
        "id": "DA_Elise19",
-       "n": 989,
-       "avg": 5.06,
-       "win": 14.4
+       "n": 1488,
+       "avg": 4.98,
+       "win": 12.9
       },
       {
        "id": "DA_Graves19",
-       "n": 467,
+       "n": 609,
        "avg": 4.72,
-       "win": 11.3
+       "win": 12.5
       },
       {
        "id": "DA_RenataGlasc19",
-       "n": 218,
-       "avg": 6.31,
-       "win": 3.2
+       "n": 368,
+       "avg": 6.4,
+       "win": 3.5
       }
      ],
      "board": [
@@ -2029,53 +2396,22 @@
       "DA_Yorick19"
      ],
      "on": {
-      "n": 1674,
+      "n": 2465,
       "avg": 5.13,
-      "win": 12.1
+      "win": 11.4
      },
      "all": {
-      "n": 73569,
-      "avg": 4.63,
-      "win": 13.2
+      "n": 74062,
+      "avg": 4.58,
+      "win": 14.1
      },
-     "delta": 0.5,
-     "est": 4.99,
+     "delta": 0.55,
+     "est": 5.19,
      "sona": {
-      "n": 390,
+      "n": 580,
       "avg": 2.9,
-      "win": 39.5
+      "win": 40.9
      }
-    },
-    {
-     "id": "430031",
-     "carry": "DA_Leona19",
-     "has": [
-      "DA_Draven19",
-      "DA_Gragas19"
-     ],
-     "add": [],
-     "board": [
-      "DA_Braum19",
-      "DA_Draven19",
-      "DA_Gragas19",
-      "DA_Kaisa19",
-      "DA_Leona19",
-      "DA_Lillia19",
-      "DA_Samira19"
-     ],
-     "on": {
-      "n": 174,
-      "avg": 5.57,
-      "win": 9.2
-     },
-     "all": {
-      "n": 14788,
-      "avg": 4.62,
-      "win": 13.3
-     },
-     "delta": 0.95,
-     "est": 5.69,
-     "sona": null
     }
    ]
   },
@@ -2089,7 +2425,7 @@
    ],
    "land": [
     {
-     "id": "430002",
+     "id": "431013",
      "carry": "DA_Vayne19",
      "has": [
       "DA_Gnar19",
@@ -2098,9 +2434,9 @@
      "add": [
       {
        "id": "DA_Illaoi19",
-       "n": 247,
-       "avg": 4.85,
-       "win": 10.1
+       "n": 333,
+       "avg": 4.66,
+       "win": 12.6
       }
      ],
      "board": [
@@ -2115,25 +2451,25 @@
       "DA_Zac19"
      ],
      "on": {
-      "n": 351,
-      "avg": 4.55,
-      "win": 12.0
+      "n": 443,
+      "avg": 4.52,
+      "win": 12.9
      },
      "all": {
-      "n": 292412,
+      "n": 271206,
       "avg": 4.27,
-      "win": 9.8
+      "win": 10.4
      },
-     "delta": 0.28,
-     "est": 4.64,
+     "delta": 0.25,
+     "est": 4.61,
      "sona": {
-      "n": 1227,
-      "avg": 2.42,
-      "win": 34.8
+      "n": 1136,
+      "avg": 2.46,
+      "win": 35.1
      }
     },
     {
-     "id": "430009",
+     "id": "431006",
      "carry": "DA_Zac19",
      "has": [
       "DA_Illaoi19",
@@ -2142,15 +2478,21 @@
      "add": [
       {
        "id": "DA_19_Ahri",
-       "n": 152,
-       "avg": 4.45,
-       "win": 10.5
+       "n": 272,
+       "avg": 4.75,
+       "win": 8.8
+      },
+      {
+       "id": "DA_Malzahar19",
+       "n": 135,
+       "avg": 5.04,
+       "win": 10.4
       },
       {
        "id": "DA_Gnar19",
-       "n": 134,
-       "avg": 4.93,
-       "win": 9.0
+       "n": 110,
+       "avg": 5.12,
+       "win": 6.4
       }
      ],
      "board": [
@@ -2158,32 +2500,32 @@
       "DA_Illaoi19",
       "DA_Pyke19",
       "DA_Renekton19",
+      "DA_Syndra19",
       "DA_Taliyah19",
       "DA_Taric19",
       "DA_Yuumi19",
-      "DA_Zac19",
-      "DA_Zoe19"
+      "DA_Zac19"
      ],
      "on": {
-      "n": 374,
-      "avg": 4.68,
-      "win": 11.5
+      "n": 517,
+      "avg": 4.9,
+      "win": 8.7
      },
      "all": {
-      "n": 45190,
-      "avg": 4.34,
-      "win": 11.2
+      "n": 50547,
+      "avg": 4.27,
+      "win": 12.3
      },
-     "delta": 0.34,
-     "est": 4.93,
+     "delta": 0.63,
+     "est": 5.13,
      "sona": {
-      "n": 342,
-      "avg": 2.85,
-      "win": 33.6
+      "n": 425,
+      "avg": 2.88,
+      "win": 34.8
      }
     },
     {
-     "id": "430001",
+     "id": "431009",
      "carry": "DA_19_Ahri",
      "has": [
       "DA_19_Ahri",
@@ -2192,14 +2534,14 @@
      "add": [
       {
        "id": "DA_Illaoi19",
-       "n": 1557,
-       "avg": 5.23,
-       "win": 9.6
+       "n": 1959,
+       "avg": 5.16,
+       "win": 10.4
       },
       {
        "id": "DA_Taric19",
-       "n": 540,
-       "avg": 5.62,
+       "n": 584,
+       "avg": 5.67,
        "win": 4.1
       }
      ],
@@ -2214,21 +2556,77 @@
       "DA_Yone19"
      ],
      "on": {
-      "n": 2160,
-      "avg": 5.32,
-      "win": 8.1
+      "n": 2602,
+      "avg": 5.28,
+      "win": 9.0
      },
      "all": {
-      "n": 303747,
-      "avg": 4.31,
-      "win": 12.6
+      "n": 109888,
+      "avg": 4.5,
+      "win": 12.2
      },
-     "delta": 1.01,
-     "est": 5.47,
+     "delta": 0.78,
+     "est": 5.38,
      "sona": {
-      "n": 3431,
-      "avg": 2.28,
-      "win": 52.4
+      "n": 2151,
+      "avg": 2.48,
+      "win": 49.9
+     }
+    },
+    {
+     "id": "431011",
+     "carry": "DA_19_Ahri",
+     "has": [
+      "DA_19_Ahri",
+      "DA_Illaoi19"
+     ],
+     "add": [
+      {
+       "id": "DA_Malzahar19",
+       "n": 1959,
+       "avg": 5.16,
+       "win": 10.4
+      },
+      {
+       "id": "DA_Taric19",
+       "n": 1292,
+       "avg": 5.42,
+       "win": 6.9
+      },
+      {
+       "id": "DA_Gnar19",
+       "n": 253,
+       "avg": 5.81,
+       "win": 5.5
+      }
+     ],
+     "board": [
+      "DA_19_Ahri",
+      "DA_Galio19",
+      "DA_Garen19",
+      "DA_Illaoi19",
+      "DA_KSante19",
+      "DA_Leona19",
+      "DA_Lucian19",
+      "DA_Smeech19",
+      "DA_Yuumi19"
+     ],
+     "on": {
+      "n": 3504,
+      "avg": 5.3,
+      "win": 8.8
+     },
+     "all": {
+      "n": 429525,
+      "avg": 4.35,
+      "win": 15.1
+     },
+     "delta": 0.95,
+     "est": 5.39,
+     "sona": {
+      "n": 5420,
+      "avg": 2.31,
+      "win": 54.3
      }
     }
    ]
@@ -2265,7 +2663,7 @@
    ],
    "land": [
     {
-     "id": "430002",
+     "id": "431013",
      "carry": "DA_Vayne19",
      "has": [
       "DA_Taric19",
@@ -2274,21 +2672,21 @@
      "add": [
       {
        "id": "DA_Varus19",
-       "n": 698,
-       "avg": 5.14,
-       "win": 5.4
+       "n": 720,
+       "avg": 5.3,
+       "win": 5.8
       },
       {
        "id": "DA_MissFortune19",
-       "n": 503,
-       "avg": 3.77,
-       "win": 17.9
+       "n": 529,
+       "avg": 3.94,
+       "win": 16.6
       },
       {
        "id": "DA_Qiyana19",
-       "n": 471,
-       "avg": 4.34,
-       "win": 12.1
+       "n": 430,
+       "avg": 4.48,
+       "win": 12.6
       }
      ],
      "board": [
@@ -2303,25 +2701,25 @@
       "DA_Zac19"
      ],
      "on": {
-      "n": 1744,
-      "avg": 4.54,
+      "n": 1764,
+      "avg": 4.7,
       "win": 10.8
      },
      "all": {
-      "n": 331318,
-      "avg": 4.33,
-      "win": 9.6
+      "n": 313142,
+      "avg": 4.35,
+      "win": 10.1
      },
-     "delta": 0.21,
-     "est": 4.57,
+     "delta": 0.35,
+     "est": 4.71,
      "sona": {
-      "n": 1596,
-      "avg": 2.47,
-      "win": 35.3
+      "n": 1501,
+      "avg": 2.45,
+      "win": 36.7
      }
     },
     {
-     "id": "430014",
+     "id": "431018",
      "carry": "DA_Vayne19",
      "has": [
       "DA_Varus19",
@@ -2330,27 +2728,27 @@
      "add": [
       {
        "id": "DA_Taric19",
-       "n": 698,
-       "avg": 5.14,
-       "win": 5.4
+       "n": 720,
+       "avg": 5.3,
+       "win": 5.8
       },
       {
        "id": "DA_MissFortune19",
-       "n": 210,
-       "avg": 4.72,
-       "win": 11.0
+       "n": 310,
+       "avg": 4.54,
+       "win": 15.8
       },
       {
        "id": "DA_Qiyana19",
-       "n": 187,
-       "avg": 5.48,
-       "win": 4.3
+       "n": 275,
+       "avg": 5.24,
+       "win": 5.1
       },
       {
        "id": "DA_Briar19",
-       "n": 110,
-       "avg": 5.64,
-       "win": 3.6
+       "n": 172,
+       "avg": 5.63,
+       "win": 3.5
       }
      ],
      "board": [
@@ -2365,21 +2763,21 @@
       "DA_Yorick19"
      ],
      "on": {
-      "n": 1205,
+      "n": 1477,
       "avg": 5.17,
-      "win": 6.1
+      "win": 7.5
      },
      "all": {
-      "n": 34199,
-      "avg": 4.89,
-      "win": 5.5
+      "n": 57711,
+      "avg": 4.68,
+      "win": 6.5
      },
-     "delta": 0.28,
-     "est": 5.11,
+     "delta": 0.49,
+     "est": 5.19,
      "sona": {
-      "n": 602,
-      "avg": 3.12,
-      "win": 26.1
+      "n": 861,
+      "avg": 2.92,
+      "win": 32.5
      }
     }
    ]
@@ -2394,7 +2792,7 @@
    ],
    "land": [
     {
-     "id": "430024",
+     "id": "431011",
      "carry": "DA_19_Ahri",
      "has": [
       "DA_Galio19",
@@ -2403,15 +2801,77 @@
      "add": [
       {
        "id": "DA_Lillia19",
-       "n": 792,
-       "avg": 5.16,
-       "win": 13.0
+       "n": 1477,
+       "avg": 4.96,
+       "win": 14.6
       },
       {
        "id": "DA_Ezreal19",
-       "n": 307,
-       "avg": 5.94,
-       "win": 3.9
+       "n": 603,
+       "avg": 5.35,
+       "win": 8.0
+      },
+      {
+       "id": "DA_Yunara19",
+       "n": 204,
+       "avg": 5.89,
+       "win": 3.4
+      }
+     ],
+     "board": [
+      "DA_19_Ahri",
+      "DA_Galio19",
+      "DA_Garen19",
+      "DA_Illaoi19",
+      "DA_KSante19",
+      "DA_Leona19",
+      "DA_Lucian19",
+      "DA_Smeech19",
+      "DA_Yuumi19"
+     ],
+     "on": {
+      "n": 2284,
+      "avg": 5.15,
+      "win": 11.9
+     },
+     "all": {
+      "n": 453541,
+      "avg": 4.37,
+      "win": 15.0
+     },
+     "delta": 0.78,
+     "est": 5.22,
+     "sona": {
+      "n": 5877,
+      "avg": 2.29,
+      "win": 54.8
+     }
+    },
+    {
+     "id": "431031",
+     "carry": "DA_19_Ahri",
+     "has": [
+      "DA_Galio19",
+      "DA_Garen19"
+     ],
+     "add": [
+      {
+       "id": "DA_Lillia19",
+       "n": 1477,
+       "avg": 4.96,
+       "win": 14.6
+      },
+      {
+       "id": "DA_Ezreal19",
+       "n": 603,
+       "avg": 5.35,
+       "win": 8.0
+      },
+      {
+       "id": "DA_Yunara19",
+       "n": 204,
+       "avg": 5.89,
+       "win": 3.4
       }
      ],
      "board": [
@@ -2426,21 +2886,21 @@
       "DA_Swain19"
      ],
      "on": {
-      "n": 1178,
-      "avg": 5.41,
-      "win": 10.1
+      "n": 2284,
+      "avg": 5.15,
+      "win": 11.9
      },
      "all": {
-      "n": 57305,
-      "avg": 4.77,
-      "win": 12.5
+      "n": 453544,
+      "avg": 4.37,
+      "win": 15.0
      },
-     "delta": 0.64,
-     "est": 5.27,
+     "delta": 0.78,
+     "est": 5.44,
      "sona": {
-      "n": 2201,
-      "avg": 2.91,
-      "win": 45.5
+      "n": 5878,
+      "avg": 2.29,
+      "win": 54.8
      }
     }
    ]
@@ -2455,55 +2915,92 @@
    ],
    "land": [
     {
-     "id": "430026",
-     "carry": "DA_Draven19",
+     "id": "431010",
+     "carry": "DA_Qiyana19",
+     "has": [
+      "DA_Gragas19",
+      "DA_KSante19"
+     ],
+     "add": [
+      {
+       "id": "DA_Mel19",
+       "n": 484,
+       "avg": 3.61,
+       "win": 19.0
+      },
+      {
+       "id": "DA_Gnar19",
+       "n": 387,
+       "avg": 4.99,
+       "win": 8.8
+      },
+      {
+       "id": "DA_Renekton19",
+       "n": 181,
+       "avg": 4.91,
+       "win": 8.8
+      }
+     ],
+     "board": [
+      "DA_Ekko19",
+      "DA_Evelynn19",
+      "DA_Gragas19",
+      "DA_Graves19",
+      "DA_KSante19",
+      "DA_Kennen19",
+      "DA_Qiyana19"
+     ],
+     "on": {
+      "n": 1052,
+      "avg": 4.34,
+      "win": 13.5
+     },
+     "all": {
+      "n": 288149,
+      "avg": 4.04,
+      "win": 14.3
+     },
+     "delta": 0.3,
+     "est": 4.45,
+     "sona": {
+      "n": 1777,
+      "avg": 1.85,
+      "win": 55.4
+     }
+    },
+    {
+     "id": "431002",
+     "carry": "DA_Amumu19",
      "has": [
       "DA_Gnar19",
       "DA_Gragas19"
      ],
-     "add": [
-      {
-       "id": "DA_Renekton19",
-       "n": 165,
-       "avg": 5.07,
-       "win": 8.5
-      },
-      {
-       "id": "DA_KSante19",
-       "n": 140,
-       "avg": 4.5,
-       "win": 20.7
-      }
-     ],
+     "add": [],
      "board": [
+      "DA_Amumu19",
       "DA_Braum19",
       "DA_Draven19",
       "DA_Gnar19",
       "DA_Gragas19",
       "DA_Kaisa19",
-      "DA_Olaf19",
-      "DA_Yorick19"
+      "DA_Vayne19"
      ],
      "on": {
-      "n": 373,
-      "avg": 4.66,
-      "win": 15.8
+      "n": 118,
+      "avg": 5.31,
+      "win": 12.7
      },
      "all": {
-      "n": 33808,
-      "avg": 4.43,
-      "win": 13.6
+      "n": 9412,
+      "avg": 5.09,
+      "win": 8.6
      },
-     "delta": 0.23,
-     "est": 4.72,
-     "sona": {
-      "n": 149,
-      "avg": 2.48,
-      "win": 45.0
-     }
+     "delta": 0.22,
+     "est": 4.66,
+     "sona": null
     },
     {
-     "id": "430000",
+     "id": "431004",
      "carry": "DA_Jhin19",
      "has": [
       "DA_KSante19",
@@ -2512,15 +3009,15 @@
      "add": [
       {
        "id": "DA_Renekton19",
-       "n": 259,
-       "avg": 4.5,
-       "win": 17.4
+       "n": 336,
+       "avg": 4.62,
+       "win": 13.4
       },
       {
        "id": "DA_Gragas19",
-       "n": 121,
-       "avg": 4.41,
-       "win": 16.5
+       "n": 182,
+       "avg": 4.4,
+       "win": 15.9
       }
      ],
      "board": [
@@ -2535,96 +3032,96 @@
       "DA_Vladimir19"
      ],
      "on": {
-      "n": 457,
-      "avg": 4.48,
-      "win": 16.2
+      "n": 577,
+      "avg": 4.57,
+      "win": 13.9
      },
      "all": {
-      "n": 433783,
+      "n": 472628,
       "avg": 4.03,
-      "win": 16.3
+      "win": 16.5
      },
-     "delta": 0.45,
-     "est": 4.78,
+     "delta": 0.54,
+     "est": 4.82,
      "sona": {
-      "n": 1267,
-      "avg": 2.02,
+      "n": 1376,
+      "avg": 1.99,
       "win": 56.2
      }
     },
     {
-     "id": "430037",
-     "carry": "DA_Qiyana19",
+     "id": "431021",
+     "carry": "DA_Draven19",
      "has": [
-      "DA_Gragas19",
-      "DA_KSante19"
+      "DA_Gnar19",
+      "DA_Gragas19"
      ],
      "add": [
       {
-       "id": "DA_Gnar19",
-       "n": 317,
-       "avg": 5.08,
-       "win": 7.6
-      },
-      {
-       "id": "DA_Mel19",
-       "n": 251,
-       "avg": 4.01,
-       "win": 17.1
-      },
-      {
        "id": "DA_Renekton19",
-       "n": 108,
-       "avg": 5.0,
-       "win": 6.5
+       "n": 209,
+       "avg": 4.9,
+       "win": 12.0
+      },
+      {
+       "id": "DA_KSante19",
+       "n": 122,
+       "avg": 4.89,
+       "win": 15.6
       }
      ],
      "board": [
-      "DA_Ekko19",
-      "DA_Evelynn19",
+      "DA_Braum19",
+      "DA_Draven19",
+      "DA_Gnar19",
       "DA_Gragas19",
-      "DA_Graves19",
-      "DA_KSante19",
-      "DA_Kennen19",
-      "DA_Qiyana19"
+      "DA_Kaisa19",
+      "DA_Olaf19",
+      "DA_Yorick19"
      ],
      "on": {
-      "n": 676,
-      "avg": 4.67,
-      "win": 10.9
+      "n": 390,
+      "avg": 4.78,
+      "win": 14.6
      },
      "all": {
-      "n": 133062,
-      "avg": 4.23,
-      "win": 12.9
+      "n": 25942,
+      "avg": 4.59,
+      "win": 12.5
      },
-     "delta": 0.44,
-     "est": 4.8,
+     "delta": 0.19,
+     "est": 4.83,
      "sona": {
-      "n": 964,
-      "avg": 1.96,
-      "win": 51.7
+      "n": 185,
+      "avg": 2.18,
+      "win": 50.8
      }
     },
     {
-     "id": "430003",
-     "carry": "DA_Jax19",
+     "id": "431012",
+     "carry": "DA_KSante19",
      "has": [
       "DA_KSante19",
       "DA_Renekton19"
      ],
      "add": [
       {
-       "id": "DA_Gragas19",
-       "n": 209,
-       "avg": 4.86,
-       "win": 4.8
+       "id": "DA_Mel19",
+       "n": 2139,
+       "avg": 5.59,
+       "win": 7.7
       },
       {
-       "id": "DA_Mel19",
-       "n": 180,
-       "avg": 4.94,
-       "win": 9.4
+       "id": "DA_Gragas19",
+       "n": 1123,
+       "avg": 6.08,
+       "win": 4.2
+      },
+      {
+       "id": "DA_Gnar19",
+       "n": 273,
+       "avg": 6.76,
+       "win": 1.8
       }
      ],
      "board": [
@@ -2634,25 +3131,77 @@
       "DA_Jax19",
       "DA_KSante19",
       "DA_Renekton19",
-      "DA_Vi19",
-      "DA_Zac19"
+      "DA_Taric19",
+      "DA_Vi19"
      ],
      "on": {
-      "n": 404,
-      "avg": 4.95,
-      "win": 6.7
-     },
-     "all": {
-      "n": 26707,
-      "avg": 4.35,
+      "n": 3535,
+      "avg": 5.83,
       "win": 6.1
      },
-     "delta": 0.6,
-     "est": 5.05,
-     "sona": null
+     "all": {
+      "n": 40725,
+      "avg": 5.14,
+      "win": 5.5
+     },
+     "delta": 0.69,
+     "est": 5.43,
+     "sona": {
+      "n": 1430,
+      "avg": 3.79,
+      "win": 29.2
+     }
     },
     {
-     "id": "430024",
+     "id": "431024",
+     "carry": "DA_Bard19",
+     "has": [
+      "DA_KSante19",
+      "DA_Mel19"
+     ],
+     "add": [
+      {
+       "id": "DA_Gragas19",
+       "n": 263,
+       "avg": 5.49,
+       "win": 9.5
+      },
+      {
+       "id": "DA_Renekton19",
+       "n": 241,
+       "avg": 5.09,
+       "win": 12.4
+      }
+     ],
+     "board": [
+      "DA_Amumu19",
+      "DA_Bard19",
+      "DA_Galio19",
+      "DA_Jax19",
+      "DA_KSante19",
+      "DA_Mel19",
+      "DA_Swain19"
+     ],
+     "on": {
+      "n": 534,
+      "avg": 5.34,
+      "win": 10.9
+     },
+     "all": {
+      "n": 49430,
+      "avg": 4.44,
+      "win": 12.9
+     },
+     "delta": 0.9,
+     "est": 5.44,
+     "sona": {
+      "n": 666,
+      "avg": 3.6,
+      "win": 36.9
+     }
+    },
+    {
+     "id": "431031",
      "carry": "DA_19_Ahri",
      "has": [
       "DA_KSante19",
@@ -2661,15 +3210,15 @@
      "add": [
       {
        "id": "DA_Gragas19",
-       "n": 508,
-       "avg": 5.3,
-       "win": 10.4
+       "n": 520,
+       "avg": 5.43,
+       "win": 8.1
       },
       {
        "id": "DA_Renekton19",
-       "n": 289,
-       "avg": 5.94,
-       "win": 4.5
+       "n": 311,
+       "avg": 5.91,
+       "win": 5.8
       }
      ],
      "board": [
@@ -2684,69 +3233,21 @@
       "DA_Swain19"
      ],
      "on": {
-      "n": 836,
-      "avg": 5.57,
-      "win": 8.1
+      "n": 875,
+      "avg": 5.63,
+      "win": 7.0
      },
      "all": {
-      "n": 54276,
-      "avg": 4.65,
-      "win": 13.2
+      "n": 44706,
+      "avg": 4.76,
+      "win": 12.9
      },
-     "delta": 0.92,
-     "est": 5.55,
+     "delta": 0.87,
+     "est": 5.53,
      "sona": {
-      "n": 1760,
-      "avg": 2.81,
-      "win": 47.6
-     }
-    },
-    {
-     "id": "430021",
-     "carry": "DA_Bard19",
-     "has": [
-      "DA_KSante19",
-      "DA_Mel19"
-     ],
-     "add": [
-      {
-       "id": "DA_Gragas19",
-       "n": 246,
-       "avg": 5.82,
-       "win": 8.9
-      },
-      {
-       "id": "DA_Renekton19",
-       "n": 220,
-       "avg": 5.33,
-       "win": 6.8
-      }
-     ],
-     "board": [
-      "DA_Amumu19",
-      "DA_Bard19",
-      "DA_Galio19",
-      "DA_Jax19",
-      "DA_KSante19",
-      "DA_Mel19",
-      "DA_Swain19"
-     ],
-     "on": {
-      "n": 502,
-      "avg": 5.62,
-      "win": 7.6
-     },
-     "all": {
-      "n": 49695,
-      "avg": 4.43,
-      "win": 13.9
-     },
-     "delta": 1.19,
-     "est": 5.92,
-     "sona": {
-      "n": 723,
-      "avg": 3.75,
-      "win": 36.2
+      "n": 1558,
+      "avg": 2.92,
+      "win": 45.3
      }
     }
    ]
@@ -2761,8 +3262,8 @@
    ],
    "land": [
     {
-     "id": "430047",
-     "carry": "DA_Yasuo19",
+     "id": "431015",
+     "carry": "DA_Senna19",
      "has": [
       "DA_Kennen19",
       "DA_Yone19"
@@ -2770,85 +3271,30 @@
      "add": [],
      "board": [
       "DA_Akali_TrueDamage19",
-      "DA_DrMundo19",
+      "DA_Amumu19",
       "DA_Ekko19",
       "DA_Kennen19",
-      "DA_Leona19",
-      "DA_MissFortune19",
       "DA_Senna19",
+      "DA_Xayah19",
       "DA_Yasuo19",
       "DA_Yone19"
      ],
      "on": {
-      "n": 112,
-      "avg": 5.17,
-      "win": 8.9
-     },
-     "all": {
-      "n": 41069,
-      "avg": 4.56,
-      "win": 13.5
-     },
-     "delta": 0.61,
-     "est": 5.24,
-     "sona": {
-      "n": 145,
-      "avg": 3.02,
-      "win": 37.2
-     }
-    },
-    {
-     "id": "430020",
-     "carry": "DA_Draven19",
-     "has": [
-      "DA_Draven19",
-      "DA_Yone19"
-     ],
-     "add": [
-      {
-       "id": "DA_Renekton19",
-       "n": 247,
-       "avg": 5.52,
-       "win": 6.5
-      },
-      {
-       "id": "DA_Kennen19",
-       "n": 113,
-       "avg": 6.0,
-       "win": 4.4
-      },
-      {
-       "id": "DA_Karthus19",
-       "n": 107,
-       "avg": 6.1,
-       "win": 3.7
-      }
-     ],
-     "board": [
-      "DA_Braum19",
-      "DA_Draven19",
-      "DA_Gnar19",
-      "DA_Kaisa19",
-      "DA_Viego19",
-      "DA_Yone19",
-      "DA_Yorick19"
-     ],
-     "on": {
-      "n": 467,
-      "avg": 5.77,
+      "n": 129,
+      "avg": 5.26,
       "win": 5.4
      },
      "all": {
-      "n": 14348,
-      "avg": 4.56,
-      "win": 13.9
+      "n": 67157,
+      "avg": 4.37,
+      "win": 15.8
      },
-     "delta": 1.21,
-     "est": 6.04,
+     "delta": 0.89,
+     "est": 5.42,
      "sona": {
-      "n": 172,
-      "avg": 3.85,
-      "win": 26.2
+      "n": 165,
+      "avg": 3.19,
+      "win": 39.4
      }
     }
    ]
@@ -2874,7 +3320,7 @@
    ],
    "land": [
     {
-     "id": "430037",
+     "id": "431010",
      "carry": "DA_Qiyana19",
      "has": [
       "DA_Evelynn19",
@@ -2883,21 +3329,21 @@
      "add": [
       {
        "id": "DA_Lux19",
-       "n": 1108,
-       "avg": 4.23,
-       "win": 14.9
+       "n": 1645,
+       "avg": 4.0,
+       "win": 18.1
       },
       {
        "id": "DA_DrMundo19",
-       "n": 488,
-       "avg": 3.42,
-       "win": 27.9
+       "n": 1070,
+       "avg": 3.15,
+       "win": 28.4
       },
       {
        "id": "DA_Galio19",
-       "n": 221,
-       "avg": 4.59,
-       "win": 14.0
+       "n": 361,
+       "avg": 4.65,
+       "win": 13.3
       }
      ],
      "board": [
@@ -2910,26 +3356,26 @@
       "DA_Qiyana19"
      ],
      "on": {
-      "n": 1850,
-      "avg": 4.08,
-      "win": 18.1
+      "n": 3128,
+      "avg": 3.8,
+      "win": 20.9
      },
      "all": {
-      "n": 159645,
-      "avg": 4.39,
-      "win": 11.7
+      "n": 402331,
+      "avg": 4.24,
+      "win": 13.0
      },
-     "delta": -0.31,
-     "est": 4.05,
+     "delta": -0.44,
+     "est": 3.71,
      "sona": {
-      "n": 1259,
-      "avg": 1.96,
-      "win": 51.5
+      "n": 2602,
+      "avg": 1.87,
+      "win": 54.5
      }
     },
     {
-     "id": "430053",
-     "carry": "DA_Zeri19",
+     "id": "431031",
+     "carry": "DA_19_Ahri",
      "has": [
       "DA_DrMundo19",
       "DA_Galio19"
@@ -2937,48 +3383,11 @@
      "add": [
       {
        "id": "DA_Kennen19",
-       "n": 203,
-       "avg": 5.54,
-       "win": 11.3
+       "n": 122,
+       "avg": 5.69,
+       "win": 11.5
       }
      ],
-     "board": [
-      "DA_Bard19",
-      "DA_DrMundo19",
-      "DA_Galio19",
-      "DA_Gragas19",
-      "DA_Jax19",
-      "DA_Leona19",
-      "DA_Nunu19",
-      "DA_Vi19",
-      "DA_Zeri19"
-     ],
-     "on": {
-      "n": 435,
-      "avg": 5.33,
-      "win": 12.2
-     },
-     "all": {
-      "n": 183216,
-      "avg": 4.38,
-      "win": 19.9
-     },
-     "delta": 0.95,
-     "est": 5.66,
-     "sona": {
-      "n": 2009,
-      "avg": 2.59,
-      "win": 52.4
-     }
-    },
-    {
-     "id": "430024",
-     "carry": "DA_19_Ahri",
-     "has": [
-      "DA_DrMundo19",
-      "DA_Galio19"
-     ],
-     "add": [],
      "board": [
       "DA_19_Ahri",
       "DA_DrMundo19",
@@ -2991,21 +3400,21 @@
       "DA_Swain19"
      ],
      "on": {
-      "n": 296,
-      "avg": 5.74,
-      "win": 10.1
+      "n": 290,
+      "avg": 5.6,
+      "win": 12.8
      },
      "all": {
-      "n": 26687,
-      "avg": 4.27,
-      "win": 20.3
+      "n": 90441,
+      "avg": 3.71,
+      "win": 24.8
      },
-     "delta": 1.47,
-     "est": 6.1,
+     "delta": 1.89,
+     "est": 6.55,
      "sona": {
-      "n": 2108,
-      "avg": 2.84,
-      "win": 48.2
+      "n": 2737,
+      "avg": 2.59,
+      "win": 51.2
      }
     }
    ]
@@ -3030,7 +3439,64 @@
     "DA_Evelynn19",
     "DA_DrMundo19"
    ],
-   "land": []
+   "land": [
+    {
+     "id": "431049",
+     "carry": "DA_Alune19",
+     "has": [
+      "DA_DrMundo19",
+      "DA_Kayn19"
+     ],
+     "add": [
+      {
+       "id": "DA_Renekton19",
+       "n": 373,
+       "avg": 4.25,
+       "win": 22.0
+      },
+      {
+       "id": "DA_Braum19",
+       "n": 199,
+       "avg": 4.69,
+       "win": 15.1
+      },
+      {
+       "id": "DA_RenataGlasc19",
+       "n": 110,
+       "avg": 4.95,
+       "win": 8.2
+      }
+     ],
+     "board": [
+      "DA_Alune19",
+      "DA_Aphelios19",
+      "DA_DrMundo19",
+      "DA_Ezreal19",
+      "DA_KSante19",
+      "DA_Kayn19",
+      "DA_Leona19",
+      "DA_Sett19",
+      "DA_Yone19"
+     ],
+     "on": {
+      "n": 704,
+      "avg": 4.5,
+      "win": 18.0
+     },
+     "all": {
+      "n": 239757,
+      "avg": 4.02,
+      "win": 14.8
+     },
+     "delta": 0.48,
+     "est": 5.27,
+     "sona": {
+      "n": 2544,
+      "avg": 2.22,
+      "win": 52.9
+     }
+    }
+   ]
   },
   {
    "units": [
@@ -3042,51 +3508,7 @@
    ],
    "land": [
     {
-     "id": "430009",
-     "carry": "DA_Zac19",
-     "has": [
-      "DA_Illaoi19",
-      "DA_Zoe19"
-     ],
-     "add": [
-      {
-       "id": "DA_Bard19",
-       "n": 136,
-       "avg": 4.9,
-       "win": 8.8
-      }
-     ],
-     "board": [
-      "DA_Graves19",
-      "DA_Illaoi19",
-      "DA_Pyke19",
-      "DA_Renekton19",
-      "DA_Taliyah19",
-      "DA_Taric19",
-      "DA_Yuumi19",
-      "DA_Zac19",
-      "DA_Zoe19"
-     ],
-     "on": {
-      "n": 157,
-      "avg": 5.06,
-      "win": 8.3
-     },
-     "all": {
-      "n": 20875,
-      "avg": 4.55,
-      "win": 9.2
-     },
-     "delta": 0.51,
-     "est": 5.1,
-     "sona": {
-      "n": 175,
-      "avg": 2.86,
-      "win": 33.7
-     }
-    },
-    {
-     "id": "430040",
+     "id": "431044",
      "carry": "DA_Xayah19",
      "has": [
       "DA_Illaoi19",
@@ -3095,50 +3517,50 @@
      "add": [
       {
        "id": "DA_Bard19",
-       "n": 1057,
-       "avg": 5.32,
-       "win": 10.1
+       "n": 2036,
+       "avg": 5.2,
+       "win": 11.1
       },
       {
        "id": "DA_Camille19",
-       "n": 158,
-       "avg": 6.37,
-       "win": 3.2
+       "n": 283,
+       "avg": 6.12,
+       "win": 6.0
       },
       {
        "id": "DA_Zoe19",
-       "n": 124,
-       "avg": 6.62,
-       "win": 1.6
+       "n": 239,
+       "avg": 6.31,
+       "win": 1.7
       }
      ],
      "board": [
       "DA_Galio19",
       "DA_Illaoi19",
-      "DA_Janna19",
-      "DA_LeeSin19",
       "DA_Lucian19",
       "DA_Rell19",
+      "DA_Smeech19",
       "DA_Wukong19",
       "DA_Xayah19",
+      "DA_Yone19",
       "DA_Yuumi19"
      ],
      "on": {
-      "n": 1339,
-      "avg": 5.56,
-      "win": 8.5
+      "n": 2558,
+      "avg": 5.41,
+      "win": 9.7
      },
      "all": {
-      "n": 19749,
-      "avg": 5.07,
+      "n": 60807,
+      "avg": 4.91,
       "win": 10.4
      },
-     "delta": 0.49,
+     "delta": 0.5,
      "est": 5.22,
      "sona": {
-      "n": 719,
-      "avg": 2.9,
-      "win": 41.4
+      "n": 1595,
+      "avg": 2.62,
+      "win": 46.4
      }
     }
    ]
@@ -3153,7 +3575,7 @@
    ],
    "land": [
     {
-     "id": "430037",
+     "id": "431010",
      "carry": "DA_Qiyana19",
      "has": [
       "DA_KSante19",
@@ -3162,21 +3584,21 @@
      "add": [
       {
        "id": "DA_19_Ahri",
-       "n": 1012,
-       "avg": 4.28,
-       "win": 15.2
+       "n": 1589,
+       "avg": 4.15,
+       "win": 16.7
       },
       {
        "id": "DA_Elise19",
-       "n": 509,
-       "avg": 5.44,
-       "win": 5.5
+       "n": 745,
+       "avg": 5.33,
+       "win": 8.2
       },
       {
        "id": "DA_Karthus19",
-       "n": 278,
-       "avg": 5.94,
-       "win": 4.7
+       "n": 406,
+       "avg": 5.58,
+       "win": 4.9
       }
      ],
      "board": [
@@ -3189,25 +3611,25 @@
       "DA_Qiyana19"
      ],
      "on": {
-      "n": 1799,
-      "avg": 4.87,
-      "win": 10.8
+      "n": 2740,
+      "avg": 4.68,
+      "win": 12.6
      },
      "all": {
-      "n": 145943,
-      "avg": 4.31,
-      "win": 12.5
+      "n": 310257,
+      "avg": 4.13,
+      "win": 13.8
      },
-     "delta": 0.56,
-     "est": 4.92,
+     "delta": 0.55,
+     "est": 4.7,
      "sona": {
-      "n": 1291,
-      "avg": 2.36,
-      "win": 46.4
+      "n": 2269,
+      "avg": 2.26,
+      "win": 50.2
      }
     },
     {
-     "id": "430001",
+     "id": "431011",
      "carry": "DA_19_Ahri",
      "has": [
       "DA_19_Ahri",
@@ -3215,22 +3637,78 @@
      ],
      "add": [
       {
-       "id": "DA_Elise19",
-       "n": 1040,
-       "avg": 5.49,
-       "win": 6.9
+       "id": "DA_Qiyana19",
+       "n": 1589,
+       "avg": 4.15,
+       "win": 16.7
       },
       {
-       "id": "DA_Qiyana19",
-       "n": 1013,
-       "avg": 4.29,
-       "win": 15.2
+       "id": "DA_Elise19",
+       "n": 1405,
+       "avg": 5.6,
+       "win": 7.3
       },
       {
        "id": "DA_Karthus19",
-       "n": 757,
-       "avg": 5.45,
-       "win": 6.7
+       "n": 981,
+       "avg": 5.4,
+       "win": 7.5
+      }
+     ],
+     "board": [
+      "DA_19_Ahri",
+      "DA_Galio19",
+      "DA_Garen19",
+      "DA_Illaoi19",
+      "DA_KSante19",
+      "DA_Leona19",
+      "DA_Lucian19",
+      "DA_Smeech19",
+      "DA_Yuumi19"
+     ],
+     "on": {
+      "n": 3975,
+      "avg": 4.97,
+      "win": 11.1
+     },
+     "all": {
+      "n": 628784,
+      "avg": 4.4,
+      "win": 14.5
+     },
+     "delta": 0.57,
+     "est": 5.01,
+     "sona": {
+      "n": 8999,
+      "avg": 2.42,
+      "win": 53.2
+     }
+    },
+    {
+     "id": "431009",
+     "carry": "DA_19_Ahri",
+     "has": [
+      "DA_19_Ahri",
+      "DA_KSante19"
+     ],
+     "add": [
+      {
+       "id": "DA_Qiyana19",
+       "n": 1589,
+       "avg": 4.15,
+       "win": 16.7
+      },
+      {
+       "id": "DA_Elise19",
+       "n": 1405,
+       "avg": 5.6,
+       "win": 7.3
+      },
+      {
+       "id": "DA_Karthus19",
+       "n": 981,
+       "avg": 5.4,
+       "win": 7.5
       }
      ],
      "board": [
@@ -3244,25 +3722,25 @@
       "DA_Yone19"
      ],
      "on": {
-      "n": 2810,
-      "avg": 5.05,
-      "win": 9.9
+      "n": 3975,
+      "avg": 4.97,
+      "win": 11.1
      },
      "all": {
-      "n": 395375,
-      "avg": 4.36,
-      "win": 12.8
+      "n": 628795,
+      "avg": 4.4,
+      "win": 14.5
      },
-     "delta": 0.69,
-     "est": 5.15,
+     "delta": 0.57,
+     "est": 5.17,
      "sona": {
-      "n": 6327,
-      "avg": 2.61,
-      "win": 48.9
+      "n": 8999,
+      "avg": 2.42,
+      "win": 53.2
      }
     },
     {
-     "id": "430024",
+     "id": "431031",
      "carry": "DA_19_Ahri",
      "has": [
       "DA_19_Ahri",
@@ -3270,22 +3748,22 @@
      ],
      "add": [
       {
-       "id": "DA_Elise19",
-       "n": 1040,
-       "avg": 5.49,
-       "win": 6.9
+       "id": "DA_Qiyana19",
+       "n": 1589,
+       "avg": 4.15,
+       "win": 16.7
       },
       {
-       "id": "DA_Qiyana19",
-       "n": 1013,
-       "avg": 4.29,
-       "win": 15.2
+       "id": "DA_Elise19",
+       "n": 1405,
+       "avg": 5.6,
+       "win": 7.3
       },
       {
        "id": "DA_Karthus19",
-       "n": 757,
-       "avg": 5.45,
-       "win": 6.7
+       "n": 981,
+       "avg": 5.4,
+       "win": 7.5
       }
      ],
      "board": [
@@ -3300,25 +3778,79 @@
       "DA_Swain19"
      ],
      "on": {
-      "n": 2810,
-      "avg": 5.05,
-      "win": 9.9
+      "n": 3975,
+      "avg": 4.97,
+      "win": 11.1
      },
      "all": {
-      "n": 395370,
-      "avg": 4.36,
-      "win": 12.8
+      "n": 628780,
+      "avg": 4.4,
+      "win": 14.5
      },
-     "delta": 0.69,
-     "est": 5.32,
+     "delta": 0.57,
+     "est": 5.23,
      "sona": {
-      "n": 6327,
-      "avg": 2.61,
-      "win": 48.9
+      "n": 8998,
+      "avg": 2.42,
+      "win": 53.2
      }
     },
     {
-     "id": "430017",
+     "id": "431058",
+     "carry": "DA_19_Ahri",
+     "has": [
+      "DA_19_Ahri",
+      "DA_KSante19"
+     ],
+     "add": [
+      {
+       "id": "DA_Qiyana19",
+       "n": 1589,
+       "avg": 4.15,
+       "win": 16.7
+      },
+      {
+       "id": "DA_Elise19",
+       "n": 1405,
+       "avg": 5.6,
+       "win": 7.3
+      },
+      {
+       "id": "DA_Karthus19",
+       "n": 981,
+       "avg": 5.4,
+       "win": 7.5
+      }
+     ],
+     "board": [
+      "DA_19_Ahri",
+      "DA_BaronNashor19",
+      "DA_BaronNashor19",
+      "DA_DrMundo19",
+      "DA_Garen19",
+      "DA_KSante19",
+      "DA_Leona19"
+     ],
+     "on": {
+      "n": 3975,
+      "avg": 4.97,
+      "win": 11.1
+     },
+     "all": {
+      "n": 628817,
+      "avg": 4.4,
+      "win": 14.5
+     },
+     "delta": 0.57,
+     "est": 5.39,
+     "sona": {
+      "n": 8997,
+      "avg": 2.42,
+      "win": 53.2
+     }
+    },
+    {
+     "id": "431023",
      "carry": null,
      "has": [
       "DA_Elise19",
@@ -3327,21 +3859,21 @@
      "add": [
       {
        "id": "DA_19_Ahri",
-       "n": 1040,
-       "avg": 5.49,
-       "win": 6.9
+       "n": 1405,
+       "avg": 5.6,
+       "win": 7.3
       },
       {
        "id": "DA_Qiyana19",
-       "n": 508,
-       "avg": 5.45,
-       "win": 5.3
+       "n": 745,
+       "avg": 5.33,
+       "win": 8.2
       },
       {
        "id": "DA_Karthus19",
-       "n": 366,
-       "avg": 6.37,
-       "win": 3.3
+       "n": 522,
+       "avg": 6.14,
+       "win": 3.6
       }
      ],
      "board": [
@@ -3355,41 +3887,24 @@
       "DA_Tibbers19"
      ],
      "on": {
-      "n": 1914,
-      "avg": 5.65,
-      "win": 5.8
+      "n": 2672,
+      "avg": 5.63,
+      "win": 6.8
      },
      "all": {
-      "n": 22192,
-      "avg": 4.76,
-      "win": 7.8
+      "n": 67639,
+      "avg": 4.55,
+      "win": 11.6
      },
-     "delta": 0.89,
-     "est": 5.53,
+     "delta": 1.08,
+     "est": 5.83,
      "sona": {
-      "n": 846,
-      "avg": 3.83,
-      "win": 28.6
+      "n": 1367,
+      "avg": 3.57,
+      "win": 33.4
      }
     }
    ]
   }
- ],
- "overall": {
-  "all": {
-   "n": 130134,
-   "avg": 4.64,
-   "win": 19.2
-  },
-  "sona": {
-   "n": 49670,
-   "avg": 3.04,
-   "win": 41.0
-  },
-  "none": {
-   "n": 80464,
-   "avg": 5.63,
-   "win": 5.8
-  }
- }
+ ]
 }

@@ -19,6 +19,10 @@ def chrome():
     sys.exit('measure: Chrome not found (set CHROME)')
 
 
+class Server(http.server.ThreadingHTTPServer):
+    request_queue_size = 256  # the default 5 refuses connections when a page asks for hundreds of icons at once: false "not loaded" errors
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -36,7 +40,7 @@ def run(url, w, h):
 
 def main():
     site = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=site))
+    srv = Server(('127.0.0.1', 0), functools.partial(Quiet, directory=site))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     failed = False
     try:

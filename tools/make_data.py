@@ -21,53 +21,53 @@ def strip(s): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s or '')).strip(
 
 # hand-written notes per comp (style, plan, when to quit). Stats come from data; the carry is in comps.json.
 META = {
- '430010': dict(title='ボディーガード ジャックス', style='reroll6', key=['DA_TradeSector'],
-   plan=[('ステージ2', 'ジャックス・ナサス・リリア・セラフィーン(ステージ2のドラフトまでに4回リロールで解放)で耐え、2枚目以降は売らずに残す。ジャックスにブラッドサースター・巨人の誓い・ショウジンを先に作る(回復が無いのでブラッドサースターを早めに)。'), ('3-2〜', '3-2でLv6にして止め、50ゴールドを超えた分でロール。ジャックス・ナサス・リリア・ケネンを★3に。ナサスはボディーガードで硬いので、体力の増えるタンク用(ワーモグ・スピリット ビサージュ・クラウンガード)。ジャックスは最初に狙われない端に置く。'), ('5-1〜', '★3がそろったらLv7でレオナ・カ・サンテ、5-5でLv8にしてヴァイを足す(EDMが2つでジャックスのスキルが強くなる)。セラフィーンに魔法アイテム(モレロ・ショウジン・ヴォイド)。ゴールドが余れば、Lv9で強い5コストを足していく。')],
-   quit='ジャックスが★3にならない時は、ロールを止めてLv8に上げ、ガレン・レオナで前を固めて4位を取りにいく。'),
- '430015': dict(title='ビーチポップ アッシュ', style='reroll6', key=['DA_19_OceanSongCrown'],
-   plan=[('ステージ2', 'アニー・アッシュ・タリック・ジグス(コブコ)。「ビーチポップ」の駒(序盤はタリック)にアイテム2個でアッシュを解放し、アッシュに物理アイテム(デスブレード・インフィニティ エッジ・ラスト ウィスパー)を先に作る。'), ('3-1〜', '3-1でLv5、3-2でLv6にして止め、50ゴールドを超えた分でロール。アッシュ・アニー・ルルを★3にし、続けてタリック・ジグスも★3に。ルルは「ハイパーポップ」を発動したままスキル10回で解放(出るまでコブコを置く)。タリック★3を待ってLv6に留まらない。アニーが被ったら諦めてよい(アッシュ・ルルはほぼ被らない)。'), ('5-1〜', '★3がそろったらLv7でザック、6-1でLv8にしてヨリックを足す。アニー・タリック・ザックにタンク用、ルルにマナ(ブルーバフ・アークエンジェル・ショウジン)。スレイヤーに後ろから狙われると弱い。')],
-   quit='ハイパーポップ ジグスとルル・ジグスを取り合う。同じ駒を狙う人が2人以上いたら、ロールを止めてLv7〜8に上げ、ザック・ヨリックで盤面を固める。'),
- '430008': dict(title='Pentakill ケイル', style='fast8', key=['DA_Pentakill19_GatheringStorm', 'DA_Swiftstriker19_DeathByAThousandCuts'],
-   plan=[('ステージ2', 'ナー・カーサス・オラフ(アニーかタリック)で耐える。カーサスにケイル用のアイテム(グインソー・ジュエル・ストライカー)を仮置き。'), ('ステージ3', '3-2でLv6、3-5でLv7。カミール・スウェイン・ガリオを足し、Pentakillか早業の駒を4種類そろえてケイルを解放し、アイテムを移す。負けていれば早めに解放、勝っていればLv8まで貯める。'), ('4-2〜', 'Lv8でロールし、ケイル・メル・ロックを★2に。メルに魔法アイテム、ヨリック・スウェイン・ガリオにタンク用。5-3でLv9にしてスミーチ(特性9つで解放)。')],
-   quit='ケイルが解放できない時は、オラフ・ヨリックを残してジャガーノート ヴェインへ。'),
- '430000': dict(title='クラシック ジン', style='fast8', key=['DA_Classical19_CombatAugment', 'DA_19_VirtuososCrown'],
-   plan=[('ステージ2', '2-1でクラシックが2体以上いる時に向かう。ナサス・カタリナ・レナータで耐え、サミーラを解放(「クラシック」「反逆者」「トリックショット」の駒にアイテム2個)。サミーラにジン用の物理アイテム、レナータにメル用の魔法アイテムを先に持たせる。'), ('ステージ3', '3-2でLv6、3-6でLv7。カ・サンテ・ガリオ・ルシアンを足し、ゴールドは50以上を保つ。'), ('4-2', 'Lv8にしてロールし、ジン★2とメルを探す。見つけたらアイテムを移す。スレッシュ(魅了275秒)は4-2までに解放しないと出ない。ブラッドミアはLv8で前2列に1体だけ置くと解放。Lv8で詰まると勝てない。')],
-   quit='ジンを集める人が2人以上いたら(いちばん選ばれる構成の1つ)、メル・ガリオを残してメルを主力にする。'),
- '430037': dict(title='反逆者 キヤナ', style='reroll6', key=['DA_19_RenegadeCrown', 'DA_Renegade19_HighRolling'],
+ '431010': dict(title='反逆者 キヤナ', style='reroll6', key=['DA_19_RenegadeCrown', 'DA_Renegade19_HighRolling'],
    plan=[('ステージ2', 'キヤナ・ケネン・エコーに、イブリン・リリア・グラガスを混ぜて耐える。イブリンは「K/DA」か「反逆者」3種類で解放。キヤナに物理アイテム(ナイト エッジ・ハンド オブ ジャスティス)、エコーかグラガスにタンク用を先に作る。'), ('3-1〜', '3-2でLv6にして止め、50ゴールドを超えた分でロール。キヤナを★3にしたあと、イブリン・グラガスも★3に。ステージ3で大負けしているのに利子を守って回さないのはやめる。'), ('4-5〜', 'Lv7、5-6でLv8。オーロラ・グレイブスを足す(カ・サンテはLv6から)。イブリンに魔法アイテム(ナッシャー トゥース・ラバドン・ストライカー)、グラガスにタンク用。')],
    quit='キヤナが★3にならない時は、ロールを止めてLv8に上げ、グレイブスに物理アイテムを移す。'),
- '430044': dict(title='ロック オーロラ', style='fast8', key=['DA_DemonVision19_RockAllNite', 'DA_19_DemonVisionCrown'],
-   plan=[('ステージ2', 'アニー・ナー・カーサス・オラフ、次にガリオ・タリック・ゾーイ。ゾーイにオーロラ用の魔法アイテム(ジュエル・ショウジン・ストライカー)、ガリオにプロテクターの誓いを持たせる。'), ('ステージ3', '3-2でLv6、3-6でLv7。バード・ガリオ・スウェイン・メルで耐える。Lv7でアリスターを解放(キャスターかマークスマンにチェイン ベスト。PvEラウンドで済ませてよい。ナーは数に入らない)。Lv7になったら85ゴールド以上で戦闘を終えてパイクも解放する。'), ('4-2', 'Lv8にしてロールし、オーロラ★2とロックを探す。ゾーイの魔法アイテムはオーロラへ。パイクにはブラッドサースター・ナイト エッジ・ステラックの篭手。ロックが後ろへ飛び、オーロラと削った敵をパイクが仕留める。'), ('終盤', '6-1でLv9。')],
-   quit='オーロラを集める人が多い時は、メルに魔法アイテムを移してメルを主力にする。'),
- '430002': dict(title='ジャガーノート ヴェイン', style='fast8', key=['DA_DemonVision19_RockAllNite', 'DA_Pentakill19_GatheringStorm'],
+ '431022': dict(title='ILLBEATS ドレイヴン', style='reroll7', key=['DA_19_IllBeatsCrown'],
+   plan=[('ステージ2', 'ナー・オラフ・ブラウム・ドレイヴンで耐える。剣が多ければドレイヴン(インフィニティ エッジ・ショウジン)、弓が多ければナーに仮置きしてカイ＝サ(グインソー・クラーケン)から作る。アイテムは2人に分けず、先に★2になった方へ。'), ('ステージ3', '3-1でLv5、3-2でLv6、3-6でLv7。イラオイ・スウェインで前を固め、ILLBEATSを3体に。Lv7で止め、50ゴールドを超えた分でロールしてドレイヴン・カイ＝サ・ブラウムを★3に。ブラウムにタンク用(長く耐えるほどカイ＝サが伸びる)。Lv7でヴェインを解放(赤い帯)。'), ('6-1〜', '★3がそろったらLv8にしてツイステッド・フェイトを足し、トリックショットを4体にする。')],
+   quit='カイ＝サかドレイヴンを狙う人が多い時は、ロールを止めてLv8に上げ、ジャガーノート ヴェインへ(ナーのグインソーをヴェインに移せる)。'),
+ '431005': dict(title='ボディーガード ジャックス', style='reroll6', key=['DA_TradeSector'],
+   plan=[('ステージ2', 'ジャックス・ナサス・リリア・セラフィーン(ステージ2のドラフトまでに4回リロールで解放)で耐え、2枚目以降は売らずに残す。ジャックスにブラッドサースター・巨人の誓い・ショウジンを先に作る(回復が無いのでブラッドサースターを早めに)。'), ('3-2〜', '3-2でLv6にして止め、50ゴールドを超えた分でロール。ジャックス・ナサス・リリア・ケネンを★3に。ナサスはボディーガードで硬いので、体力の増えるタンク用(ワーモグ・スピリット ビサージュ・クラウンガード)。ジャックスは最初に狙われない端に置く。'), ('5-1〜', '★3がそろったらLv7でレオナ・カ・サンテ、5-5でLv8にしてヴァイを足す(EDMが2つでジャックスのスキルが強くなる)。セラフィーンに魔法アイテム(モレロ・ショウジン・ヴォイド)。ゴールドが余れば、Lv9で強い5コストを足していく。')],
+   quit='ジャックスが★3にならない時は、ロールを止めてLv8に上げ、ガレン・レオナで前を固めて4位を取りにいく。'),
+ '431000': dict(title='ビーチポップ アッシュ', style='reroll6', key=['DA_19_OceanSongCrown'],
+   plan=[('ステージ2', 'アニー・アッシュ・タリック・ジグス(コブコ)。「ビーチポップ」の駒(序盤はタリック)にアイテム2個でアッシュを解放し、アッシュに物理アイテム(デスブレード・インフィニティ エッジ・ラスト ウィスパー)を先に作る。'), ('3-1〜', '3-1でLv5、3-2でLv6にして止め、50ゴールドを超えた分でロール。アッシュ・アニー・ルルを★3にし、続けてタリック・ジグスも★3に。ルルは「ハイパーポップ」を発動したままスキル10回で解放(出るまでコブコを置く)。タリック★3を待ってLv6に留まらない。アニーが被ったら諦めてよい(アッシュ・ルルはほぼ被らない)。'), ('5-1〜', '★3がそろったらLv7でザック、6-1でLv8にしてヨリックを足す。アニー・タリック・ザックにタンク用、ルルにマナ(ブルーバフ・アークエンジェル・ショウジン)。スレイヤーに後ろから狙われると弱い。')],
+   quit='ハイパーポップ ジグスとルル・ジグスを取り合う。同じ駒を狙う人が2人以上いたら、ロールを止めてLv7〜8に上げ、ザック・ヨリックで盤面を固める。'),
+ '431007': dict(title='Pentakill ケイル', style='fast8', key=['DA_Pentakill19_GatheringStorm', 'DA_Swiftstriker19_DeathByAThousandCuts'],
+   plan=[('ステージ2', 'ナー・カーサス・オラフ(アニーかタリック)で耐える。カーサスにケイル用のアイテム(グインソー・ジュエル・ストライカー)を仮置き。'), ('ステージ3', '3-2でLv6、3-5でLv7。カミール・スウェイン・ガリオを足し、Pentakillか早業の駒を4種類そろえてケイルを解放し、アイテムを移す。負けていれば早めに解放、勝っていればLv8まで貯める。'), ('4-2〜', 'Lv8でロールし、ケイル・メル・ロックを★2に。メルに魔法アイテム、ヨリック・スウェイン・ガリオにタンク用。5-5でLv9にしてスミーチ(特性9つで解放)。')],
+   quit='ケイルが解放できない時は、オラフ・ヨリックを残してジャガーノート ヴェインへ。'),
+ '431001': dict(title='Pentakill モルデカイザー', style='fast9', key=['DA_19_PentakillCrown', 'DA_Pentakill19_GatheringStorm'],
+   plan=[('ステージ2', 'アニー・ナー・カーサス・オラフ、次にヴィエゴ。ナーにグインソー、ヴィエゴにブラッドサースター・ナイト エッジを仮置き。強ければ別の形で勝ってよいが、Pentakillの駒は売らずに残す。'), ('ステージ3', '3-2でLv6、3-5でLv7。Pentakillか早業を4種類でケイルを解放し、グインソーを持たせてステージ3を勝つ。'), ('4-2', 'Lv8でロール。Pentakillの★の合計9(例: ナー・オラフ・カーサス・ヴィエゴ★2とヨリック★1)でモルデカイザーを解放。ヨリック・ガレンにタンク用、メルにモレロ・ヴォイド。その後ナー・ケイルをメル・ガレンに替える(引けなければPentakill 7体のままでよい)。'), ('5-2〜', 'Lv9でモルデカイザー★2が最優先。ニダリー・レルを足す。モルデカイザーは前から3列目(コレオグラファーで、前2列は盾、後ろは火力が増える)。')],
+   quit='モルデカイザー1体に頼るので、勝ちながら入りたい。ステージ4で★の合計9が見えない時は、Lv8のままケイルを主力にする(メル・ヨリック・オラフは共通)。'),
+ '431004': dict(title='クラシック ジン', style='fast8', key=['DA_Classical19_CombatAugment', 'DA_19_VirtuososCrown'],
+   plan=[('ステージ2', '2-1でクラシックが2体以上いる時に向かう。ナサス・カタリナ・レナータで耐え、サミーラを解放(「クラシック」「反逆者」「トリックショット」の駒にアイテム2個)。サミーラにジン用の物理アイテム、レナータにメル用の魔法アイテムを先に持たせる。'), ('ステージ3', '3-2でLv6、3-6でLv7。カ・サンテ・ガリオ・ルシアンを足し、ゴールドは50以上を保つ。'), ('4-2', 'Lv8にしてロールし、ジン★2とメルを探す。見つけたらアイテムを移す。スレッシュ(魅了275秒)は4-2までに解放しないと出ない。ブラッドミアはLv8で前2列に1体だけ置くと解放。Lv8で詰まると勝てない。')],
+   quit='ジンを集める人が2人以上いたら(いちばん選ばれる構成の1つ)、メル・ガリオを残してメルを主力にする。'),
+ '431013': dict(title='ジャガーノート ヴェイン', style='fast8', key=['DA_DemonVision19_RockAllNite', 'DA_Pentakill19_GatheringStorm'],
    plan=[('ステージ2', 'ナー・カーサス・オラフ・タリック(アニーでも)で耐える。ナーにアイテム2個でサミーラを解放し、サミーラにヴェイン用の攻撃速度アイテム(グインソー・クラーケン・ラスト ウィスパー)を仮置き。'), ('ステージ3', '3-2でLv6、3-5でLv7。Lv7でヴェイン・ザックを解放(赤い帯。ザックはPvEラウンドで駒を並べて解放してよい)。グレイブス・ヨリック・ザックを入れ、アイテムをヴェインへ移す。'), ('4-2', '解放済みを確かめてLv8でロール。グレイブス・パイクを★2に(パイクはLv7以上・85ゴールド以上で戦闘を終えると解放)。2体に物理アイテム(グレイブスは耐える装備も)、ヨリック・ザックにタンク用。5-3でLv9。')],
    quit='ヴェインが解放できない時は、グレイブスに物理アイテムを集めて主力にする。'),
- '430004': dict(title='スレイヤー ヴィエゴ', style='reroll7', key=['DA_19_MosherCrown', 'DA_Cloning'],
-   plan=[('ステージ2', 'カミール・カタリナ・ケイン・ヴィエゴ、2-5のLv5でアムム。ヴィエゴに物理アイテム(インフィニティ エッジ・ハンド オブ ジャスティス)を早めに持たせる(8キルかアシストごとに剣が1本ずっと増えるので、早いほど伸びる)。'), ('ステージ3', '3-2でLv6、3-6でLv7。ブライアーを足す。Lv7で止め、50ゴールドを超えた分でロールしてヴィエゴ・ブライアー・アムムを★3に。「True Damage」か「スレイヤー」の★の合計6でヤスオを解放し、ヨネと合わせてスレイヤー6体にする。'), ('★3の後', 'ブライアーにもブラッドサースター・ステラックの篭手・巨人の誓いをそろえる(前で回復しながら戦う)。アムムにタンク用。6-1でLv8にしてガレンを足す。敵の回復阻害と、硬い前衛に時間をかけられるのが苦手。')],
-   quit='同じ3コストを狙う人が多く4-2で★3が見えない時は、ロールを止めてLv8に上げ、ヨネ・ヤスオ・ガレンで盤面を固める。'),
  # --- conditional comps: high 1st-place rate, few games or a middling average; 'cond' = what must line up (shown in the flowchart) ---
- '430012': dict(title='ハイパーポップ ジグス', style='reroll6', key=['DA_Glitterbomb19_RerollExe'],
+ '431032': dict(title='グォ・フォン ザヤ', style='fast9', key=['DA_Augment19_Manager_StakeholderMeeting'],
+   early_note='序盤は決まった形が無い。ナー・カーサス・オラフ・タリックや、エズリアル・ガリオ・カ・サンテ・ルシアン・セトでHPを残し、ザヤを早めに置く。',
+   plan=[('ステージ3', 'ザヤ以外のグォ・フォンは解放で手に入る。3-5ごろまでにザヤを1体引けて状況が良ければ向かう。3-2でLv6、3-5でLv7。ザヤを置いたら物理アイテム(インフィニティ エッジ・ラスト ウィスパー・ショウジン)を持たせる。'), ('4-2', 'Lv8。3-5のLv7からザヤを置いたまま条件を満たし、4-2までにウーコン・リー・シン・ジャンナを解放(上の赤い帯)。ロールは少なくし、ゴールドを貯める。'), ('5-2', 'Lv9にしてロールし、ミス・フォーチュン・アルーン(「Heartsteel」か「プロディジー」4種類で解放)・ムンド・レオナを足す。ムンド・ウーコン・レオナにタンク用、ジャンナに魔法アイテム。'), ('終盤', '6-6でLv10にしてアフェリオスを足す。グォ・フォン4体で選ぶ巻物のうちLv11へ向かう方は、負けが続くと危ない(動画では2連敗で脱落)。Lv9で盤面が強い時だけ選ぶ。')],
+   quit='ザヤが4-2までに置けない時は、前衛はそのままでアーリ・メルに魔法アイテムを持たせる。',
+   cond='ザヤを早く置けて、Lv9に届く'),
+ '431015': dict(title='True Damage セナ', style='reroll7', key=['DA_19_TrueDamageCrown', 'DA_TrueDamage19_PainIntoPassion'],
+   plan=[('ステージ2', 'キヤナ・セナ・ケネン(エコー)でTrue Damageを3体。毎回相手を見て、勝てそうならA面、負けそうならB面にする(19.2でB面の負けの罰が軽くなった)。セナにインフィニティ エッジ・ショウジンを先に作る。'), ('ステージ3', '3-2でLv6、3-5でLv7。Lv7で止め、50ゴールドを超えた分でロールしてセナ・アムム・エコーを★3に。アムムにタンク用、隣は空ける(隣に味方がいないと硬い)。アムムが取り合いならエコー★3を前に。換金は100〜200個で早めに取り、駒を増やす。'), ('5-3〜', 'Lv8。Lv7以上でヤスオを解放し、ヨネと足す(ステラック・ハンド オブ ジャスティス)。アクセサリーを320個集めてTrue Damageのアカリを解放し、キヤナと替える(先にK/DAのアカリを解放しない)。ザヤの枠はミス・フォーチュンが出たら優先。')],
+   quit='セナ・アムムを狙う人が多く★3が見えない時は、ロールを止めてLv8に上げ、ヤスオ・ヨネを★2にして固める。',
+   cond='序盤にセナが来て、True Damageが3体そろう'),
+ '431019': dict(title='ハイパーポップ ジグス', style='reroll6', key=['DA_Glitterbomb19_RerollExe'],
    plan=[('ステージ2', '2-1(遅くても2-2)にジグス★2と持たせるアイテム(グインソー)がある時に向かう。コブコ・ルル・セラフィーン・ジグス(トリスターナ)。ステージ2のドラフトまでに4回リロールしてセラフィーンを解放。ジグス★2+アイテム1個でコブコを解放。トリスターナは「ハイパーポップ」発動中に5キルで解放。'), ('3-2〜', 'Lv5で50ゴールドを超えた分のロールを始め、3-5でLv6にしてからが本番(実際の試合ではLv6で一番多く回している)。★3が早いほどハイプが速く貯まるので少し強気に回す(30ゴールドは切らない)。ジグス・コブコ・ルル・トリスターナ・セラフィーンを★3に。ジグスにグインソー・ジュエル・ストライカー、コブコにタンク用、セラフィーンに魔法アイテム。'), ('3-6〜', 'Lv6でスウェイン、4-6でLv7にしてティーモ(ハイプ900で解放。出たらアイテムを移す)、5-3でLv8にしてガレンを足す。')],
    quit='同じ1〜2コストを狙う人が2人以上いたらやめる(ショップの枚数を取り合うため)。',
    cond='序盤にジグス★2とグインソーがそろい、同じ1〜2コストを狙う人が少ない'),
- '430022': dict(title='グォ・フォン ザヤ', style='fast9', key=['DA_Augment19_Manager_StakeholderMeeting'],
-   early_note='序盤は決まった形が無い。ナー・カーサス・オラフ・タリックや、エズリアル・ガリオ・カ・サンテ・ルシアン・セトでHPを残し、ザヤを早めに置く。',
-   plan=[('ステージ3', 'ザヤ以外のグォ・フォンは解放で手に入る。3-5ごろまでにザヤを1体引けて状況が良ければ向かう。3-2でLv6、3-5でLv7。ザヤを置いたら物理アイテム(インフィニティ エッジ・ラスト ウィスパー・ショウジン)を持たせる。'), ('4-2', 'Lv8。3-5のLv7からザヤを置いたまま条件を満たし、4-2までにウーコン・リー・シン・ジャンナを解放(上の赤い帯)。ロールは少なくし、ゴールドを貯める。'), ('5-2', 'Lv9にしてロールし、ミス・フォーチュン・アルーン(「Heartsteel」か「プロディジー」4種類で解放)・ムンド・レオナを足す。ムンド・ウーコン・レオナにタンク用、ジャンナに魔法アイテム。'), ('終盤', '6-5でLv10にしてアフェリオスを足す。グォ・フォン4体で選ぶ巻物のうちLv11へ向かう方は、負けが続くと危ない(動画では2連敗で脱落)。Lv9で盤面が強い時だけ選ぶ。')],
-   quit='ザヤが4-2までに置けない時は、前衛はそのままでアーリ・メルに魔法アイテムを持たせる。',
-   cond='ザヤを早く置けて、Lv9に届く'),
- '430024': dict(title='K/DA アーリ(メル)', style='fast8', key=['DA_BodyguardTraining'],
-   early_note='序盤は決まった形が無い。アニー・ナー・カーサス・オラフや、アッシュ・タリック・ゾーイなどでHPを残す。',
-   plan=[('ステージ3', '3-2でLv6、3-5でLv7。ロッドと涙を集め、アーリ・メル用の魔法アイテムを強い駒に仮置き。ゴールドは50以上を保つ。'), ('4-2', 'Lv8にしてロールし、アーリ★2とメル。前衛はガレン・レオナ・カ・サンテ・ガリオ。アーリにジュエル・ショウジン・ストライカー(マナの装備を)、メルにモレロ・ショウジン・ヴォイド。タンク装備はガレンとレオナのうち★2になった方に集める(ガレンにはステラックが合う)。'), ('終盤', '5-3でLv9。19.1c(12/8)でK/DAとガレンが弱くなった。上位帯では取り合いになりやすい。')],
-   quit='1位は取れるがトップ4は低め。アーリを集める人が2人以上いたら、メルに魔法アイテムを寄せる。',
+ '431011': dict(title='K/DA アーリ(ユーミ)', style='fast8', key=['DA_FlowingTears', 'DA_WandOverflow'],
+   early_note='序盤は決まった形が無い。アニー・ナー・カーサス・オラフや、イラオイ・レネクトン・タリック・ゾーイなどでHPを残す。',
+   plan=[('ステージ3', '3-2でLv6、3-6でLv7。ロッドと涙を集め、アーリ・ユーミ用の魔法アイテムを強い駒に仮置き。イラオイ・ルシアン・ガリオ・カ・サンテは最後まで使うので残す。ゴールドは50以上を保つ。'), ('4-2', 'Lv8にしてロールし、アーリ★2とユーミ。前衛はガレン・レオナ・カ・サンテ・ガリオ。アーリにジュエル・ショウジン・ストライカー、ユーミにモレロ・ショウジン・ヴォイド。タンク装備はガレンとレオナのうち★2になった方に集める(ガレンにはステラックが合う)。'), ('終盤', '5-5でLv9。固有を除く特性9つでスミーチを解放。4連勝できる強さならラカンの解放も狙う。')],
+   quit='いちばん選ばれる構成で、取り合いになりやすい。アーリを集める人が2人以上いたら、ユーミに魔法アイテムを寄せる。',
    cond='ロッド・涙が多く、アーリが早く★2になる'),
- '430047': dict(title='True Damage ヤスオ', style='fast8', key=['DA_19_TrueDamageCrown', 'DA_TrueDamage19_PainIntoPassion'],
-   plan=[('ステージ2', 'ケネン・キヤナ・セナでTrue Damageを3体そろえ、エコーを足す。勝てる盤面ならA面(勝つとアクセサリー)、負けが続くならB面(負けるとアクセサリー。勝つと一部を失う)。セナにインフィニティ エッジ・ショウジンを先に作る。'), ('ステージ3', '3-2でLv6、3-5でLv7。カ・サンテ・アムムで前を固める。Lv7で「True Damage」か「スレイヤー」の★の合計6にしてヤスオを解放し、ヨネも足す。ヤスオに物理アイテム(ナイト エッジ・ステラックの篭手)。'), ('4-2', 'Lv8でロールし、ヤスオ・ヨネを★2に。アクセサリーを320個集めるとTrue Damageのアカリを解放(先にK/DAのアカリを解放しない)。換金の中身は貯めた数で決まるので、次の段階まであと少しなら待つ。'), ('5-5〜', 'Lv9。ミス・フォーチュン・レオナ・ムンドなど強い駒を足す。')],
-   quit='True Damageが3体そろわない、またはHPが減ってB面を続けられない時は、早めに換金し、物理アイテムをクラシック ジンへ回す。',
-   cond='序盤にTrue Damageが3体そろい、アクセサリーを貯められる'),
- '430026': dict(title='ILLBEATS ドレイヴン', style='reroll7', key=['DA_19_IllBeatsCrown'],
-   plan=[('ステージ2', 'ドレイヴン・ブラウム・ナー・オラフ、カイ＝サ。ドレイヴンに物理アイテム(インフィニティ エッジ・ラスト ウィスパー・ショウジン)、ブラウムにタンク用を先に作る。'), ('ステージ3', '3-1でLv5、3-2でLv6、3-6でLv7。Lv7で止め、50ゴールドを超えた分でロールしてドレイヴン・カイ＝サ・ブラウムを★3に。グラガス・ヨリックで前を固める。ブラウムは長く1体で前を支えるので、タンク装備をしっかり持たせる。'), ('5-6〜', '★3がそろったらLv8にしてツイステッド・フェイトを足す。カイ＝サに攻撃速度アイテム(グインソー・クラーケン・ラスト ウィスパー)、ヨリックにタンク用。')],
-   quit='カイ＝サかドレイヴンを狙う人が多い時は、ロールを止めてLv8に上げ、ジャガーノート ヴェインへ。',
-   cond='序盤にドレイヴンとカイ＝サが重なる'),
+ '431025': dict(title='Ionic Spark ジンクス', style='fast9', key=['DA_IonicSpark19_LightUpTheSky', 'DA_IonicSpark19_OurHeartsAligned'],
+   plan=[('ステージ2', 'アニー・エリス・ユナラ(セトかジグス)。アニー★2にアイテム1個でティバーズを解放。ユナラにジンクス用のアイテム(グインソー)を仮置き。お金が増えるオーグメントと相性が良い。'), ('ステージ3', '3-2でLv6、3-5でLv7。ブライアー・ラックス・ティバーズを足す。Ionic Sparkかヒットメーカーの駒にアイテム3個でジンクスを解放し、Ionic Sparkを7体に。'), ('4-2', 'Lv8でロールし、ジンクスとシヴァーナの★2を探す。シヴァーナの硬さが要なので、ガーゴイル・クラウンガード・スピリット ビサージュを先に。グウェン(声援250回で解放)が来るまで、魔法アイテムはオーロラへ。'), ('5-2〜', 'Lv9でミス・フォーチュン・レオナを足す。ムンド・ヌヌが育ったら、オーロラ・エリスと替えてIonic Spark 5体に下げてよい(もらったギフトの強化は残る)。')],
+   quit='同じ構成が自分のほかに2人いたらやめる。HP40以下で4-2を迎えたら無理にLv8へ急がず、Lv7でロールして今の盤面を固める。',
+   cond='序盤にアニーが早く★2になり、エリス・ユナラもそろう'),
 }
 STYLE = {'reroll5': 'リロール(Lv5)', 'reroll6': 'リロール(Lv6)', 'reroll7': 'リロール(Lv7)', 'fast8': 'Lv8を急ぐ', 'fast9': 'Lv9を急ぐ'}
 
@@ -244,11 +244,19 @@ for cid, m in list(META.items()) + [(k, auto_meta(k)) for k in draft if k not in
 
 def comp_title(cid):
     # the name this comp has on its own page, else the one it last had on the sheet, else MetaTFT's
-    return next((c['title'] for c in comps + auto_comps if c['id'] == cid), None) or WAS.get(cid, (None, None))[1] or off_title(cdet[cid]['name_string'])
+    own = {c['id']: c['title'] for c in comps + auto_comps}
+    if cid in own: return own[cid]
+    was = WAS.get(cid, (None, None))[1]
+    title = was if was and was not in own.values() else off_title(cdet[cid]['name_string'])
+    twin = next((c for c in comps + auto_comps if c['title'] == title), None)
+    if twin:  # same name as a comp with a page: add the most expensive unit only this one has (as in auto_meta)
+        only = {u for u in cdet[cid]['units_string'].split(', ') if u in U} - {u['id'] for u in twin['board']}
+        if only: title += ' ' + U[max(only, key=lambda u: (U[u]['cost'], u))]['name']
+    return title
 
 # hero augments: taking one makes that unit a carry and sets the comp. Stats = MetaTFT's own comp for the augment
 # (the largest one, gold+; Emerald+ mostly has under 30 games). 'near' = hand-picked comps of this sheet that share its units.
-HERO = {'DA_Renekton19_HeroAugment': [], 'DA_Kennen19_HeroAugment': ['430037'], 'DA_Olaf19_HeroAugment': ['430002', '430026'],
+HERO = {'DA_Renekton19_HeroAugment': [], 'DA_Kennen19_HeroAugment': ['431010'], 'DA_Olaf19_HeroAugment': ['431013', '431022'],
         'DA_Annie19_HeroAugment': [], 'DA_Elise19_HeroAugment': [], 'DA_Sett19_HeroAugment': [],
         'DA_Lillia19_HeroAugment': []}
 cdet = json.load(open(base + '/mt/comps_data.json', encoding='utf-8'))['results']['data']['cluster_details']
@@ -341,6 +349,8 @@ def ability_text(u):
 # (META 'forms') that a comp still on the sheet no longer has. A comp taken off twice is recorded twice; the page shows the newest.
 RETIRED = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'retired.json')
 ret = json.load(open(RETIRED, encoding='utf-8')) if os.path.exists(RETIRED) else {'comps': []}
+# old id -> new id of the comps still on the sheet after MetaTFT renumbered them
+moved = {old: new for new, old in rules.renumbered().items() if new in META}
 now_boards = {c['id']: [{u['id'] for u in f['board']} for f in c['forms'] or [c]] for c in comps}
 
 def on_sheet(base_id, board):  # 3+ different units = another type, as for FORMS in build_data.py
@@ -351,7 +361,7 @@ def type_entry(c, f):  # a dropped type as a page of its own; its stats are thos
 
 if os.path.exists(out_js):
     prev = json.loads(open(out_js, encoding='utf-8').read().strip()[len('window.TFT='):-1])
-    gone = [c for c in prev.get('comps', []) if c['id'] not in now_boards]
+    gone = [c for c in prev.get('comps', []) if c['id'] not in now_boards and c['id'] not in moved]
     gone += [type_entry(c, f) for c in prev.get('comps', []) if c['id'] in now_boards for f in c['forms'] if not on_sheet(c['id'], f['board'])]
     kept = {(r['comp']['id'], r['asOf']) for r in ret['comps']}  # a rerun after a failed update must not add it again
     gone = [c for c in gone if (c['id'], prev['meta']['days']) not in kept]
@@ -364,14 +374,16 @@ if os.path.exists(out_js):
 def old_plan(c):  # before 2026-12-07 a plan was one string; the page now wants [[stage, text]]
     return [['動き方', c['plan']]] if isinstance(c.get('plan'), str) else c.get('plan', [])
 retired = []
+now_id = {old: new for new, old in rules.renumbered().items()}
 for r in ret['comps']:
     c = r['comp']
-    if c['id'] in now_boards or on_sheet(c.get('typeOf'), c['board']):  # picked again: it is on the sheet, not in the archive
+    if c['id'] in now_boards or c['id'] in moved or on_sheet(c.get('typeOf'), c['board']):  # picked again: it is on the sheet, not in the archive
         continue
-    if any(x['id'] == c['id'] for x in retired):  # taken off more than once: the newest record is shown
+    # taken off more than once, also under the id from before a renumbering: the newest record is shown
+    if any(x['now'] == now_id.get(c['id'], c['id']) for x in retired):
         continue
     retired.append({**c, 'plan': old_plan(c), 'forms': [{**f, **({'plan': old_plan(f)} if 'plan' in f else {})} for f in c.get('forms', [])],
-                    'retired': r['retired'], 'asOf': r['asOf']})
+                    'retired': r['retired'], 'asOf': r['asOf'], 'now': now_id.get(c['id'], c['id'])})
 
 def add_units(x):  # units on an archived page still get hover cards (TFT.units is built from the champion icons)
     if isinstance(x, dict):
@@ -507,7 +519,7 @@ data = {'meta': {'patch': json.load(open(os.path.join(os.path.dirname(os.path.ab
                  'rank': 'エメラルド以上', 'boards': main_total, 'boardsGold': gold['']['places'][0], 'days': days_label,
                  'rule': {'n': rules.MIN_N, 'avg': rules.MAX_AVG, 'win': rules.MIN_WIN, 'pick': rules.OFF_MAX_PICK}},
         'comps': comps, 'autoComps': auto_comps, 'components': components, 'recipes': recipes, 'use': use,
-        'flowAug': flowAug, 'earlyStrong': early_strong, 'heroes': heroes, 'offmeta': offmeta, 'retired': retired, 'special': special, 'specialItems': special_items, 'collab': collab, 'expertS': expert.get('S', []), 'units': units_info, 'traits': traits_info}
+        'flowAug': flowAug, 'earlyStrong': early_strong, 'heroes': heroes, 'renumbered': now_id, 'offmeta': offmeta, 'retired': retired, 'special': special, 'specialItems': special_items, 'collab': collab, 'expertS': expert.get('S', []), 'units': units_info, 'traits': traits_info}
 open(out_js, 'w', encoding='utf-8').write('window.TFT=' + json.dumps(data, ensure_ascii=False) + ';\n')
 open(out_icons, 'w', encoding='utf-8').write('\n'.join(f'{k} {v}' for k, v in sorted(icons)))
 print('comps', len(comps), '+ auto', len(auto_comps), 'icons', len(icons), 'recipes', len(recipes))

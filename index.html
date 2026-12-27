@@ -353,7 +353,7 @@ body[data-theme=game] nav button,body[data-theme=game] .btn{border-color:#6b5426
   <div class="itemside">
     <div class="panel"><div class="h2">素材の組み合わせ<small>金色の枠 = 載せた構成の誰かが使う(右下は使う構成の数)/ 素材を押すと、その行と列が光る</small></div><div class="ig" id="ig"></div></div>
     <div class="panel"><div class="h2">選んだアイテム</div><div id="itip" class="small">表のアイテムを押すと、どの構成の誰に持たせるかが出ます。</div>
-      <div class="h2" style="margin-top:12px">19.1で変わったアイテム<small>2026-12-01 パッチ</small></div><table id="ichg"></table></div>
+      <div class="h2" style="margin-top:12px">19.1・19.2で変わったアイテム<small>12/1・12/15 パッチ</small></div><table id="ichg"></table></div>
   </div>
 </section>
 <section id="levels" hidden>
@@ -399,6 +399,8 @@ const legend=`<span class="legend">枠:<span><i style="background:#6d7889;border
 // C = hand-written comps (used by every tab); D.autoComps = comps added from the data only (comp tab only, tools/rules.py)
 // RT = comps taken off the sheet (tools/retired.json), frozen on their last day; 'r' keeps their ids apart from live comps
 const C=D.comps, RT=(D.retired||[]).map(c=>({...c,id:'r'+c.id})), byId=Object.fromEntries([...C,...D.autoComps,...RT].map(c=>[c.id,c]));
+// ids from before MetaTFT renumbered its comps: guides and the last opened page saved in this browser still use them
+for(const [old,id] of Object.entries(D.renumbered))if(byId[id])byId[old]??=byId[id];
 const carry=c=>c.carry; // hand-picked main damage unit (make_data.py META)
 const m=D.meta;
 let hideTip=()=>{}; // set by the hover-card block at the end; a redrawn page must not keep a card for an element that is gone
@@ -423,7 +425,7 @@ const sel=new Set();
 const itemIc=(it,cls='ic')=>`<span title="${esc(it.name)}">${ic(it.id,cls)}</span>`;
 // what the matching list can show: the sheet, plus the automatic comps and the ones taken off the sheet, which only
 // appear when a pressed emblem or artifact gives them a high 1st-place rate (user, 2026-12-12)
-const EXTRA=[...D.autoComps,...RT.filter(c=>!D.autoComps.some(a=>a.id===c.id.slice(1)))],POOL=[...C,...EXTRA];
+const EXTRA=[...D.autoComps,...RT.filter(c=>!D.autoComps.some(a=>a.id===c.now))],POOL=[...C,...EXTRA];
 const WITH={};for(const [id,rows] of Object.entries(D.special||{})){const k=byId[id]&&!RT.some(r=>r.id===id)?id:'r'+id;if(POOL.some(c=>c.id===k))rows.forEach(([it,n,win])=>(WITH[it]??=[]).push({id:k,n,win}))}
 Object.values(WITH).forEach(a=>a.sort((x,y)=>y.win-x.win));
 const isItem=k=>k==='art'||k==='e';
@@ -431,7 +433,7 @@ const isItem=k=>k==='art'||k==='e';
 const withItem=(it,listed)=>[...new Set([...(WITH[it]||[]).map(x=>x.id),...listed])];
 const winCard=it=>{const a=(WITH[it]||[]).slice(0,6);return a.length?`<div class="ta"><b>持った時の1位率が高い構成</b></div>${a.map(x=>`<div><b class="num">${x.win}%</b> ${esc(byId[x.id].title)}${C.includes(byId[x.id])?'':'<span class="ts">(シート外)</span>'} <span class="ts">${x.n.toLocaleString()}回</span></div>`).join('')}<div class="tx">プラチナ以上・3日分の最終盤面。後半まで残った盤面ほど数字は良く見える</div>`:''};
 // comps by the main unit's damage type; every comp is in exactly one list (check.py)
-const LEAN={ad:['430000','430002','430015','430004','430010','430022','430026','430037','430047'],ap:['430024','430012','430044','430008']};
+const LEAN={ad:['431010','431022','431000','431001','431004','431005','431013','431032','431015','431025'],ap:['431007','431019','431011']};
 // "both": another damage unit on the board uses the other type, so either kind of item finds a holder
 for(const c of EXTRA)LEAN[D.units[c.carry.id].role.startsWith('魔力')?'ap':'ad'].push(c.id);
 LEAN.both=POOL.filter(c=>{const other=LEAN.ad.includes(c.id)?'魔力':'攻撃力';return c.builds.some(b=>{const r=D.units[b.unit.id].role;return b.unit.id!==c.carry.id&&r.startsWith(other)&&!r.includes('タンク')})}).map(c=>c.id);
@@ -506,8 +508,8 @@ document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp">
   +`<div class="tx">各構成の最終盤面での使用例(全ランク)。最後まで残った盤面ほど良く見える${us.length>3?`。ほかに ${esc(us.slice(3).map(u=>u.c.title).join('、'))}`:''}</div>`});
  document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab" title="押すと、そのアーティファクトを使う構成が光る。カーソルを合わせると、構成と持たせる駒が出る">アーティファクトを引いたら<small> カーソルで1位率と構成</small></div><div class="chips arts">${arts.map(({x,us})=>`<button class="chip" data-k="art:${esc(x.id)}" data-c="${withItem(x.id,us.map(u=>u.c.id)).join(',')}" data-p="a:${esc(x.id)}" aria-pressed="false" aria-label="${esc(x.name)}" style="padding:1px">${ic(x.id,'ic sm')}</button>`).join('')}</div></div>`);}
 document.getElementById('fl2').innerHTML=`
- <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ジグス / キヤナ / アッシュ / ジャックス(Lv6)、ドレイヴン / ヴィエゴ(Lv7)</div></div>
- <div class="grp"><div class="lab">レベル系(経験値・後半のロール)</div><div class="chips">${augChips(fa.fast,styleOf(['fast8','fast9']))}</div><div class="to">→ <b>Lv8・9を急ぐ</b>: ジン、オーロラ、ヴェイン、ケイル、アーリ、ヤスオ(Lv8)、ザヤ(Lv9)</div></div>
+ <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ジグス / キヤナ / アッシュ / ジャックス(Lv6)、ドレイヴン / セナ(Lv7)</div></div>
+ <div class="grp"><div class="lab">レベル系(経験値・後半のロール)</div><div class="chips">${augChips(fa.fast,styleOf(['fast8','fast9']))}</div><div class="to">→ <b>Lv8・9を急ぐ</b>: ジン、ヴェイン、ケイル、アーリ(Lv8)、モルデカイザー、ザヤ、ジンクス(Lv9)</div></div>
  <div class="grp"><div class="lab">これが出たら行き先がほぼ決まる</div><div class="chips">${Object.values(C.reduce((o,c)=>{c.augs.forEach(a=>{(o[a.id]??={a,cs:[]}).cs.push(c.id)});return o},{})).sort(byRank(o=>o.a)).map(({a,cs})=>augChip(a,cs)).join('')}</div></div>
  <div class="grp"><div class="lab" title="ヒーローオーグメント: 取るとその駒が1体もらえて主力になる。そのLvでリロールし、駒を★3にする。平均順位はMetaTFTのその専用構成(ゴールド以上)">ヒーロー(その駒が主力)<small class="small"> Lv・平均・★3にする駒。点線=カンペに近い構成なし</small></div><div class="hero">${[...D.heroes].sort(byRank(h=>h)).map(h=>`<div>${heroChip(h)}<span class="small">Lv${h.lv} <b class="num">${h.gold.avg.toFixed(2)}</b></span>${h.units.slice(1).map(u=>`<span data-u="${esc(u.id)}" class="k${u.cost}" aria-label="${esc(u.name)}">${ic(u.id,'ic xs')}</span>`).join('')}</div>`).join('')}</div></div>
 `;
@@ -526,7 +528,7 @@ document.getElementById('fl3').innerHTML=`
  <div class="grp"><div class="lab">紋章が出るオーグメント</div><div class="chips">${augChips(fa.emblem,[])}</div><div class="to">→ 出た紋章を下の「持っている紋章」で押す</div></div>
  <div class="grp"><div class="lab">持っている紋章<small> カーソルで1位率</small></div><div class="chips">${Object.entries(emb).map(([id,cs])=>chip('e:'+id,id,embName[id],withItem(id,cs),'ic',true).replace('<button','<button data-p="e:'+esc(id)+'"')).join('')}</div></div>
  <div class="grp"><div class="lab">HPと連勝・連敗</div><div class="chips">${chip('h:win','','連勝・HP70以上',styleOf(['fast9']))}${chip('h:mid','','HP40〜70',styleOf(['fast8']))}${chip('h:low','','連敗・HP40以下',SAFE)}</div>
- <div class="to">連勝中: Lv9のザヤも狙える。<br>HP40以下: 4-1か4-2でロールし、4位以内が取りやすい構成(${SAFE.map(id=>esc(carry(byId[id]).name)).join('・')})へ。<br>リロールに行くかは3-2までに決める。</div></div>
+ <div class="to">連勝中: Lv9のモルデカイザー・ザヤ・ジンクスも狙える。<br>HP40以下: 4-1か4-2でロールし、4位以内が取りやすい構成(${SAFE.map(id=>esc(carry(byId[id]).name)).join('・')})へ。<br>リロールに行くかは3-2までに決める。</div></div>
  <div class="grp"><div class="lab">解放(解)が必要な主力</div><div class="to">駒にカーソルを合わせると解放の条件が出る</div><div class="ulist">${C.flatMap(c=>c.board.filter(u=>u.unlock&&(u.id===carry(c)?.id||u.cost>=4))).filter((u,i,a)=>a.findIndex(v=>v.id===u.id)===i).map(u=>unit(u)).join('')}</div></div>`;
 // conditional comps: high 1st-place rate when their condition lines up (cond is hand-written in make_data.py)
 document.getElementById('rank').insertAdjacentHTML('beforebegin',`<div class="grp cgrp"><div class="lab" title="平均順位は真ん中だが、1位率が高い構成。条件に当てはまったら押す">条件がそろえば1位を狙える<small> 当てはまったら押す</small></div>${C.filter(c=>c.cond).sort((a,b)=>b.stats.win-a.stats.win).map(c=>`<button class="chip cond" data-k="cd:${c.id}" data-c="${c.id}" aria-pressed="false" title="${esc(c.cond)}">${ic(carry(c).id,'ic sm')}<span><b>${esc(c.title)}</b> <em>1位${c.stats.win}%</em><br><small>${esc(c.cond)}</small></span></button>`).join('')}</div>`);
@@ -638,7 +640,7 @@ clist.innerHTML='<div class="cbtns">'+CS.map((c,i)=>`<button data-id="${c.id}"${
  <div class="olist" data-ol="o">${TFT.offmeta.length?'<div class="os">数が少なくぶれやすい</div>':'<div class="small">今は無い</div>'}${TFT.offmeta.map(o=>`<div class="orow"><b>${esc(o.title)}</b><div class="os" title="エメラルド以上の平均・1位率・試合数 / G=ゴールド以上の平均">平均${o.stats.avg.toFixed(2)}・1位${Math.round(o.stats.win)}%・${o.stats.n}試合・G${o.statsGold.avg.toFixed(2)}</div><div class="ob">${o.board.map(u=>unit(u,false)).join('')}</div></div>`).join('')}</div>
  <div class="olist" data-ol="r" hidden>${RT.map(c=>`<button type="button" class="rrow" data-id="${esc(c.id)}">${unit(carry(c),false)}<b>${esc(c.title)}</b><small>${esc(c.retired)}に外した・当時の平均 <span class="num">${c.stats.avg.toFixed(2)}</span></small></button>`).join('')||'<div class="small">まだ無い。選び直しで外れた構成がここに残る。</div>'}</div></div>`;
 const setOv=k=>{clist.querySelectorAll('[data-ov]').forEach(b=>b.setAttribute('aria-selected',b.dataset.ov===k));clist.querySelectorAll('[data-ol]').forEach(l=>l.hidden=l.dataset.ol!==k)};
-let cur=CS[0].id;try{const v=localStorage.getItem('tft-comp');if(byId[v])cur=v}catch(e){}
+let cur=CS[0].id;try{const v=localStorage.getItem('tft-comp');if(byId[v])cur=byId[v].id}catch(e){}
 function openComp(id){hideTip();cur=id;if(id[0]==='r')setOv('r');cpage.innerHTML=compPage(byId[id]);clist.querySelectorAll('button').forEach(b=>{b.setAttribute('aria-current',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest'})});try{localStorage.setItem('tft-comp',id)}catch(e){}fitPage()}
 async function copyText(t){
  try{await navigator.clipboard.writeText(t);return true}catch(e){}
@@ -665,7 +667,7 @@ IG.addEventListener('click',e=>{const d=e.target.closest('[data-r],[data-i]');if
  const id=d.dataset.i;if(!id)return;
  const rows=C.flatMap(c=>c.builds.filter(b=>b.items.some(i=>i.id===id)).map(b=>`<div>${ic(b.unit.id,'ic sm')} <b>${esc(b.unit.name)}</b>(${esc(c.title)})</div>`));
  document.getElementById('itip').innerHTML=`<div style="margin-bottom:6px" title="${esc(itemName(id))}">${ic(id)}</div>${rows.length?rows.join(''):'どの構成の主力も持っていません。'}`});
-const chg=[['DA_BlueBuff','マナ回復5→6、戦闘開始時にマナ10。「全ソースの攻撃力・魔力増加」の効果を削除(基本の攻撃力・魔力は残る)'],['DA_Deathblade','攻撃力55→60%。ダメージ増加を削除し「全ソースの攻撃力+15%」'],['DA_RabadonsDeathcap','魔力55→60%。ダメージ増加を削除し「全ソースの魔力+15%」'],['DA_SpearOfShojin','攻撃力・魔力15→18%'],['DA_Bloodthirster','攻撃力・魔力18→15%、シールドは最大体力30→25%、発動後に吸血+15%'],['DA_Crownguard','体力100→150、魔力20→10、回復・シールド量+20%'],['DA_TitansResolve','最大スタック時のダメージ増加10%を削除し、体力+15%'],['DA_IonicSpark','体力250→350']];
+const chg=[['DA_BlueBuff','マナ回復5→6、戦闘開始時にマナ10。「全ソースの攻撃力・魔力増加」の効果を削除(基本の攻撃力・魔力は残る)'],['DA_Deathblade','攻撃力55→60%。ダメージ増加を削除し「全ソースの攻撃力+15%」'],['DA_RabadonsDeathcap','魔力55→60%。ダメージ増加を削除し「全ソースの魔力+15%」'],['DA_SpearOfShojin','攻撃力・魔力15→18%'],['DA_Bloodthirster','攻撃力・魔力18→15%、シールドは最大体力30→25%、発動後に吸血+15%'],['DA_Crownguard','体力100→150、魔力20→10、回復・シールド量+20%'],['DA_TitansResolve','最大スタック時のダメージ増加10%を削除し、体力+15%'],['DA_IonicSpark','体力250→350'],['DA_NashorsTooth','19.2: 攻撃速度10→15%'],['DA_AdaptiveHelm','19.2: 物理・魔法防御の増加30→35'],['DA_DragonsClaw','19.2: 最大体力の割合6→9%'],['DA_SteadfastHeart','19.2: 体力250→300']];
 document.getElementById('ichg').innerHTML=chg.map(([a,b])=>`<tr><td style="width:40px">${ic(a)}</td><td style="vertical-align:middle">${esc(b)}</td></tr>`).join('');
 
 /* ---------- ④ levels ---------- */
@@ -687,7 +689,7 @@ document.getElementById('econ').innerHTML=`
  <li>ステージ2・3の2コスト・3コストだけのドラフトを削除</li>
  <li>ステージ4以降の5コストが多いドラフトを減らした</li></ul></div>
  <div class="panel"><div class="h2">HP別の判断</div><ul class="tight small">
- <li><b>HP70以上・連勝</b>: 利子を守ってLv8→9。ザヤを狙う</li>
+ <li><b>HP70以上・連勝</b>: 利子を守ってLv8→9。モルデカイザー・ザヤ・ジンクスを狙う</li>
  <li><b>HP40〜70</b>: 4-2でLv8にしてロール。主力の★2を2体そろえる</li>
  <li><b>HP40以下</b>: 4-1か4-2で全部使って、今ある駒で一番強い盤面を作る。この時期からリロールには移らない</li></ul>
  <div class="hint">HPの線は一般的な目安で、統計ではありません。</div></div>`;
@@ -696,14 +698,14 @@ document.getElementById('econ').innerHTML=`
 const box=(t,body)=>`<div class="panel"><div class="h2">${t}</div><ul class="tight small">${body.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
 const S5=[
  ['解放(アンロック)が基本の仕組み',['94体のうち32体は、試合の中で条件を満たすとショップに出るようになる(<b>解</b>の印)','解放した直後のリロールで、その駒が1体必ず出る','条件はカードの駒にマウスを乗せると出る。主力の4コストはLv7が必要な物が多い(ヴェイン、ケイル、ザック、アルーン、ヤスオなど)','<b>パイク</b>はLv7以上で戦闘の終わりに85ゴールド以上。利子の50で止めず85まで貯めてから解放する','7コストは全部解放制(スミーチ=Lv9以上で非固有の特性を9つ以上、ソナ=Lv10になり、対人戦で「コラボ」の駒が20回激励される、バロン=「バロン」アンサンブルの5人を集める、またはマルザハールで60000ダメージ など)']],
- ['K/DA は★の合計で数える',['K/DAの段階は「K/DAの駒の★の合計」で決まる(3/5/7/10/13/15…)','だから★3を作るほど強くなる → ★3を作るリロールと相性が良い','スターパワー(S評価)はK/DAを★2にするたびにK/DAの駒をもらえる']],
- ['名前の注意',['<b>ロック</b>は「特性(Rock)」と「駒(Locke)」が同じ名前。カードでは特性に<b>(特性)</b>を付けている','セラフィーンは1体の駒。味方を★3にするほどインディー→ライジングスター→スーパースターに変わる。ジグスのリロールではスーパースターまで育てる。解放はステージ2のドラフトまでに4回リロール']],
+ ['K/DA は★の合計で数える',['K/DAの段階は「K/DAの駒の★の合計」で決まる(3/5/7/10/13/15…)','だから★3を作るほど強くなる → ★3を作るリロールと相性が良い','オーグメント「スターパワー」は19.2で一時停止(19.3で作り直しの予定)']],
+ ['名前の注意',['<b>ロック</b>は「特性(Rock)」と「駒(Locke)」が同じ名前。カードでは特性に<b>(特性)</b>を付けている','セラフィーンは1体の駒。味方を★3にするほどインディー→ライジングスター→スーパースターに変わる。ジグスのリロールではスーパースターまで育てる(19.2から、駒をもらえるのは戦闘3回ごと)。解放はステージ2のドラフトまでに4回リロール']],
  ['プリズム系の特性',['Pentakill、Ionic Spark、True Damage、Heartsteel、K/DAは「プリズムツアー」オーグメントのクエストで最上位が開く','専門家の評価はC〜D。2-1で出ても無理に取らない']],
  ['オーグメント(専門家のS評価・2-1)',[legend+'<br>'+D.expertS.slice(0,15).map(a=>aug(a)).join(' ')]],
- ['このカンペの数字について',[`統計はMetaTFT、ランク戦<b>${esc(m.rank)}</b>、${esc(m.days)}、${m.boards.toLocaleString()}盤面`,`構成ごとに${Math.min(...C.map(c=>c.stats.n)).toLocaleString()}〜${Math.max(...C.map(c=>c.stats.n)).toLocaleString()}試合`,'構成カードの<b>盤面・アイテム・レベルの時期・紋章</b>は、構成ごとの全ランクの集計。平均順位などの成績だけがエメラルド以上',`参考: ゴールド以上は${m.boardsGold.toLocaleString()}盤面。${C.length}構成とも平均順位${Math.min(...C.map(c=>c.statsGold.avg)).toFixed(2)}〜${Math.max(...C.map(c=>c.statsGold.avg)).toFixed(2)}で、順位は入れ替わりうる`,'19.1c(12/8): Pentakill・Ionic Sparkが強化。K/DA(最初の段階)・ガレン・ヴェイン・ゼリ・スミーチ・TFの換金・コレクター・プロディジーの紋章が弱体。数字は19.1cの試合',`このカンペは<b>パッチ${esc(m.patch)}</b>の内容。MetaTFTは12/25時点で19.2bに進んでいて、構成の選び直しはまだ`]],
+ ['このカンペの数字について',[`統計はMetaTFT、ランク戦<b>${esc(m.rank)}</b>、${esc(m.days)}、${m.boards.toLocaleString()}盤面`,`構成ごとに${Math.min(...C.map(c=>c.stats.n)).toLocaleString()}〜${Math.max(...C.map(c=>c.stats.n)).toLocaleString()}試合`,'構成カードの<b>盤面・アイテム・レベルの時期・紋章</b>は、構成ごとの全ランクの集計。平均順位などの成績だけがエメラルド以上',`参考: ゴールド以上は${m.boardsGold.toLocaleString()}盤面。${C.length}構成とも平均順位${Math.min(...C.map(c=>c.statsGold.avg)).toFixed(2)}〜${Math.max(...C.map(c=>c.statsGold.avg)).toFixed(2)}で、順位は入れ替わりうる`,'19.2(12/15): True DamageのB面・Heartsteel・アルカニスト・ヒットメーカーが強化、アッシュ・グレイブス・ジグス・グラガス・セラフィーンが弱体。オーロラの跳ぶ距離が10→4マス','19.2b(12/18): アニーのシールドとジャックスのダメージが下がった。数字は19.2bの試合','次のパッチは1/6の予定。出て3〜4日後に構成を選び直す']],
 ];
 document.getElementById('sea').innerHTML=S5.map(([t,b])=>box(esc(t),b)).join('');
-document.getElementById('foot').innerHTML=`出典: <a href="https://www.metatft.com/comps">MetaTFT(構成・統計・オーグメント評価)</a>、<a href="https://teamfighttactics.leagueoflegends.com/en-us/news/tags/patch-notes/">Riot パッチノート</a>、パッチ内容は <a href="https://riftdaily.com/tft-patch-19-1/">RiftDaily</a> / <a href="https://tftanalytics.com/en/patch-notes">TFT Analytics</a> の要約、仕組みは <a href="https://www.invenglobal.com/articles/28609/music-changes-with-your-board-tft-set-19-prismatic-tour">Inven Global</a>。日本語名とアイコンは MetaTFT の日本語データ。`;
+document.getElementById('foot').innerHTML=`出典: <a href="https://www.metatft.com/comps">MetaTFT(構成・統計・オーグメント評価)</a>、<a href="https://teamfighttactics.leagueoflegends.com/en-us/news/tags/patch-notes/">Riot パッチノート</a>、パッチ内容は <a href="https://riftdaily.com/tft-patch-19-1/">RiftDaily</a> / <a href="https://tftanalytics.com/en/patch-notes">TFT Analytics</a> / <a href="https://blitz.gg/tft/articles/tft-patch-19-2-notes">Blitz</a> の要約、仕組みは <a href="https://www.invenglobal.com/articles/28609/music-changes-with-your-board-tft-set-19-prismatic-tour">Inven Global</a>。日本語名とアイコンは MetaTFT の日本語データ。`;
 
 /* ---------- ⑦ collab: every game one of 40 preset groups gets the trait (tools/collab.py) ---------- */
 const CO=D.collab,coSel=new Set(),coU=u=>CO.units[u],coEarly=Object.values(CO.units).filter(u=>u.early);
