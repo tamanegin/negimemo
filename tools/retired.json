@@ -2,6 +2,2886 @@
  "_note": "Hand-written comps taken off the sheet, kept as they were on their last day (make_data.py adds one automatically when its id leaves comps.json). Newest first.",
  "comps": [
   {
+   "retired": "2026-12-28",
+   "asOf": "12/25〜12/28(約3日)",
+   "comp": {
+    "id": "431013",
+    "auto": false,
+    "title": "ジャガーノート ヴェイン",
+    "carry": {
+     "id": "DA_Vayne19",
+     "name": "ヴェイン",
+     "cost": 4,
+     "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+     "unlockLv": 7
+    },
+    "style": "fast8",
+    "styleLabel": "Lv8を急ぐ",
+    "stats": {
+     "n": 186265,
+     "avg": 4.39,
+     "win": 9.4,
+     "top4": 53.7
+    },
+    "pick": 5.0,
+    "statsGold": {
+     "n": 459191,
+     "avg": 4.35,
+     "win": 10.7,
+     "top4": 54.2
+    },
+    "board": [
+     {
+      "id": "DA_Gnar19",
+      "name": "ナー",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Graves19",
+      "name": "グレイブス",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ]
+     },
+     {
+      "id": "DA_Olaf19",
+      "name": "オラフ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Pyke19",
+      "name": "パイク",
+      "cost": 5,
+      "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+      "unlockLv": 7,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ"
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       }
+      ]
+     },
+     {
+      "id": "DA_Taric19",
+      "name": "タリック",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": []
+     },
+     {
+      "id": "DA_Vayne19",
+      "name": "ヴェイン",
+      "cost": 4,
+      "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+      "unlockLv": 7,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード"
+       },
+       {
+        "id": "DA_KrakensFury",
+        "name": "クラーケンの怒り"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       }
+      ]
+     },
+     {
+      "id": "DA_Yorick19",
+      "name": "ヨリック",
+      "cost": 4,
+      "unlock": "",
+      "unlockLv": null,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     },
+     {
+      "id": "DA_Zac19",
+      "name": "ザック",
+      "cost": 4,
+      "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+      "unlockLv": 7,
+      "star3": false,
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     }
+    ],
+    "traits": [
+     {
+      "id": "DA_Juggernaut19",
+      "name": "ジャガーノート",
+      "n": 4,
+      "bp": 4
+     },
+     {
+      "id": "DA_Pentakill19",
+      "name": "Pentakill",
+      "n": 3,
+      "bp": 3
+     },
+     {
+      "id": "DA_DemonVision19",
+      "name": "ロック",
+      "n": 3,
+      "bp": 3
+     },
+     {
+      "id": "DA_Trickshot19",
+      "name": "トリックショット",
+      "n": 2,
+      "bp": 2
+     },
+     {
+      "id": "DA_Renegade19",
+      "name": "反逆者",
+      "n": 2,
+      "bp": 2
+     }
+    ],
+    "builds": [
+     {
+      "unit": {
+       "id": "DA_Vayne19",
+       "name": "ヴェイン",
+       "cost": 4,
+       "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード"
+       },
+       {
+        "id": "DA_KrakensFury",
+        "name": "クラーケンの怒り"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       }
+      ],
+      "avg": 4.21,
+      "rec": [
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード",
+        "n": 66624,
+        "avg": 4.37,
+        "delta": 0.01,
+        "pick": 84
+       },
+       {
+        "id": "DA_KrakensFury",
+        "name": "クラーケンの怒り",
+        "n": 35593,
+        "avg": 4.24,
+        "delta": -0.13,
+        "pick": 95
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー",
+        "n": 33821,
+        "avg": 4.31,
+        "delta": -0.06,
+        "pick": 73
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 24411,
+        "avg": 4.28,
+        "delta": -0.08,
+        "pick": 64
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 10879,
+        "avg": 4.33,
+        "delta": -0.04,
+        "pick": 37
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 7034,
+        "avg": 4.16,
+        "delta": -0.21,
+        "pick": 33
+       },
+       {
+        "id": "DA_Renegade19_Emblem",
+        "name": "反逆者の紋章",
+        "n": 4983,
+        "avg": 4.45,
+        "delta": 0.08,
+        "pick": 72
+       },
+       {
+        "id": "DA_RedBuff",
+        "name": "レッドバフ",
+        "n": 4056,
+        "avg": 4.61,
+        "delta": 0.24,
+        "pick": 39
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Graves19",
+       "name": "グレイブス",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ],
+      "avg": 3.85,
+      "rec": [
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手",
+        "n": 35122,
+        "avg": 4.22,
+        "delta": -0.15,
+        "pick": 78
+       },
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス",
+        "n": 33641,
+        "avg": 4.27,
+        "delta": -0.1,
+        "pick": 78
+       },
+       {
+        "id": "DA_EdgeOfNight",
+        "name": "ナイト エッジ",
+        "n": 15133,
+        "avg": 4.25,
+        "delta": -0.12,
+        "pick": 56
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル",
+        "n": 14587,
+        "avg": 4.01,
+        "delta": -0.37,
+        "pick": 72
+       },
+       {
+        "id": "DA_Deathblade",
+        "name": "デスブレード",
+        "n": 14495,
+        "avg": 4.16,
+        "delta": -0.21,
+        "pick": 50
+       },
+       {
+        "id": "DA_Bloodthirster",
+        "name": "ブラッドサースター",
+        "n": 10419,
+        "avg": 4.35,
+        "delta": -0.02,
+        "pick": 61
+       },
+       {
+        "id": "DA_InfinityEdge",
+        "name": "インフィニティ エッジ",
+        "n": 9457,
+        "avg": 4.28,
+        "delta": -0.09,
+        "pick": 25
+       },
+       {
+        "id": "DA_GiantSlayer",
+        "name": "ジャイアント スレイヤー",
+        "n": 8005,
+        "avg": 4.12,
+        "delta": -0.26,
+        "pick": 38
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Zac19",
+       "name": "ザック",
+       "cost": 4,
+       "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ],
+      "avg": 4.24,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 47440,
+        "avg": 4.31,
+        "delta": -0.07,
+        "pick": 81
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 37898,
+        "avg": 4.26,
+        "delta": -0.12,
+        "pick": 78
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 25850,
+        "avg": 4.3,
+        "delta": -0.07,
+        "pick": 77
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 22000,
+        "avg": 4.23,
+        "delta": -0.14,
+        "pick": 74
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 19084,
+        "avg": 4.1,
+        "delta": -0.28,
+        "pick": 73
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド",
+        "n": 10435,
+        "avg": 4.25,
+        "delta": -0.12,
+        "pick": 51
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 7445,
+        "avg": 4.5,
+        "delta": 0.12,
+        "pick": 49
+       },
+       {
+        "id": "DA_AdaptiveHelm",
+        "name": "アダプティブ ヘルム",
+        "n": 5867,
+        "avg": 4.38,
+        "delta": 0.0,
+        "pick": 49
+       }
+      ]
+     },
+     {
+      "unit": {
+       "id": "DA_Yorick19",
+       "name": "ヨリック",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ],
+      "avg": 4.46,
+      "rec": [
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート",
+        "n": 10405,
+        "avg": 4.23,
+        "delta": -0.13,
+        "pick": 18
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ",
+        "n": 9813,
+        "avg": 4.1,
+        "delta": -0.26,
+        "pick": 20
+       },
+       {
+        "id": "DA_Evenshroud",
+        "name": "イーブンシュラウド",
+        "n": 8576,
+        "avg": 3.87,
+        "delta": -0.49,
+        "pick": 42
+       },
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード",
+        "n": 7072,
+        "avg": 4.07,
+        "delta": -0.29,
+        "pick": 21
+       },
+       {
+        "id": "DA_SunfireCape",
+        "name": "サンファイア ケープ",
+        "n": 6800,
+        "avg": 4.0,
+        "delta": -0.36,
+        "pick": 44
+       },
+       {
+        "id": "DA_ProtectorsVow",
+        "name": "プロテクターの誓い",
+        "n": 6532,
+        "avg": 3.91,
+        "delta": -0.45,
+        "pick": 22
+       },
+       {
+        "id": "DA_WarmogsArmor",
+        "name": "ワーモグ アーマー",
+        "n": 6487,
+        "avg": 3.83,
+        "delta": -0.53,
+        "pick": 25
+       },
+       {
+        "id": "DA_ThiefsGloves",
+        "name": "盗賊のグローブ",
+        "n": 4440,
+        "avg": 4.05,
+        "delta": -0.31,
+        "pick": 19
+       }
+      ]
+     }
+    ],
+    "components": [
+     {
+      "id": "DA_Component_RecurveBow",
+      "name": "リカーブ ボウ",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_SparringGloves",
+      "name": "スパーリング グローブ",
+      "n": 3
+     },
+     {
+      "id": "DA_Component_GiantsBelt",
+      "name": "ジャイアント ベルト",
+      "n": 2
+     },
+     {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "ムダニ デカイ ロッド",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_NegatronCloak",
+      "name": "ネガトロン クローク",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "女神の涙",
+      "n": 1
+     },
+     {
+      "id": "DA_Component_BFSword",
+      "name": "B.F.ソード",
+      "n": 1
+     }
+    ],
+    "placement": {
+     "DA_Vayne19": 7,
+     "DA_Zac19": 25,
+     "DA_Gnar19": 1,
+     "DA_Pyke19": 11,
+     "DA_Graves19": 12,
+     "DA_Yorick19": 26,
+     "DA_Taric19": 17,
+     "DA_Olaf19": 18
+    },
+    "plannerCode": "0240244944742043043743f442000000TFTSet19",
+    "progressItems": [
+     {
+      "holder": {
+       "id": "DA_Samira19",
+       "name": "サミーラ",
+       "cost": 2,
+       "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Vayne19",
+       "name": "ヴェイン",
+       "cost": 4,
+       "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_GuinsoosRageblade",
+        "name": "グインソー レイジブレード"
+       },
+       {
+        "id": "DA_KrakensFury",
+        "name": "クラーケンの怒り"
+       },
+       {
+        "id": "DA_LastWhisper",
+        "name": "ラスト ウィスパー"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Samira19",
+       "name": "サミーラ",
+       "cost": 2,
+       "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Graves19",
+       "name": "グレイブス",
+       "cost": 4,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "items": [
+       {
+        "id": "DA_HandOfJustice",
+        "name": "ハンド オブ ジャスティス"
+       },
+       {
+        "id": "DA_SteraksGage",
+        "name": "ステラックの篭手"
+       },
+       {
+        "id": "DA_StrikersFlail",
+        "name": "ストライカー フレイル"
+       }
+      ]
+     },
+     {
+      "holder": {
+       "id": "DA_Olaf19",
+       "name": "オラフ",
+       "cost": 1,
+       "unlock": "",
+       "unlockLv": null
+      },
+      "final": {
+       "id": "DA_Zac19",
+       "name": "ザック",
+       "cost": 4,
+       "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+       "unlockLv": 7
+      },
+      "items": [
+       {
+        "id": "DA_Crownguard",
+        "name": "クラウンガード"
+       },
+       {
+        "id": "DA_GargoyleStoneplate",
+        "name": "ガーゴイル ストーンプレート"
+       },
+       {
+        "id": "DA_SpiritVisage",
+        "name": "スピリット ビサージュ"
+       }
+      ]
+     }
+    ],
+    "variants": [
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Yorick19",
+        "name": "ヨリック",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7
+       }
+      ],
+      "add": [
+       "DA_TwistedFate19"
+      ],
+      "drop": [
+       "DA_Gnar19"
+      ],
+      "avg": 6.01,
+      "n": 6265
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Kayle19",
+        "name": "ケイル",
+        "cost": 4,
+        "unlock": "「Pentakill」または「早業」の異なるチャンピオンを4体。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Locke19",
+        "name": "ロック",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Yorick19",
+        "name": "ヨリック",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7
+       }
+      ],
+      "add": [
+       "DA_Kayle19",
+       "DA_Locke19"
+      ],
+      "drop": [
+       "DA_Gnar19",
+       "DA_Vayne19"
+      ],
+      "avg": 5.99,
+      "n": 428
+     },
+     {
+      "lv": 8,
+      "units": [
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Yorick19",
+        "name": "ヨリック",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7
+       }
+      ],
+      "add": [
+       "DA_Samira19"
+      ],
+      "drop": [
+       "DA_Pyke19"
+      ],
+      "avg": 6.58,
+      "n": 194
+     }
+    ],
+    "early": [
+     {
+      "id": "DA_Annie19",
+      "name": "アニー",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Gnar19",
+      "name": "ナー",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Karthus19",
+      "name": "カーサス",
+      "cost": 2,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Olaf19",
+      "name": "オラフ",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Samira19",
+      "name": "サミーラ",
+      "cost": 2,
+      "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+      "unlockLv": null
+     },
+     {
+      "id": "DA_Taric19",
+      "name": "タリック",
+      "cost": 1,
+      "unlock": "",
+      "unlockLv": null
+     }
+    ],
+    "earlyNote": "",
+    "levels": [
+     [
+      5,
+      "2-5"
+     ],
+     [
+      6,
+      "3-2"
+     ],
+     [
+      7,
+      "3-5"
+     ],
+     [
+      8,
+      "4-2"
+     ],
+     [
+      9,
+      "5-3"
+     ],
+     [
+      10,
+      "6-6"
+     ]
+    ],
+    "rollLevel": "8",
+    "emblems": [
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "avg": 4.28,
+      "n": 6877
+     },
+     {
+      "id": "DA_Juggernaut19_Emblem",
+      "name": "ジャガーノートの紋章",
+      "avg": 4.15,
+      "n": 4164
+     },
+     {
+      "id": "DA_DemonVision19_Emblem",
+      "name": "ロックの紋章",
+      "avg": 4.51,
+      "n": 3158
+     }
+    ],
+    "earlySteps": [
+     {
+      "lv": "4",
+      "share": 28,
+      "avg": 4.1,
+      "win": 63,
+      "n": 3734,
+      "units": [
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Karthus19",
+        "name": "カーサス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 17,
+       "avg": 3.93,
+       "win": 71,
+       "n": 2249,
+       "units": [
+        {
+         "id": "DA_Annie19",
+         "name": "アニー",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gnar19",
+         "name": "ナー",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Karthus19",
+         "name": "カーサス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Olaf19",
+         "name": "オラフ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "5",
+      "share": 23,
+      "avg": 3.94,
+      "win": 78,
+      "n": 1562,
+      "units": [
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Karthus19",
+        "name": "カーサス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 15,
+       "avg": 3.6,
+       "win": 78,
+       "n": 1054,
+       "units": [
+        {
+         "id": "DA_Annie19",
+         "name": "アニー",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gnar19",
+         "name": "ナー",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Karthus19",
+         "name": "カーサス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Olaf19",
+         "name": "オラフ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Samira19",
+         "name": "サミーラ",
+         "cost": 2,
+         "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "6",
+      "share": 16,
+      "avg": 4.06,
+      "win": 53,
+      "n": 564,
+      "units": [
+       {
+        "id": "DA_Annie19",
+        "name": "アニー",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Karthus19",
+        "name": "カーサス",
+        "cost": 2,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Samira19",
+        "name": "サミーラ",
+        "cost": 2,
+        "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       }
+      ],
+      "strong": {
+       "share": 11,
+       "avg": 3.87,
+       "win": 44,
+       "n": 384,
+       "units": [
+        {
+         "id": "DA_Annie19",
+         "name": "アニー",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gnar19",
+         "name": "ナー",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gragas19",
+         "name": "グラガス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Olaf19",
+         "name": "オラフ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Samira19",
+         "name": "サミーラ",
+         "cost": 2,
+         "unlock": "2個のアイテムを「クラシック」、「反逆者」、または「トリックショット」チャンピオンに装備させる。",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Taric19",
+         "name": "タリック",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        }
+       ]
+      }
+     },
+     {
+      "lv": "7",
+      "share": 19,
+      "avg": 3.7,
+      "win": 58,
+      "n": 1015,
+      "units": [
+       {
+        "id": "DA_Gnar19",
+        "name": "ナー",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Olaf19",
+        "name": "オラフ",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Taric19",
+        "name": "タリック",
+        "cost": 1,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7
+       },
+       {
+        "id": "DA_Yorick19",
+        "name": "ヨリック",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null
+       },
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7
+       }
+      ],
+      "strong": {
+       "share": 8,
+       "avg": 3.67,
+       "win": 52,
+       "n": 402,
+       "units": [
+        {
+         "id": "DA_Annie19",
+         "name": "アニー",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Gnar19",
+         "name": "ナー",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Karthus19",
+         "name": "カーサス",
+         "cost": 2,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Olaf19",
+         "name": "オラフ",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Taric19",
+         "name": "タリック",
+         "cost": 1,
+         "unlock": "",
+         "unlockLv": null
+        },
+        {
+         "id": "DA_Vayne19",
+         "name": "ヴェイン",
+         "cost": 4,
+         "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+         "unlockLv": 7
+        },
+        {
+         "id": "DA_Zac19",
+         "name": "ザック",
+         "cost": 4,
+         "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+         "unlockLv": 7
+        }
+       ]
+      }
+     }
+    ],
+    "finalLv": 8,
+    "finalAvgBoard": 6.27,
+    "overallAvg": 4.39,
+    "emblemUse": [
+     {
+      "id": "DA_Renegade19_Emblem",
+      "name": "反逆者の紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 3316,
+        "avg": 5.99,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 1012,
+        "avg": 5.79,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_TwistedFate19",
+          "name": "ツイステッド・フェイト",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "ナー"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 6730,
+        "avg": 3.51,
+        "bp": 3,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_TwistedFate19",
+          "name": "ツイステッド・フェイト",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 6877,
+      "avg": 4.28,
+      "holders": [
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7,
+        "n": 4983,
+        "avg": 4.45
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1155,
+        "avg": 3.43
+       }
+      ]
+     },
+     {
+      "id": "DA_Juggernaut19_Emblem",
+      "name": "ジャガーノートの紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 1352,
+        "avg": 6.15,
+        "bp": 4,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 343,
+        "avg": 6.0,
+        "bp": 4,
+        "units": [
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_TwistedFate19",
+          "name": "ツイステッド・フェイト",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "ナー"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 1024,
+        "avg": 3.48,
+        "bp": 6,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Vi19",
+          "name": "ヴァイ",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 4164,
+      "avg": 4.15,
+      "holders": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 3168,
+        "avg": 4.25
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7,
+        "n": 652,
+        "avg": 3.83
+       }
+      ]
+     },
+     {
+      "id": "DA_DemonVision19_Emblem",
+      "name": "ロックの紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 2231,
+        "avg": 5.87,
+        "bp": 4,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 797,
+        "avg": 5.92,
+        "bp": 7,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Camille19",
+          "name": "カミール",
+          "cost": 2,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         },
+         {
+          "id": "DA_Swain19",
+          "name": "スウェイン",
+          "cost": 3,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         },
+         {
+          "id": "DA_Locke19",
+          "name": "ロック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "グレイブス",
+         "タリック",
+         "ザック"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 4075,
+        "avg": 3.6,
+        "bp": 4,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_TwistedFate19",
+          "name": "ツイステッド・フェイト",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 3158,
+      "avg": 4.51,
+      "holders": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1124,
+        "avg": 4.84
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 616,
+        "avg": 3.6
+       }
+      ]
+     },
+     {
+      "id": "DA_Swiftstriker19_Emblem",
+      "name": "早業の紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 183,
+        "avg": 6.03,
+        "bp": null,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 48,
+        "avg": 5.9,
+        "bp": null,
+        "units": [
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_TwistedFate19",
+          "name": "ツイステッド・フェイト",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "ナー"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 324,
+        "avg": 3.39,
+        "bp": null,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_TwistedFate19",
+          "name": "ツイステッド・フェイト",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 1680,
+      "avg": 4.48,
+      "holders": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1303,
+        "avg": 4.64
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 140,
+        "avg": 3.33
+       }
+      ]
+     },
+     {
+      "id": "DA_Oceansong19_Emblem",
+      "name": "ビーチポップの紋章",
+      "boards": [
+       {
+        "lv": 8,
+        "n": 491,
+        "avg": 6.08,
+        "bp": null,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         }
+        ],
+        "drop": []
+       },
+       {
+        "lv": 8,
+        "n": 128,
+        "avg": 5.96,
+        "bp": null,
+        "units": [
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_TwistedFate19",
+          "name": "ツイステッド・フェイト",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": [
+         "ナー"
+        ]
+       },
+       {
+        "lv": 9,
+        "n": 671,
+        "avg": 3.74,
+        "bp": null,
+        "units": [
+         {
+          "id": "DA_Gnar19",
+          "name": "ナー",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Olaf19",
+          "name": "オラフ",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Taric19",
+          "name": "タリック",
+          "cost": 1,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Graves19",
+          "name": "グレイブス",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Vayne19",
+          "name": "ヴェイン",
+          "cost": 4,
+          "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Yorick19",
+          "name": "ヨリック",
+          "cost": 4,
+          "unlock": "",
+          "unlockLv": null,
+          "new": false
+         },
+         {
+          "id": "DA_Zac19",
+          "name": "ザック",
+          "cost": 4,
+          "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_Pyke19",
+          "name": "パイク",
+          "cost": 5,
+          "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+          "unlockLv": 7,
+          "new": false
+         },
+         {
+          "id": "DA_TwistedFate19",
+          "name": "ツイステッド・フェイト",
+          "cost": 5,
+          "unlock": "",
+          "unlockLv": null,
+          "new": true
+         }
+        ],
+        "drop": []
+       }
+      ],
+      "n": 1258,
+      "avg": 4.57,
+      "holders": [
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7,
+        "n": 408,
+        "avg": 4.44
+       },
+       {
+        "id": "DA_Yorick19",
+        "name": "ヨリック",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 361,
+        "avg": 4.66
+       }
+      ]
+     }
+    ],
+    "artifactUse": [
+     {
+      "id": "DA_Artifact_GamblersBlade",
+      "name": "ギャンブラーの剣",
+      "n": 6306,
+      "avg": 3.94,
+      "holders": [
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7,
+        "n": 4261,
+        "avg": 4.13
+       },
+       {
+        "id": "DA_TwistedFate19",
+        "name": "ツイステッド・フェイト",
+        "cost": 5,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1585,
+        "avg": 3.21
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_GoldCollector",
+      "name": "ゴールド コレクター",
+      "n": 3198,
+      "avg": 4.17,
+      "holders": [
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7,
+        "n": 1983,
+        "avg": 4.05
+       },
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 1088,
+        "avg": 4.4
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_HellfireHatchet",
+      "name": "獄炎のハチェット",
+      "n": 2787,
+      "avg": 3.74,
+      "holders": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2703,
+        "avg": 3.7
+       },
+       {
+        "id": "DA_Pyke19",
+        "name": "パイク",
+        "cost": 5,
+        "unlock": "戦闘終了時に85ゴールド以上を所持する。",
+        "unlockLv": 7,
+        "n": 44,
+        "avg": 4.68
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_TitanicHydra",
+      "name": "タイタン ハイドラ",
+      "n": 2654,
+      "avg": 3.63,
+      "holders": [
+       {
+        "id": "DA_Graves19",
+        "name": "グレイブス",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 2348,
+        "avg": 3.57
+       },
+       {
+        "id": "DA_Vayne19",
+        "name": "ヴェイン",
+        "cost": 4,
+        "unlock": "「ロック」または「トリックショット」のスターレベルが5種類。",
+        "unlockLv": 7,
+        "n": 256,
+        "avg": 4.05
+       }
+      ]
+     },
+     {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "モーグル メイル",
+      "n": 2003,
+      "avg": 4.02,
+      "holders": [
+       {
+        "id": "DA_Zac19",
+        "name": "ザック",
+        "cost": 4,
+        "unlock": "5種類の「ビーチポップ」または「ジャガーノート」チャンピオン。",
+        "unlockLv": 7,
+        "n": 1517,
+        "avg": 3.99
+       },
+       {
+        "id": "DA_Yorick19",
+        "name": "ヨリック",
+        "cost": 4,
+        "unlock": "",
+        "unlockLv": null,
+        "n": 445,
+        "avg": 4.08
+       }
+      ]
+     }
+    ],
+    "augs": [
+     {
+      "id": "DA_DemonVision19_RockAllNite",
+      "name": "ロックンロール ナイト",
+      "rarity": "Gold",
+      "tier": "C",
+      "desc": "「ロック」チャンピオンが攻撃力と魔力を%獲得する。「インファーナルアイドル」が秒生存するごとに、獲得量が%増加する。ヴァルス、オラフ、カミールを1体ずつ獲得する。"
+     },
+     {
+      "id": "DA_Pentakill19_GatheringStorm",
+      "name": "強まる嵐",
+      "rarity": "Gold",
+      "tier": "B",
+      "desc": "「Pentakill」チャンピオンは、特性「Pentakill」で敵をキルするたびに、恒久的に体力が増加する。オラフ、ナー、カーサスを1体ずつ獲得する。"
+     }
+    ],
+    "mtAugs": [
+     {
+      "id": "DA_BonusGift",
+      "name": "ボーナスギフト",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "戦利品オーブを開けるたびに、の確率でグレーの戦利品オーブを1個獲得する。グレーの戦利品オーブを個獲得する。 モンスター以外からドロップした戦利品オーブは、出現率が低下する。"
+     },
+     {
+      "id": "DA_BonusGiftPlus",
+      "name": "ボーナスギフト+",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "戦利品オーブを開けるたびに、の確率でグレーの戦利品オーブを1個獲得する。グレーの戦利品オーブを個獲得する。 モンスター以外からドロップした戦利品オーブは、出現率が低下する。"
+     },
+     {
+      "id": "DA_BodyguardTraining",
+      "name": "ボディーガードの訓練",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "味方の物理防御と魔法防御が増加し、プレイヤーレベル1ごとにずつ増加する。 2022 Gizmos & Gadgets Championship"
+     },
+     {
+      "id": "DA_Swordsmith",
+      "name": "剣鍛冶II",
+      "rarity": "Gold",
+      "tier": "S",
+      "desc": "「B.F.ソード」から派生したランダムな完成アイテムを即座に個獲得する。ラウンド後にもう1個獲得する。"
+     },
+     {
+      "id": "DA_SwordOverflow",
+      "name": "ソード オーバーフロー",
+      "rarity": "Prismatic",
+      "tier": "S",
+      "desc": "「B.F.ソード」を個獲得する。味方の「B.F.ソード」が付与する攻撃速度が増加する。"
+     }
+    ],
+    "plan": [
+     [
+      "ステージ2",
+      "ナー・カーサス・オラフ・タリック(アニーでも)で耐える。ナーにアイテム2個でサミーラを解放し、サミーラにヴェイン用の攻撃速度アイテム(グインソー・クラーケン・ラスト ウィスパー)を仮置き。"
+     ],
+     [
+      "ステージ3",
+      "3-2でLv6、3-5でLv7。Lv7でヴェイン・ザックを解放(赤い帯。ザックはPvEラウンドで駒を並べて解放してよい)。グレイブス・ヨリック・ザックを入れ、アイテムをヴェインへ移す。"
+     ],
+     [
+      "4-2",
+      "解放済みを確かめてLv8でロール。グレイブス・パイクを★2に(パイクはLv7以上・85ゴールド以上で戦闘を終えると解放)。2体に物理アイテム(グレイブスは耐える装備も)、ヨリック・ザックにタンク用。5-3でLv9。"
+     ]
+    ],
+    "quit": "ヴェインが解放できない時は、グレイブスに物理アイテムを集めて主力にする。",
+    "cond": "",
+    "forms": [],
+    "fork": null
+   }
+  },
+  {
    "retired": "2026-12-27",
    "asOf": "12/12〜12/15(約3日)",
    "comp": {

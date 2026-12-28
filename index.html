@@ -433,7 +433,7 @@ const isItem=k=>k==='art'||k==='e';
 const withItem=(it,listed)=>[...new Set([...(WITH[it]||[]).map(x=>x.id),...listed])];
 const winCard=it=>{const a=(WITH[it]||[]).slice(0,6);return a.length?`<div class="ta"><b>持った時の1位率が高い構成</b></div>${a.map(x=>`<div><b class="num">${x.win}%</b> ${esc(byId[x.id].title)}${C.includes(byId[x.id])?'':'<span class="ts">(シート外)</span>'} <span class="ts">${x.n.toLocaleString()}回</span></div>`).join('')}<div class="tx">プラチナ以上・3日分の最終盤面。後半まで残った盤面ほど数字は良く見える</div>`:''};
 // comps by the main unit's damage type; every comp is in exactly one list (check.py)
-const LEAN={ad:['431010','431022','431000','431001','431004','431005','431013','431032','431015','431025'],ap:['431007','431019','431011']};
+const LEAN={ad:['431010','431022','431000','431001','431004','431005','431032','431015','431025'],ap:['431007','431019','431011','431017']};
 // "both": another damage unit on the board uses the other type, so either kind of item finds a holder
 for(const c of EXTRA)LEAN[D.units[c.carry.id].role.startsWith('魔力')?'ap':'ad'].push(c.id);
 LEAN.both=POOL.filter(c=>{const other=LEAN.ad.includes(c.id)?'魔力':'攻撃力';return c.builds.some(b=>{const r=D.units[b.unit.id].role;return b.unit.id!==c.carry.id&&r.startsWith(other)&&!r.includes('タンク')})}).map(c=>c.id);
@@ -508,8 +508,8 @@ document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp">
   +`<div class="tx">各構成の最終盤面での使用例(全ランク)。最後まで残った盤面ほど良く見える${us.length>3?`。ほかに ${esc(us.slice(3).map(u=>u.c.title).join('、'))}`:''}</div>`});
  document.getElementById('fl1').insertAdjacentHTML('beforeend',`<div class="grp"><div class="lab" title="押すと、そのアーティファクトを使う構成が光る。カーソルを合わせると、構成と持たせる駒が出る">アーティファクトを引いたら<small> カーソルで1位率と構成</small></div><div class="chips arts">${arts.map(({x,us})=>`<button class="chip" data-k="art:${esc(x.id)}" data-c="${withItem(x.id,us.map(u=>u.c.id)).join(',')}" data-p="a:${esc(x.id)}" aria-pressed="false" aria-label="${esc(x.name)}" style="padding:1px">${ic(x.id,'ic sm')}</button>`).join('')}</div></div>`);}
 document.getElementById('fl2').innerHTML=`
- <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ジグス / キヤナ / アッシュ / ジャックス(Lv6)、ドレイヴン / セナ(Lv7)</div></div>
- <div class="grp"><div class="lab">レベル系(経験値・後半のロール)</div><div class="chips">${augChips(fa.fast,styleOf(['fast8','fast9']))}</div><div class="to">→ <b>Lv8・9を急ぐ</b>: ジン、ヴェイン、ケイル、アーリ(Lv8)、モルデカイザー、ザヤ、ジンクス(Lv9)</div></div>
+ <div class="grp"><div class="lab">リロール系(駒が増える・無料リロール)</div><div class="chips">${augChips(fa.reroll,styleOf(['reroll5','reroll6','reroll7']))}</div><div class="to">→ <b>リロール</b>: ジグス / キヤナ / アッシュ / ジャックス(Lv6)、ドレイヴン / セナ / マルザハール(Lv7)</div></div>
+ <div class="grp"><div class="lab">レベル系(経験値・後半のロール)</div><div class="chips">${augChips(fa.fast,styleOf(['fast8','fast9']))}</div><div class="to">→ <b>Lv8・9を急ぐ</b>: ジン、ケイル、アーリ(Lv8)、モルデカイザー、ザヤ、ジンクス(Lv9)</div></div>
  <div class="grp"><div class="lab">これが出たら行き先がほぼ決まる</div><div class="chips">${Object.values(C.reduce((o,c)=>{c.augs.forEach(a=>{(o[a.id]??={a,cs:[]}).cs.push(c.id)});return o},{})).sort(byRank(o=>o.a)).map(({a,cs})=>augChip(a,cs)).join('')}</div></div>
  <div class="grp"><div class="lab" title="ヒーローオーグメント: 取るとその駒が1体もらえて主力になる。そのLvでリロールし、駒を★3にする。平均順位はMetaTFTのその専用構成(ゴールド以上)">ヒーロー(その駒が主力)<small class="small"> Lv・平均・★3にする駒。点線=カンペに近い構成なし</small></div><div class="hero">${[...D.heroes].sort(byRank(h=>h)).map(h=>`<div>${heroChip(h)}<span class="small">Lv${h.lv} <b class="num">${h.gold.avg.toFixed(2)}</b></span>${h.units.slice(1).map(u=>`<span data-u="${esc(u.id)}" class="k${u.cost}" aria-label="${esc(u.name)}">${ic(u.id,'ic xs')}</span>`).join('')}</div>`).join('')}</div></div>
 `;

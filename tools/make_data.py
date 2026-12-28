@@ -42,9 +42,9 @@ META = {
  '431004': dict(title='クラシック ジン', style='fast8', key=['DA_Classical19_CombatAugment', 'DA_19_VirtuososCrown'],
    plan=[('ステージ2', '2-1でクラシックが2体以上いる時に向かう。ナサス・カタリナ・レナータで耐え、サミーラを解放(「クラシック」「反逆者」「トリックショット」の駒にアイテム2個)。サミーラにジン用の物理アイテム、レナータにメル用の魔法アイテムを先に持たせる。'), ('ステージ3', '3-2でLv6、3-6でLv7。カ・サンテ・ガリオ・ルシアンを足し、ゴールドは50以上を保つ。'), ('4-2', 'Lv8にしてロールし、ジン★2とメルを探す。見つけたらアイテムを移す。スレッシュ(魅了275秒)は4-2までに解放しないと出ない。ブラッドミアはLv8で前2列に1体だけ置くと解放。Lv8で詰まると勝てない。')],
    quit='ジンを集める人が2人以上いたら(いちばん選ばれる構成の1つ)、メル・ガリオを残してメルを主力にする。'),
- '431013': dict(title='ジャガーノート ヴェイン', style='fast8', key=['DA_DemonVision19_RockAllNite', 'DA_Pentakill19_GatheringStorm'],
-   plan=[('ステージ2', 'ナー・カーサス・オラフ・タリック(アニーでも)で耐える。ナーにアイテム2個でサミーラを解放し、サミーラにヴェイン用の攻撃速度アイテム(グインソー・クラーケン・ラスト ウィスパー)を仮置き。'), ('ステージ3', '3-2でLv6、3-5でLv7。Lv7でヴェイン・ザックを解放(赤い帯。ザックはPvEラウンドで駒を並べて解放してよい)。グレイブス・ヨリック・ザックを入れ、アイテムをヴェインへ移す。'), ('4-2', '解放済みを確かめてLv8でロール。グレイブス・パイクを★2に(パイクはLv7以上・85ゴールド以上で戦闘を終えると解放)。2体に物理アイテム(グレイブスは耐える装備も)、ヨリック・ザックにタンク用。5-3でLv9。')],
-   quit='ヴェインが解放できない時は、グレイブスに物理アイテムを集めて主力にする。'),
+ '431025': dict(title='Ionic Spark ジンクス', style='fast9', key=['DA_IonicSpark19_LightUpTheSky', 'DA_IonicSpark19_OurHeartsAligned'],
+   plan=[('ステージ2', 'アニー・エリス・ユナラ(セトかジグス)。アニー★2にアイテム1個でティバーズを解放。ユナラにジンクス用のアイテム(グインソー)を仮置き。お金が増えるオーグメントと相性が良い。'), ('ステージ3', '3-2でLv6、3-5でLv7。ブライアー・ラックス・ティバーズを足す。Ionic Sparkかヒットメーカーの駒にアイテム3個でジンクスを解放し、Ionic Sparkを7体に。'), ('4-2', 'Lv8でロールし、ジンクスとシヴァーナの★2を探す。シヴァーナの硬さが要なので、ガーゴイル・クラウンガード・スピリット ビサージュを先に。グウェン(声援250回で解放)が来るまで、魔法アイテムはオーロラへ。'), ('5-2〜', 'Lv9でミス・フォーチュン・レオナを足す。ムンド・ヌヌが育ったら、オーロラ・エリスと替えてIonic Spark 5体に下げてよい(もらったギフトの強化は残る)。')],
+   quit='同じ構成が自分のほかに2人いたらやめる。HP40以下で4-2を迎えたら無理にLv8へ急がず、Lv7でロールして今の盤面を固める。'),
  # --- conditional comps: high 1st-place rate, few games or a middling average; 'cond' = what must line up (shown in the flowchart) ---
  '431032': dict(title='グォ・フォン ザヤ', style='fast9', key=['DA_Augment19_Manager_StakeholderMeeting'],
    early_note='序盤は決まった形が無い。ナー・カーサス・オラフ・タリックや、エズリアル・ガリオ・カ・サンテ・ルシアン・セトでHPを残し、ザヤを早めに置く。',
@@ -64,10 +64,10 @@ META = {
    plan=[('ステージ3', '3-2でLv6、3-6でLv7。ロッドと涙を集め、アーリ・ユーミ用の魔法アイテムを強い駒に仮置き。イラオイ・ルシアン・ガリオ・カ・サンテは最後まで使うので残す。ゴールドは50以上を保つ。'), ('4-2', 'Lv8にしてロールし、アーリ★2とユーミ。前衛はガレン・レオナ・カ・サンテ・ガリオ。アーリにジュエル・ショウジン・ストライカー、ユーミにモレロ・ショウジン・ヴォイド。タンク装備はガレンとレオナのうち★2になった方に集める(ガレンにはステラックが合う)。'), ('終盤', '5-5でLv9。固有を除く特性9つでスミーチを解放。4連勝できる強さならラカンの解放も狙う。')],
    quit='いちばん選ばれる構成で、取り合いになりやすい。アーリを集める人が2人以上いたら、ユーミに魔法アイテムを寄せる。',
    cond='ロッド・涙が多く、アーリが早く★2になる'),
- '431025': dict(title='Ionic Spark ジンクス', style='fast9', key=['DA_IonicSpark19_LightUpTheSky', 'DA_IonicSpark19_OurHeartsAligned'],
-   plan=[('ステージ2', 'アニー・エリス・ユナラ(セトかジグス)。アニー★2にアイテム1個でティバーズを解放。ユナラにジンクス用のアイテム(グインソー)を仮置き。お金が増えるオーグメントと相性が良い。'), ('ステージ3', '3-2でLv6、3-5でLv7。ブライアー・ラックス・ティバーズを足す。Ionic Sparkかヒットメーカーの駒にアイテム3個でジンクスを解放し、Ionic Sparkを7体に。'), ('4-2', 'Lv8でロールし、ジンクスとシヴァーナの★2を探す。シヴァーナの硬さが要なので、ガーゴイル・クラウンガード・スピリット ビサージュを先に。グウェン(声援250回で解放)が来るまで、魔法アイテムはオーロラへ。'), ('5-2〜', 'Lv9でミス・フォーチュン・レオナを足す。ムンド・ヌヌが育ったら、オーロラ・エリスと替えてIonic Spark 5体に下げてよい(もらったギフトの強化は残る)。')],
-   quit='同じ構成が自分のほかに2人いたらやめる。HP40以下で4-2を迎えたら無理にLv8へ急がず、Lv7でロールして今の盤面を固める。',
-   cond='序盤にアニーが早く★2になり、エリス・ユナラもそろう'),
+ '431017': dict(title='プロディジー マルザハール', style='reroll7', key=['DA_Cloning', 'DA_DoubleTrouble'],
+   plan=[('ステージ2', 'アムム・ラックス・マルザハール・ニーコ、次にエコー。マルザハールにジュエル・ストライカー・ラバドン(マナは特性でもらえるので、マナ装備は要らない)、アムムにガーゴイルを先に作る。'), ('ステージ3', '3-2でLv6、3-6でLv7。Lv7で止め、50ゴールドを超えた分でロールしてマルザハール・アムムを★3に。「Heartsteel」か「プロディジー」4種類でアルーンを解放し、モレロ(回復阻害)を持たせる。プロディジーの紋章はアムムへ(スキルの回転が上がる)。アムムが取り合いならエコーかブラウムの★3を前に。'), ('5-5〜', 'Lv8でレオナを足す。マルザハールが60000ダメージを与えるとバロンナッシャーを解放(ショップの楽器集めは運)。出たら紋章をバロンへ移す。')],
+   quit='マルザハールが★3にならない時は、ロールを止めてLv8へ上げ、アルーンとレオナで固める。',
+   cond='プロディジーの紋章があるか、マルザハール・アムムが早く重なる'),
 }
 STYLE = {'reroll5': 'リロール(Lv5)', 'reroll6': 'リロール(Lv6)', 'reroll7': 'リロール(Lv7)', 'fast8': 'Lv8を急ぐ', 'fast9': 'Lv9を急ぐ'}
 
@@ -193,7 +193,9 @@ def off_title(name_string):
 
 # comps added by tools/rules.py: everything comes from the data, no hand-written text
 LEVELLING = {'lvl 5': 'reroll5', 'lvl 6': 'reroll6', 'lvl 7': 'reroll7', 'Fast 8': 'fast8', 'Fast 9': 'fast9', 'Standard': 'fast8'}
-WAS = rules.retired_names()
+prev = json.loads(open(out_js, encoding='utf-8').read().strip()[len('window.TFT='):-1]) if os.path.exists(out_js) else {}
+# comps leaving the sheet in this very run are not in retired.json yet, but keep their main unit and title too
+WAS = rules.retired_names() | {c['id']: (c['carry']['id'], c['title']) for c in prev.get('comps', []) if c['id'] not in META}
 def auto_meta(cid):
     d = draft[cid]
     names = [x for x in d['key'].split(', ') if x in d['board']]
@@ -256,7 +258,7 @@ def comp_title(cid):
 
 # hero augments: taking one makes that unit a carry and sets the comp. Stats = MetaTFT's own comp for the augment
 # (the largest one, gold+; Emerald+ mostly has under 30 games). 'near' = hand-picked comps of this sheet that share its units.
-HERO = {'DA_Renekton19_HeroAugment': [], 'DA_Kennen19_HeroAugment': ['431010'], 'DA_Olaf19_HeroAugment': ['431013', '431022'],
+HERO = {'DA_Renekton19_HeroAugment': [], 'DA_Kennen19_HeroAugment': ['431010'], 'DA_Olaf19_HeroAugment': ['431022'],
         'DA_Annie19_HeroAugment': [], 'DA_Elise19_HeroAugment': [], 'DA_Sett19_HeroAugment': [],
         'DA_Lillia19_HeroAugment': []}
 cdet = json.load(open(base + '/mt/comps_data.json', encoding='utf-8'))['results']['data']['cluster_details']
@@ -359,8 +361,7 @@ def on_sheet(base_id, board):  # 3+ different units = another type, as for FORMS
 def type_entry(c, f):  # a dropped type as a page of its own; its stats are those of the whole comp
     return {**c, **f, 'id': f"{c['id']}-{f['label']}", 'typeOf': c['id'], 'title': f"{c['title']}({f['label']})", 'forms': [], 'fork': None}
 
-if os.path.exists(out_js):
-    prev = json.loads(open(out_js, encoding='utf-8').read().strip()[len('window.TFT='):-1])
+if prev:
     gone = [c for c in prev.get('comps', []) if c['id'] not in now_boards and c['id'] not in moved]
     gone += [type_entry(c, f) for c in prev.get('comps', []) if c['id'] in now_boards for f in c['forms'] if not on_sheet(c['id'], f['board'])]
     kept = {(r['comp']['id'], r['asOf']) for r in ret['comps']}  # a rerun after a failed update must not add it again
