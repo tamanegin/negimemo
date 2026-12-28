@@ -27,6 +27,7 @@ h1 b{color:var(--gold)}
 .meta .warn{color:var(--gold)}
 nav{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
 nav button,.btn{background:var(--pn);color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:8px 14px;font:inherit;font-weight:500;cursor:pointer;min-height:36px}
+dialog.ask{background:var(--pn);color:var(--ink);border:1px solid var(--ln);border-radius:10px;padding:18px;max-width:460px}dialog.ask::backdrop{background:#000a}dialog.ask div{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
 nav button[aria-selected=true]{background:var(--gold);color:#1a1405;border-color:var(--gold);font-weight:700}
 nav button kbd{font-family:"Barlow Condensed";opacity:.6;margin-right:6px}
 button:focus-visible,.chip:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
@@ -433,7 +434,7 @@ const isItem=k=>k==='art'||k==='e';
 const withItem=(it,listed)=>[...new Set([...(WITH[it]||[]).map(x=>x.id),...listed])];
 const winCard=it=>{const a=(WITH[it]||[]).slice(0,6);return a.length?`<div class="ta"><b>持った時の1位率が高い構成</b></div>${a.map(x=>`<div><b class="num">${x.win}%</b> ${esc(byId[x.id].title)}${C.includes(byId[x.id])?'':'<span class="ts">(シート外)</span>'} <span class="ts">${x.n.toLocaleString()}回</span></div>`).join('')}<div class="tx">プラチナ以上・3日分の最終盤面。後半まで残った盤面ほど数字は良く見える</div>`:''};
 // comps by the main unit's damage type; every comp is in exactly one list (check.py)
-const LEAN={ad:['431010','431022','431000','431001','431004','431005','431032','431015','431025'],ap:['431007','431019','431011','431017']};
+const LEAN={ad:['432002','432006','432004','432001','432003','432009','432018','432015','432020'],ap:['432012','432028','432013','432005']};
 // "both": another damage unit on the board uses the other type, so either kind of item finds a holder
 for(const c of EXTRA)LEAN[D.units[c.carry.id].role.startsWith('魔力')?'ap':'ad'].push(c.id);
 LEAN.both=POOL.filter(c=>{const other=LEAN.ad.includes(c.id)?'魔力':'攻撃力';return c.builds.some(b=>{const r=D.units[b.unit.id].role;return b.unit.id!==c.carry.id&&r.startsWith(other)&&!r.includes('タンク')})}).map(c=>c.id);
@@ -870,7 +871,14 @@ const NG=(()=>{
  const render=()=>{list.innerHTML=listHtml();edit.innerHTML=editHtml(cur())};
  const board=()=>{const c=cur(),bd=$('ngBd');if(!c||!bd)return;bd.innerHTML=c.items.map(biHtml).join('')||'<div class="empty">ボードは空です。右の一覧から押して置きます。</div>';$('ngTb').innerHTML=tbHtml()};
  const pick=k=>{si=k;edit.querySelectorAll('.bi').forEach(el=>el.classList.toggle('on',+el.dataset.k===k));const tb=$('ngTb');if(tb)tb.innerHTML=tbHtml()};
- const add=c=>{if(st.cards.length>=MAXC){alert(`ねぎお式に入れられるのは${MAXC}個までです`);return null}st.cards.push(c);sel=c.id;si=-1;save();render();return c};
+ // alert() and confirm() do nothing inside a claude.ai artifact, so the page asks in a window of its own; resolves to true only on yes
+ const ask=(msg,yes)=>new Promise(res=>{const d=document.createElement('dialog'),done=v=>{d.remove();res(v)};d.className='ask';
+  d.innerHTML=`${esc(msg)}<div><button type="button" class="btn">${yes?'やめる':'閉じる'}</button>${yes?`<button type="button" class="btn" data-yes style="border-color:#8a3a3a">${esc(yes)}</button>`:''}</div>`;
+  d.addEventListener('click',e=>{const b=e.target.closest('button');if(b)done(b.dataset.yes!==undefined)});
+  d.addEventListener('keydown',e=>e.stopPropagation()); // the page's own keys (1-7, Esc) stay off
+  d.addEventListener('close',()=>done(false)); // Esc
+  document.body.append(d);d.showModal()});
+ const add=c=>{if(st.cards.length>=MAXC){ask(`ねぎお式に入れられるのは${MAXC}個までです`);return null}st.cards.push(c);sel=c.id;si=-1;save();render();return c};
  const blank=()=>add({id:rid(),base:null,title:'自作の指南',items:[],plan:''});
  $('ngAdd').addEventListener('click',()=>{const b=byId[$('ngBase').value];if(!b)return;
   const it=row(b.board.slice(0,10),3);
@@ -893,7 +901,7 @@ const NG=(()=>{
  document.querySelector('#negio .pt').addEventListener('click',e=>{const b=e.target.closest('[data-pt]');if(b){pt=b.dataset.pt;pal()}});
  $('ngQ').addEventListener('input',pal);
  pk.addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const c=cur()||blank();if(!c)return;
-  if(c.items.length>=MAXI){alert(`1つのボードに置けるのは${MAXI}個までです`);return}
+  if(c.items.length>=MAXI){ask(`1つのボードに置けるのは${MAXI}個までです`);return}
   const [t,v]=b.dataset.add.split(':'),n=c.items.length,x=2+(n%13)*7.5,y=3+Math.floor(n/13)%7*13;
   const o=t==='x'?(({label,...p})=>({t:'x',...p,x:Math.min(x,70),y}))(TX[+v]):{t,id:v,x,y,z:t==='u'?2:1,st:0};
   c.items.push(cleanItem(o));save();si=c.items.length-1;list.innerHTML=listHtml();board();
@@ -925,20 +933,20 @@ const NG=(()=>{
   else if(t.dataset.rm!==undefined&&b){c.items.splice(si,1);si=-1;save();board()}
   else if(t.dataset.mv){const i=st.cards.indexOf(c),j=i+Number(t.dataset.mv);if(j<0||j>=st.cards.length)return;[st.cards[i],st.cards[j]]=[st.cards[j],st.cards[i]];save();render()}
   else if(t.dataset.goto!==undefined){openComp(t.dataset.goto);show('comps')}
-  else if(t.dataset.del!==undefined){if(!confirm(`「${c.title}」を消しますか?(元に戻せません)`))return;st.cards=st.cards.filter(x=>x!==c);sel=st.cards[0]?.id||null;si=-1;save();render()}});
+  else if(t.dataset.del!==undefined){ask(`「${c.title}」を消しますか?(元に戻せません)`,'消す').then(ok=>{if(!ok)return;st.cards=st.cards.filter(x=>x.id!==c.id);sel=st.cards[0]?.id||null;si=-1;save();render()})}});
  $('ngNotes').addEventListener('input',e=>{st.notes=e.target.value;save()});
  // inside a claude.ai artifact a plain download link does nothing; its downloads capability saves instead
  const dl=window.claude&&typeof claude.use==='function'?claude.use('downloads').catch(()=>null):Promise.resolve(null);
  $('ngExport').addEventListener('click',async()=>{const txt=JSON.stringify({app:'negio',v:2,...st},null,1),name=`negio-${new Date().toLocaleDateString('sv')}.json`;
-  const d=await dl;if(d){try{await d.save({filename:name,data:txt})}catch(e){if(e&&e.code!=='declined')alert('書き出せませんでした: '+(e.message||e.code))}return}
+  const d=await dl;if(d){try{await d.save({filename:name,data:txt})}catch(e){if(e&&e.code!=='declined')ask('書き出せませんでした: '+(e.message||e.code))}return}
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
  $('ngImportBtn').addEventListener('click',()=>$('ngImport').click());
  $('ngImport').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
   try{if(f.size>2e6)throw new Error('ファイルが大きすぎます');const v=clean(JSON.parse(await f.text()));
-   if(st.cards.length&&!confirm(`今のねぎお式(${st.cards.length}個)を、読み込んだ物(${v.cards.length}個)で置き換えますか?`))return;
+   if(st.cards.length&&!await ask(`今のねぎお式(${st.cards.length}個)を、読み込んだ物(${v.cards.length}個)で置き換えますか?`,'置き換える'))return;
    st=v;sel=st.cards[0]?.id||null;si=-1;$('ngNotes').value=st.notes;save();render()}
-  catch(err){alert('読み込めませんでした: '+err.message)}});
- $('ngClear').addEventListener('click',()=>{if(!st.cards.length&&!st.notes)return;if(!confirm('ねぎお式を全部消しますか?(元に戻せません。先に書き出しておくと安全)'))return;
+  catch(err){ask('読み込めませんでした: '+err.message)}});
+ $('ngClear').addEventListener('click',async()=>{if(!st.cards.length&&!st.notes)return;if(!await ask('ねぎお式を全部消しますか?(元に戻せません。先に書き出しておくと安全)','全部消す'))return;
   st={notes:'',cards:[]};sel=null;si=-1;$('ngNotes').value='';save();render()});
  // saved in another tab: take it over, or this tab would later overwrite it with its old copy
  addEventListener('storage',e=>{if(e.key!==KEY||demo||!e.newValue||tmr)return;load();if(!cur()){sel=st.cards[0]?.id||null}si=-1;if(document.activeElement!==$('ngNotes'))$('ngNotes').value=st.notes;render()});

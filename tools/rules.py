@@ -54,13 +54,20 @@ def retired_names():
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'retired.json'), encoding='utf-8') as f:
         for r in json.load(f)['comps']:  # newest first
             out.setdefault(r['comp']['id'], (r['comp']['carry']['id'], r['comp']['title']))
-    return out | {new: out[old] for new, old in renumbered().items() if old in out}
+    now, names = renumbered(), {}
+    for cid, v in out.items(): names.setdefault(now.get(cid, cid), v)
+    return out | names
 
 
 def renumbered():
-    """New comp id -> its id before MetaTFT re-clustered (tools/comps.json "was")."""
+    """Every earlier comp id -> the id that comp has now, followed over several re-clusterings (tools/comps.json "was": new -> old)."""
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'comps.json'), encoding='utf-8') as f:
-        return json.load(f)['was']
+        after = {old: new for new, old in json.load(f)['was'].items()}
+    out = {}
+    for old, new in after.items():
+        while new in after: new = after[new]
+        out[old] = new
+    return out
 
 
 def used_items(det, items, tag, k=5):
