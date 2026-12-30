@@ -919,6 +919,7 @@ const NG=(()=>{
  edit.addEventListener('keydown',e=>{const el=e.target.closest?.('.bi');if(!el||e.target!==el)return;const c=cur(),b=c?.items[+el.dataset.k];if(!b)return;
   const s=e.shiftKey?5:1,mv={ArrowLeft:[-s,0],ArrowRight:[s,0],ArrowUp:[0,-s],ArrowDown:[0,s]}[e.key];
   if(mv){e.preventDefault();b.x=num(b.x+mv[0],0,98,b.x);b.y=num(b.y+mv[1],0,98,b.y);el.style.left=b.x+'%';el.style.top=b.y+'%';save()}
+  else if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(+el.dataset.k)} // the pieces are buttons: the keyboard can choose one too
   else if(e.key==='Delete'||e.key==='Backspace'){e.preventDefault();c.items.splice(+el.dataset.k,1);si=-1;save();board()}});
  edit.addEventListener('input',e=>{const c=cur();if(!c)return;const t=e.target;
   if(t.matches('textarea[data-k]')){const b=c.items[+t.dataset.k];if(b){b.txt=t.value;save()}return}
@@ -963,7 +964,7 @@ const NG=(()=>{
  const card=el=>{const id=el.dataset.u,d=D.units[id];if(!d)return'';const host=el.closest('[data-x]');
   return `<div class="th"><img src="icons/${esc(id.toLowerCase())}.png" alt=""><div><b>${esc(d.name)}</b> <span class="tc">${esc(d.cost)}コスト</span><div class="ts">${esc(d.role)}・射程${esc(d.range)}・マナ${esc(d.mana)}</div></div></div>
   <div class="tt">${d.traits.map(t=>`<span>${ic(t.id,'ic xs tr')}${esc(t.name)}</span>`).join('')}</div>
-  <div class="ts">体力${esc(d.hp)}・攻撃力${esc(d.ad)}・攻撃速度${esc(d.as)}</div>
+  <div class="ts">${d.hp==null?'':`体力${esc(d.hp)}・`}攻撃力${esc(d.ad)}・攻撃速度${esc(d.as)}</div>
   <div class="ta"><b>${esc(d.ab)}</b>
 ${esc(d.desc)}</div>
   ${el.dataset.ul?`<div class="tu">解放: ${esc(el.dataset.ul)}</div>`:''}${host?`<div class="tx">${esc(host.dataset.x)}</div>`:''}<div class="tx">数値は ★1/★2/★3</div>`};
