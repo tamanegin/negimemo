@@ -140,7 +140,11 @@ def main():
     if os.path.exists(old):
         if keep_old:
             ts = json.load(open(os.path.join(old, 'comps_stats_emerald.json'), encoding='utf-8'))['updated'] / 1000
-            os.rename(old, os.path.join(base, 'mt_' + datetime.datetime.fromtimestamp(ts).strftime('%Y%m%d-%H%M')))
+            kept = name = os.path.join(base, 'mt_' + datetime.datetime.fromtimestamp(ts).strftime('%Y%m%d-%H%M'))
+            n = 2
+            while os.path.exists(kept):  # fetched again before MetaTFT updated: the same time, so the same name
+                kept, n = f'{name}-{n}', n + 1
+            os.rename(old, kept)
         else:
             shutil.rmtree(old)
     os.rename(new, old)

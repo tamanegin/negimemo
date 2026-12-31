@@ -677,7 +677,7 @@ const groups=[['reroll5','リロール(Lv5)'],['reroll6','リロール(Lv6)'],['
 document.getElementById('tl').innerHTML=`<div></div><div class="axis"><span>ステージ2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>`+groups.map(([s,l])=>{
  const cs=C.filter(c=>c.style===s);const lv={};cs.forEach(c=>c.levels.forEach(([L,at])=>(lv[L]??=[]).push(stg(at))));
  const roll=Math.round(cs.reduce((a,c)=>a+Number(c.rollLevel),0)/cs.length);
- const mk=Object.entries(lv).filter(([L])=>L<10).map(([L,a])=>{const x=a.reduce((p,q)=>p+q,0)/a.length;if(x<0)return'';/* stage 1: left of the axis */const st=Math.floor(x)+2,r=Math.round((x%1)*7)+1;return `<div class="mk${Number(L)===roll?' roll':''}" style="left:${Math.max(2,Math.min(98,x/4*100))}%"><b>Lv${L}</b>${st}-${r}</div>`}).join('');
+ const mk=Object.entries(lv).filter(([L])=>L<10).map(([L,a])=>{const x=a.reduce((p,q)=>p+q,0)/a.length;if(x<0)return'';/* stage 1: left of the axis */const k=Math.round(x*7),st=Math.floor(k/7)+2,r=k%7+1;/* whole rounds first: 3-7.6 is 4-1, not 3-8 */return `<div class="mk${Number(L)===roll?' roll':''}" style="left:${Math.max(2,Math.min(98,x/4*100))}%"><b>Lv${L}</b>${st}-${r}</div>`}).join('');
  return `<div><span class="tag t-${s}">${esc(l)}</span><div class="small">${cs.map(c=>esc(c.title)).join('、')}</div></div><div class="track">${mk}</div>`}).join('');
 document.getElementById('econ').innerHTML=`
  <div class="panel"><div class="h2">ゴールドの基本</div><ul class="tight small">
@@ -841,7 +841,7 @@ const NG=(()=>{
  load();
  const $=id=>document.getElementById(id), list=$('ngList'), edit=$('ngEdit'), pk=$('ngPk');
  let tmr=0;
- const write=()=>{clearTimeout(tmr);tmr=0;try{localStorage.setItem(KEY,JSON.stringify(st));$('ngSaved').textContent='保存しました '+new Date().toLocaleTimeString().slice(0,5)}
+ const write=()=>{clearTimeout(tmr);tmr=0;try{localStorage.setItem(KEY,JSON.stringify(st));$('ngSaved').textContent='保存しました '+new Date().toLocaleTimeString('ja-JP',{hour:'2-digit',minute:'2-digit'})}
   catch(e){$('ngSaved').textContent='保存できませんでした(ブラウザの設定を確認)'}};
  const save=()=>{if(demo)return;clearTimeout(tmr);tmr=setTimeout(write,300)};
  const flush=()=>{if(tmr&&!demo)write()}; // the tab is closed or hidden within the 300 ms
